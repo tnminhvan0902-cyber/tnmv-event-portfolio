@@ -1,0 +1,81 @@
+{
+  "errors": [],
+  "main": [
+    {
+      "text": "01 / 03\nCorporate events\nMarch–June 2026\nTBA Communication\n\nProject Admin\n\nAs a freelance Project Admin, I coordinated contracts, vendor communication and administrative follow-through across 22 service/vendor workstreams for two corporate events. My work included preparing records for review, following approval and signing processes, and tracking acceptance, invoices and payment-related documentation.\n\nExplore Experience",
+      "links": [
+        "#/experience/tba",
+        "#/experience/tba",
+        "#/experience/tba"
+      ],
+      "image": [
+        {
+          "src": "http://127.0.0.1:5173/media/tba2026/kim-oanh/kim-oanh-01.webp",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "text": "02 / 03\nLive music & community\n2024–2026\nUEH Guitar Club\n\nEvent Department Member → Head of Event Department\n\nI progressed from Event Department Member to Head of Event Department, leading 26 members during my headship. My work across two featured productions in 2026 included planning, task allocation, staff coordination and collaboration with the Executive Board and other departments.\n\nExplore Experience\nSELECTED PRODUCTIONS\nNơi Bắt Đầu 2026\nNgược Dòng\nHành Trình Trao Yêu Thương 2026\nMộng Rạp Ký",
+      "links": [
+        "#/experience/uehg",
+        "#/experience/uehg",
+        "#/experience/uehg",
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "image": [
+        {
+          "src": "http://127.0.0.1:5173/media/nbd2026/uehg-team.webp",
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "text": "03 / 03\nBrand activation\nJanuary 2026\nCHOO Communications\n\nEvent Coordinator\n\nFor PEPSI’s three-day activation, I supervised two PGs and two helpers at the Gift Redemption Zone under the overall activation lead. I coordinated giveaway inventory, guest support and operational updates, supporting the planned distribution of 2,800 gifts.\n\nExplore Experience",
+      "links": [
+        "#/experience/choo",
+        "#/experience/choo",
+        "#/experience/choo"
+      ],
+      "image": [
+        {
+          "src": "http://127.0.0.1:5173/media/choo2026/campaign/activation-gateway-day.webp",
+          "loaded": true
+        }
+      ]
+    }
+  ],
+  "detailsScroll": {
+    "id": "",
+    "y": 211
+  },
+  "width-1280": {
+    "viewport": 1280,
+    "scroll": 1280
+  },
+  "width-1024": {
+    "viewport": 1024,
+    "scroll": 1024
+  },
+  "width-390": {
+    "viewport": 390,
+    "scroll": 390
+  },
+  "untranslated": [],
+  "moreUntranslated": [],
+  "moreOverflow": {
+    "viewport": 390,
+    "scroll": 390
+  },
+  "moreProject": {
+    "hash": "#/experience/more?project=beyond-tsmt",
+    "focus": "beyond-tsmt",
+    "top": 100.140625
+  },
+  "hover": {
+    "lift": 3,
+    "clip": "none",
+    "shadow": "rgba(0, 0, 0, 0.4) 0px 12px 26px 0px"
+  }
+}

@@ -1,8 +1,10 @@
 import { translateText as t } from "../i18n/translate.ts";
 import {useEffect, useRef, useState} from 'react';
 import {MoreMediaFrame, ProposalHighlights, useMoreGallery, type MoreImage} from '../components/MoreExperienceMedia.tsx';
+import {ExperienceCollectionHeader} from '../components/ExperienceCollectionHeader.tsx';
+import moreMedia from '../data/moreExperiencesMedia.json';
 import '../moreExperiences.css';
-import {ExperienceCollectionNav} from '../components/ExperienceCollectionNav.tsx';
+import '../moreExperienceRefresh.css';
 
 const chapters = [
   {id: 'beyond-boats', title: 'BOATS'},
@@ -27,6 +29,48 @@ const pathfinderGallery = {
     {id: 'XDV-03', caption: 'Angled stage view with presenters and participants.'},
   ] satisfies MoreImage[],
 };
+
+const projectDirectory = [
+  {id: 'beyond-boats', title: 'BOATS The Musical', role: 'Academic Event Project · Team Leader', year: '2026', image: cover},
+  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', year: '2025', image: volunteerGallery.images[0]},
+  {id: 'beyond-xdv', title: 'The Pathfinder', role: 'Event Receptionist', year: '2024', image: pathfinderGallery.images[0]},
+];
+
+function MoreProjectDirectory() {
+  return (
+    <nav className="more-project-directory" aria-label={t('Experience chapters')}>
+      <ol>
+        {projectDirectory.map(({id, title, role, year, image}, index) => {
+          const asset = moreMedia.assets[image.id];
+          const href = `#/experience/more?project=${id}`;
+          return (
+            <li key={id}>
+              <a className="more-directory-link" href={href} onClick={event => {
+                // A second visit to the same query still works after scrolling away.
+                if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || window.location.hash !== href) return;
+                event.preventDefault();
+                const section = document.getElementById(id);
+                section?.focus({preventScroll: true});
+                section?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+              }}>
+                <span className="more-directory-image">
+                  <img src={asset.src} width={asset.width} height={asset.height} alt={t(image.caption)} decoding="async" />
+                  <span className="more-directory-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+                </span>
+                <span className="more-directory-copy">
+                  <span className="more-directory-role">{t(role)}</span>
+                  <span className="more-directory-title">{t(title)}</span>
+                  <span className="more-directory-year">{year}</span>
+                  <span className="more-directory-arrow" aria-hidden="true">↗</span>
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </nav>
+  );
+}
 
 const leadership = [
   ['Project Leadership', 'Allocated tasks, organized meetings, monitored deadlines, coordinated team progress and consolidated the final proposal.'],
@@ -101,17 +145,11 @@ export function MoreExperiences() {
   const [stage, group] = pathfinderGallery.images;
 
   return (
-    <article className="portfolio-editorial more-journal">
+    <article className="portfolio-editorial more-journal more-journal-refresh">
       <div className="more-opening">
-        <ExperienceCollectionNav current="more" />
-        <div className="more-intro">
-          <header>
-            <p className="more-kicker">{t("More Experiences / 2024–2026")}</p>
-            <h1>{t("Beyond the ")}<em>{t("Main Stage.")}</em></h1>
-            <p className="more-deck">{t("The experiences that shaped how I plan, coordinate, and work with people.")}</p>
-            <p>{t("Beyond my main professional experiences, these projects helped me develop practical skills in team leadership, event planning, guest reception, and on-site coordination.")}</p>
-          </header>
-        </div>
+        <ExperienceCollectionHeader current="more" title="More Experiences"
+          description="The experiences that shaped how I plan, coordinate, and work with people." />
+        <MoreProjectDirectory />
       </div>
 
       <MoreChapterNavigation />

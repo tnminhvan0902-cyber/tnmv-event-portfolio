@@ -1,0 +1,20 @@
+{
+  "errors": [],
+  "initialHome": {
+    "canvas": true,
+    "loaderHidden": true,
+    "opening": null
+  },
+  "experience": {
+    "page": "experience/main",
+    "canvas": true,
+    "stageActive": "false",
+    "phase": "idle"
+  },
+  "returnHome": {
+    "inert": false,
+    "loaderHidden": true,
+    "opening": null,
+    "stageActive": "true"
+  }
+}

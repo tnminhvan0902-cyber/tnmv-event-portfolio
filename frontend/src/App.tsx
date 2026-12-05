@@ -4,10 +4,12 @@ import { translateText as t } from "./i18n/translate.ts";
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { PageId } from './types.ts';
 import {SharedStage} from './components/stage3d/SharedStage.tsx';
-import { pageIdToHash, resolveHashRoute } from './router.ts';
+import { pageIdToHash } from './router.ts';
+import { usePresentedRoute } from './components/usePresentedRoute.ts';
+import { RouteLightCue } from './components/RouteLightCue.tsx';
 import { BackgroundLayer } from './components/BackgroundLayer.tsx';
 import { Navbar } from './components/Navbar.tsx';
 import { Footer } from './components/Footer.tsx';
@@ -25,37 +27,15 @@ import {useLanguage} from './i18n/LanguageProvider.tsx';
 import {LoadingGate} from './components/stage3d/LoadingGate.tsx';
 export default function App() {
   const {language}=useLanguage();
-  const [route,setRoute]=useState(()=>resolveHashRoute(typeof window==='undefined'?'':window.location.hash));
-  const currentPage=route.pageId;
   const mainRef=useRef<HTMLElement>(null);
-  const previousRoute=useRef<string|null>(null);
-
-  // Listen to browser hash change (Back / Forward button support)
-  useEffect(() => {
-    const handleHashChange = () => {
-      const next=resolveHashRoute(window.location.hash);
-      if(window.location.hash!==next.hash)window.history.replaceState(null,'',next.hash);
-      setRoute(next);
-    };
-
-    window.addEventListener('hashchange', handleHashChange);
-    handleHashChange();
-    return () => window.removeEventListener('hashchange', handleHashChange);
-  }, []);
+  const {route,phase,direction,settle}=usePresentedRoute(mainRef);
+  const currentPage=route.pageId;
+  const startedAtHome=useRef(currentPage==='home');
 
   useEffect(()=>{
-    const routeChanged=previousRoute.current!==route.hash;
-    const changed=previousRoute.current!==null&&previousRoute.current!==route.hash;
-    previousRoute.current=route.hash;
     document.title=`${currentPage==='experience/choo'?'CHOO × PEPSI 2026 — '+t('Behind the Experience'):currentPage==='experience/uehg/httyt-2026'?'HTTYT 2026 — Mộng Rạp Ký':currentPage==='experience/uehg/nbd-2026'?'Nơi Bắt Đầu 2026 — Ngược Dòng':currentPage==='home'?t('Home'):currentPage.startsWith('experience')?t('Experience'):currentPage==='about'?t('About'):t('Contact')} — Trần Như Minh Vân`;
-    const frame=requestAnimationFrame(()=>{
-      const target=route.projectId?document.getElementById(route.projectId):null;
-      if(target&&routeChanged){target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:'instant'});}
-      else if(changed){mainRef.current?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
-      window.dispatchEvent(new Event('stage-content-change'));
-    });
-    return ()=>cancelAnimationFrame(frame);
-  },[route.hash,currentPage,route.projectId,language]);
+    window.dispatchEvent(new Event('stage-content-change'));
+  },[currentPage,language]);
 
   // Programmatic navigation handler
   const handleNavigate = (pageId: PageId) => {
@@ -66,18 +46,19 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-[#111317] text-[#F5F1EA]">
-      <a className="skip-link" href="#main-content" onClick={event=>{event.preventDefault();mainRef.current?.focus();}}>{t("Skip to content")}</a>
+    <div className="portfolio-shell relative min-h-screen flex flex-col bg-[#111317] text-[#F5F1EA]" data-route-phase={phase}>
+      <a className="skip-link" href="#main-content" onClick={event=>{event.preventDefault();settle();requestAnimationFrame(()=>mainRef.current?.focus());}}>{t("Skip to content")}</a>
       {/* Shared Background Layer (Prepared for 3D stage in Phase 2) */}
       <BackgroundLayer currentPage={currentPage} />
 
-      <LoadingGate home={currentPage==='home'} /><SharedStage page={currentPage} />
+      <LoadingGate home={currentPage==='home'&&startedAtHome.current} /><SharedStage page={currentPage} />
+      <RouteLightCue phase={phase} direction={direction} />
 
       {/* Persistent Top Navigation Bar */}
       <Navbar currentPage={currentPage} onNavigate={handleNavigate} />
 
       {/* Main Content Router */}
-      <main id="main-content" ref={mainRef} tabIndex={-1} className="flex-1" data-page={currentPage}>
+      <main id="main-content" ref={mainRef} tabIndex={-1} className="flex-1" data-page={currentPage} inert={phase==='exit'} aria-busy={phase==='exit'}>
         {currentPage === 'home' && <HomePage onNavigate={handleNavigate} />}
         
         {(currentPage === 'experience/main'||currentPage === 'experience/more') && (
@@ -106,7 +87,7 @@ export default function App() {
       </main>
 
       {/* Minimal Editorial Footer */}
-      {currentPage!=='home'&&<Footer onNavigate={handleNavigate} />}
+      {currentPage!=='home'&&<div inert={phase==='exit'}><Footer onNavigate={handleNavigate} /></div>}
     </div>
   );
 }

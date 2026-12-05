@@ -1,0 +1,157 @@
+/* The project directory shares the collection's dark, editorial palette. */
+.more-journal-refresh .more-opening {
+  position: relative;
+  isolation: isolate;
+  padding-block: 18px clamp(32px, 4.5vw, 64px);
+  color: #f3efe6;
+}
+
+.more-journal-refresh .more-opening::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  top: -20px;
+  bottom: 0;
+  right: calc(-1 * clamp(22px, 4vw, 52px));
+  left: calc(-1 * clamp(22px, 4vw, 52px));
+  background: #151719;
+}
+
+.more-project-directory { margin-top: clamp(24px, 3vw, 42px); }
+.more-project-directory ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.4vw, 32px);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.more-project-directory li { min-width: 0; animation: moreDirectoryEnter 650ms cubic-bezier(.2, .65, .25, 1) both; }
+.more-project-directory li:nth-child(2) { animation-delay: 75ms; }
+.more-project-directory li:nth-child(3) { animation-delay: 150ms; }
+.more-journal-refresh .more-directory-link {
+  display: block;
+  color: #f3efe6;
+  text-decoration: none;
+  outline-offset: 7px;
+}
+
+.more-directory-image {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #222528;
+  box-shadow: 0 8px 20px #0003;
+}
+
+.more-directory-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 650ms cubic-bezier(.2, .65, .25, 1), filter 400ms ease;
+}
+
+.more-project-directory li:first-child .more-directory-image { background: #132947; }
+.more-project-directory li:first-child img { object-fit: contain; }
+.more-directory-number {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #151719e8;
+  color: #f3efe6;
+  font: 500 .67rem/1 'Be Vietnam Pro', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.more-directory-copy {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 9px;
+  padding: 19px 34px 16px 0;
+  min-height: 140px;
+  border-bottom: 1px solid #c5a77d38;
+}
+
+.more-directory-role {
+  display: block;
+  color: #b6b0a6;
+  font: 500 .7rem/1.65 'Be Vietnam Pro', sans-serif;
+}
+
+.more-directory-title {
+  display: block;
+  font: 400 clamp(1.55rem, 2.15vw, 2rem)/1.12 'Newsreader', Georgia, serif;
+  text-wrap: balance;
+}
+
+.more-directory-year {
+  color: #b6b0a6;
+  font: 400 .72rem/1.5 'Be Vietnam Pro', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.more-directory-arrow {
+  position: absolute;
+  right: 0;
+  top: 22px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border: 1px solid #c5a77d66;
+  border-radius: 50%;
+  color: #c5a77d;
+  font-size: 1rem;
+  transition: transform 300ms ease, color 300ms ease, background-color 300ms ease;
+}
+
+.more-directory-link:focus-visible { outline: 2px solid #c5a77d; }
+.more-journal-refresh a.more-directory-link:hover { color: #f3efe6; }
+.more-directory-link:focus-visible .more-directory-arrow { background: #c5a77d; color: #151719; }
+.more-journal-refresh .more-chapters { background: #151719; border: 1px solid #c5a77d38; border-radius: 12px; padding: 10px; }
+.more-journal-refresh .more-boats { border-top: 0; padding-top: clamp(34px, 4vw, 56px); }
+
+@media (hover: hover) {
+  .more-directory-link:hover img { transform: scale(1.045); }
+  .more-directory-link:hover .more-directory-arrow { transform: rotate(45deg); background: #c5a77d; color: #151719; }
+}
+
+@media (max-width: 1159px) {
+  .more-journal-refresh .more-chapters { margin-top: 22px; }
+}
+
+@media (min-width: 1160px) {
+  .more-journal-refresh .more-opening::before { right: -154px; }
+}
+
+@media (max-width: 700px) {
+  .more-project-directory ol { grid-template-columns: 1fr; gap: 19px; }
+  .more-journal-refresh .more-directory-link { display: grid; grid-template-columns: minmax(110px, .8fr) minmax(0, 1.2fr); gap: 17px; align-items: center; }
+  .more-directory-image { aspect-ratio: 4 / 3; }
+  .more-directory-copy { min-height: 0; padding: 7px 27px 12px 0; gap: 6px; }
+  .more-directory-title { font-size: clamp(1.38rem, 5.4vw, 1.85rem); }
+  .more-directory-role { font-size: .65rem; line-height: 1.5; }
+  .more-directory-arrow { width: 24px; height: 24px; top: 8px; font-size: .9rem; }
+  .more-directory-number { top: 7px; left: 7px; width: 25px; height: 25px; font-size: .6rem; }
+}
+
+@keyframes moreDirectoryEnter {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .more-project-directory li { animation: none; }
+  .more-directory-image img, .more-directory-arrow { transition: none; }
+  .more-directory-link:hover img, .more-directory-link:hover .more-directory-arrow { transform: none; }
+}

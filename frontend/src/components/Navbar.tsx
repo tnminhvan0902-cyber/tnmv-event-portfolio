@@ -8,7 +8,7 @@ import React, { useEffect, useState, useRef } from 'react';
 import {LanguageSwitch} from '../i18n/LanguageSwitch.tsx';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { PageId } from '../types.ts';
-import { getActiveNavSection, pageIdToHash } from '../router.ts';
+import { getActiveNavSection, pageIdToHash, resolveHashRoute } from '../router.ts';
 
 interface NavbarProps {
   currentPage: PageId;
@@ -49,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
   };
 
   const returnHome = (event: React.MouseEvent<HTMLAnchorElement>) => {
-    if (!isHome) return;
+    if (!isHome || resolveHashRoute(window.location.hash).pageId !== 'home' || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     setMobileMenuOpen(false);
     window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
