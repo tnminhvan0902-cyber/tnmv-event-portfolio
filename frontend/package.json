@@ -11,7 +11,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/router.test.ts src/i18n.test.ts src/components/stage3d/stageGeometry.test.ts src/components/stage3d/loadingState.test.ts src/components/homeMotion.test.ts src/components/slideGesture.test.ts src/httyt2026.test.ts src/choo2026.test.ts src/nbd2026Evidence.test.ts src/caseGuests2026.test.ts"
+    "test": "tsx --test src/router.test.ts src/i18n.test.ts src/components/stage3d/stageGeometry.test.ts src/components/stage3d/loadingState.test.ts src/components/homeMotion.test.ts src/components/slideGesture.test.ts src/httyt2026.test.ts src/choo2026.test.ts src/nbd2026Evidence.test.ts src/caseGuests2026.test.ts src/aboutCv.test.ts src/aboutInteractions.test.ts src/m3.test.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
