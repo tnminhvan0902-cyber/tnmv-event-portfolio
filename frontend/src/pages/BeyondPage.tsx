@@ -148,7 +148,9 @@ export function MoreExperiences() {
     <article className="portfolio-editorial more-journal more-journal-refresh">
       <div className="more-opening">
         <ExperienceCollectionHeader current="more" title="More Experiences"
-          description="The experiences that shaped how I plan, coordinate, and work with people." />
+          description="The experiences that shaped how I plan, coordinate, and work with people.">
+          <p className="more-collection-intro">{t("Beyond my main professional experiences, these projects helped me develop practical skills in team leadership, event planning, guest reception, and on-site coordination.")}</p>
+        </ExperienceCollectionHeader>
         <MoreProjectDirectory />
       </div>
 
