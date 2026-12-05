@@ -148,6 +148,7 @@ export function EventShowcase() {
       className="event-showcase"
       data-static={staticLayout}
       data-transitioning={transitioning}
+      style={{ "--event-count": projects.length } as CSSProperties}
       tabIndex={-1}
       aria-labelledby="home-projects-title"
     >
@@ -275,13 +276,7 @@ export function EventShowcase() {
               <button
                 key={project.href}
                 type="button"
-                onClick={() => {
-                  if (track.current) scrollTo({
-                    top: scrollY + track.current.getBoundingClientRect().top - 64,
-                    behavior: "instant",
-                  });
-                  navigate(index);
-                }}
+                onClick={() => navigate(index)}
                 aria-disabled={transitioning}
                 aria-current={index === active ? "step" : undefined}
               >

@@ -1,6 +1,6 @@
 ﻿.event-showcase {
   position: relative;
-  height: calc(100svh - 64px);
+  height: calc(100svh - 64px + (var(--event-count, 4) - 1) * 70svh);
   /* Entering text must not enlarge the mobile layout viewport. */
   overflow-x: clip;
   background: #f3efe6;
@@ -11,7 +11,8 @@
   outline: none;
 }
 .event-showcase-stage {
-  position: relative;
+  position: sticky;
+  top: 64px;
   height: calc(100svh - 64px);
   max-width: 1600px;
   margin: auto;

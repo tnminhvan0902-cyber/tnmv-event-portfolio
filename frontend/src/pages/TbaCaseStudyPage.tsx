@@ -1,8 +1,9 @@
 import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
 import {useRef, useState} from 'react';
-import {pageIdToHash}from'../router.ts';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import '../tba2026.css';
+import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
+import {TbaHeroFilm} from '../components/TbaHeroFilm.tsx';
 const flows=[['Prepare and submit.','Collect project and vendor information, complete the required paperwork and submit it for relevant review.','Project Admin → Project Lead / relevant teams'],['Project Lead confirmation.','The Project Lead confirms the assigned workstream scope and commercial details.','Project Lead / Account'],['Procurement review.','Procurement reviews the relevant costs and documentation; I follow up on missing information or requested corrections.','Procurement'],['Sign and record.','Coordinate contract signing and required hard-copy tracking after authorized review.','Authorized signatories · Project Admin coordinates records'],['Close and follow through.','Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.','Project Admin coordinates · Accounting / authorized parties review']];
 
 const projects = [
@@ -37,10 +38,10 @@ function TbaProductions() {
   const advance = (direction: number) => setPhoto(index => (index + direction + photos.length) % photos.length);
 
   return (
-    <section className="tba-section" id="productions">
+    <section className="tba-section" id="productions" tabIndex={-1}>
       <header>
         <p className="tba-kicker">{t("01 / TWO PRODUCTIONS")}</p>
-        <h2>{t("Two productions.")}<br /><em>{t("One administrative thread.")}</em></h2>
+        <h2>{t("Corporate events")}</h2>
       </header>
       <div className="tba-projects">
         {projects.map(({company, title, event, venue, count, photos}, index) => (
@@ -90,10 +91,10 @@ function TbaProcess() {
   const [step, setStep] = useState(0);
   const [title, description, authority] = flows[step];
   return (
-    <section className="tba-section" id="tba-process">
+    <section className="tba-section" id="tba-process" tabIndex={-1}>
       <header>
         <p className="tba-kicker">{t("03 / THE APPROVAL PROCESS")}</p>
-        <h2>{t("Documents move")}<br /><em>{t("through people.")}</em></h2>
+        <h2>{t("Document workflow")}</h2>
         <p>{t("I prepared, submitted and followed up on documentation; approval and financial authority remained with the designated teams.")}</p>
       </header>
       <div className="tba-process">
@@ -131,14 +132,19 @@ function TbaProcess() {
 export function TbaCaseStudyPage() {
   return (
     <article className="tba-case">
-      <section className="tba-hero" id="top"><div className="tba-hero-image"/><div className="tba-hero-copy"><p className="tba-kicker">{t("TBA COMMUNICATION / SELECTED EXPERIENCE / 2026")}</p><h1>{t("Behind the")}<br/><em>{t("Spotlight.")}</em></h1><p>{t("The project administration work that keeps events moving.")}</p><p>{t("Freelance Project Admin coordinating contracts, approvals, vendor communication and administrative follow-through.")}</p><div className="tba-stats"><span>{t("Freelance Project Admin")}</span><span>{t("March–June 2026")}</span><span>{t("22 workstreams")}</span><span>{t("2 corporate events")}</span></div><a className="tba-pill" href="#tba-archive" onClick={(event)=>{event.preventDefault();document.getElementById('tba-archive')?.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}}>{t("Explore the Project Archive")}</a></div><aside className="tba-file"><div className="tba-file-face"><small>{t("TBA / ADMINISTRATIVE RECORDS / 2026")}</small><h2>{t("Project")}<br/>{t("Records.")}</h2><p>{t("Contracts & quotations · Approval & document review · Acceptance & liquidation · Payment follow-through")}</p></div></aside></section>
+      <section className="tba-hero" id="top" tabIndex={-1}>
+        <TbaHeroFilm />
+        <div className="tba-hero-copy">
+          <p className="tba-kicker">{t("TBA COMMUNICATION / SELECTED EXPERIENCE / 2026")}</p>
+          <h1>{t("Project Administration")}</h1>
+          <p>{t("Freelance Project Admin coordinating contracts, approvals, vendor communication and administrative follow-through.")}</p>
+          <div className="tba-stats"><span>{t("March–June 2026")}</span><span>{t("22 workstreams")}</span><span>{t("2 corporate events")}</span></div>
+          <a className="tba-pill" href="#tba-archive" onClick={event => { event.preventDefault(); document.getElementById('tba-archive')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}); }}>{t("Explore the Project Archive")} <span aria-hidden="true">↘</span></a>
+        </div>
+      </section>
+      <ExperienceCaseNavigation sections={[['productions','Corporate events'],['tba-archive','Project archive'],['tba-process','Document workflow']]} />
       <TbaProductions />
-      <section className="tba-section" id="tba-archive">
-        <header>
-          <p className="tba-kicker">{t("02 / THE PROJECT ARCHIVE")}</p>
-          <h2>{t("Inside each event,")}<br /><em>{t("many moving parts.")}</em></h2>
-          <p>{t("A record of assigned service/vendor workstreams followed through administrative processes.")}</p>
-        </header>
+      <section className="tba-section" id="tba-archive" tabIndex={-1} aria-label={t("Project archive")}>
         <TbaProjectArchive />
       </section>
       <TbaProcess />
@@ -160,12 +166,7 @@ export function TbaCaseStudyPage() {
           </div>
         </div>
       </section>
-      <section className="tba-section tba-close">
-        <p className="tba-kicker">{t("05 / CLOSING THE FILE")}</p>
-        <h2>{t("The visible event is only")}<br /><em>{t("half the story.")}</em></h2>
-        <p>{t("22 workstreams. Two corporate events. Documentation accuracy, stakeholder communication and administrative follow-through supported the work behind both productions.")}</p>
-        <a href={pageIdToHash('experience/main')}>{t("Back to Main Experience")}</a>
-      </section>
+      <ExperienceCaseFooter next="uehg" />
     </article>
   );
 }

@@ -1,5 +1,5 @@
 import { translateText as t } from "../i18n/translate.ts";
-import {useId, useRef, useState, type KeyboardEvent} from 'react';
+import {useEffect, useId, useRef, useState, type KeyboardEvent} from 'react';
 import './tbaProjectArchive.css';
 
 const projects = [
@@ -25,9 +25,20 @@ export function TbaProjectArchive() {
   const id = useId();
   const sheetId = `${id}-record`;
   const trigger = useRef<HTMLButtonElement>(null);
+  const archive = useRef<HTMLDivElement>(null);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const [open, setOpen] = useState(false);
   const [project, setProject] = useState(0);
+
+  useEffect(() => {
+    const element = archive.current;
+    if (!element) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) { setOpen(true); observer.disconnect(); }
+    }, { rootMargin: '0px 0px -25% 0px', threshold: .12 });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
 
   function handleTabKeys(event: KeyboardEvent<HTMLDivElement>) {
     let next: number;
@@ -60,8 +71,7 @@ export function TbaProjectArchive() {
   }
 
   return (
-    <div className="tba-archive" data-open={open} onKeyDown={handleEscape}>
-      <div className="tba-archive__glass" aria-hidden="true" />
+    <div ref={archive} className="tba-archive" data-open={open} onKeyDown={handleEscape}>
       <button
         ref={trigger}
         className="tba-archive__trigger"
@@ -84,7 +94,7 @@ export function TbaProjectArchive() {
             <div className="tba-archive__record" id={sheetId} inert={!open}>
               <div className="tba-archive__record-head">
                 <span>{t("Archive / 2026")}</span>
-                <h3>{t("Inside the Record.")}</h3>
+                <h3>{t("Project workstreams")}</h3>
               </div>
               <div className="tba-archive__record-body">
                 <div
@@ -130,7 +140,6 @@ export function TbaProjectArchive() {
                     </div>
                   ))}
                 </div>
-                <p className="tba-archive__record-foot">{t("Service-category register. No vendor contact details, contract amounts or approval statuses are published.")}</p>
               </div>
             </div>
           </div>

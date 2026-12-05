@@ -1,17 +1,17 @@
-.experience-index-page { background:#151719; color:#f3efe6; font-family:'Be Vietnam Pro',sans-serif; }
+.experience-index-page { background:#05070a; color:#f3efe6; font-family:'Be Vietnam Pro',sans-serif; }
 .experience-index-shell { position:relative; z-index:1; max-width:1440px; padding:0 clamp(24px,5.5vw,80px); margin:auto; }
 .experience-index-page { position:relative; isolation:isolate; }
-.experience-scroll-atmosphere { --experience-scroll:0; position:fixed; inset:64px 0 0; z-index:0; pointer-events:none; overflow:hidden; }
-.experience-scroll-atmosphere::before,.experience-scroll-atmosphere::after { content:''; position:absolute; inset:-15%; will-change:transform,opacity; }
+.experience-scroll-atmosphere { --experience-scroll:0; position:fixed; inset:64px 0 0; z-index:0; pointer-events:none; overflow:hidden; opacity:.65; }
+.experience-scroll-atmosphere::before,.experience-scroll-atmosphere::after { content:''; position:absolute; inset:-25%; will-change:transform,opacity; }
 .experience-scroll-atmosphere::before {
-  background:radial-gradient(ellipse at 78% 18%,#a5754820,transparent 60%);
-  opacity:calc(.45 + var(--experience-scroll) * .45);
-  transform:translate3d(calc(var(--experience-scroll) * -6%),calc(var(--experience-scroll) * 8%),0);
+  background:radial-gradient(ellipse at 80% 22%,#a56c4266,transparent 64%),radial-gradient(ellipse at 0% 90%,#44304440,transparent 60%);
+  opacity:calc(.85 - var(--experience-scroll) * .65);
+  transform:translate3d(calc(var(--experience-scroll) * -10%),calc(var(--experience-scroll) * 8%),0);
 }
 .experience-scroll-atmosphere::after {
-  background:radial-gradient(ellipse at 12% 72%,#3c697b24,transparent 65%);
-  opacity:calc(.8 - var(--experience-scroll) * .35);
-  transform:translate3d(calc(var(--experience-scroll) * 7%),calc(var(--experience-scroll) * -5%),0);
+  background:radial-gradient(ellipse at 18% 55%,#326d9666,transparent 65%),radial-gradient(ellipse at 95% 90%,#67517755,transparent 62%);
+  opacity:calc(.12 + var(--experience-scroll) * .78);
+  transform:translate3d(calc(var(--experience-scroll) * 10%),calc(var(--experience-scroll) * -8%),0);
 }
 .portfolio-shell:has(.experience-index-page,.more-journal-refresh) .theatre-header--page { background:#101113; }
 .experience-collection-header { color:#f3efe6; padding:38px 0 42px; }

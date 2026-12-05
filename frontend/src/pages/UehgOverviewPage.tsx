@@ -6,6 +6,7 @@ import {NbdAtmosphere} from '../components/NbdAtmosphere.tsx';
 import {EditorialMedia} from '../components/Editorial.tsx';
 import {pageIdToHash} from '../router.ts';
 import '../uehg.css';
+import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
 
 const groupPhoto: PhotoSlotItem = {
   id: 'uehg-group-monochrome',
@@ -61,9 +62,9 @@ export function UehgOverviewPage() {
   return (
     <article className="portfolio-editorial uehg-overview" data-scene={background}>
       <NbdAtmosphere fixed src={`/media/uehg-overview/${sceneBackgrounds[background]}.webp`}/>
-      <section id="uehg-stage" className="uehg-scene uehg-stage" aria-labelledby="uehg-title">
+      <ExperienceCaseNavigation sections={[["uehg-stage", "Overview"], ["uehg-journey", "Team leadership"], ["uehg-featured", "Featured Projects"]]} />
+      <section id="uehg-stage" tabIndex={-1} className="uehg-scene uehg-stage" aria-labelledby="uehg-title">
         <div className="uehg-scene-inner">
-          <a className="editorial-link" href={pageIdToHash('experience/main')}>{t("← Back to Main Experience")}</a>
           <div className="uehg-introduction">
             <header>
               <p className="editorial-kicker">{t("Main Experience · ")}{t(study.period)}</p>
@@ -76,9 +77,9 @@ export function UehgOverviewPage() {
         </div>
       </section>
 
-      <section id="uehg-journey" className="uehg-scene uehg-journey" aria-labelledby="uehg-journey-title">
+      <section id="uehg-journey" tabIndex={-1} className="uehg-scene uehg-journey" aria-labelledby="uehg-journey-title">
         <div className="uehg-scene-inner uehg-leadership-grid">
-          <div><h2 id="uehg-journey-title">{t("My Leadership Journey")}</h2><p className="uehg-progression">{t(study.role)}</p></div>
+          <div><h2 id="uehg-journey-title">{t("Team leadership")}</h2><p className="uehg-progression">{t(study.role)}</p></div>
           <div className="uehg-leadership-copy">
             <strong className="uehg-team-size">{t("26 ")}<small>{t("Members Led")}</small></strong>
             <p>{t(study.oneLineSummary)}</p>
@@ -89,7 +90,7 @@ export function UehgOverviewPage() {
         </div>
       </section>
 
-      <section id="uehg-featured" className="uehg-scene uehg-featured" aria-labelledby="uehg-featured-title">
+      <section id="uehg-featured" tabIndex={-1} className="uehg-scene uehg-featured" aria-labelledby="uehg-featured-title">
         <div className="uehg-scene-inner">
           <h2 id="uehg-featured-title">{t("Featured Projects")}</h2>
           <div className="uehg-projects">
@@ -112,6 +113,7 @@ export function UehgOverviewPage() {
           </div>
         </div>
       </section>
+      <ExperienceCaseFooter next="choo" />
     </article>
   );
 }

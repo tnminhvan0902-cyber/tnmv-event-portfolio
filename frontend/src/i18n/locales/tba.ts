@@ -1,4 +1,10 @@
 export default {
+  "Corporate events": "Sự kiện doanh nghiệp",
+  "Document workflow": "Quy trình hồ sơ",
+  "Project archive": "Hồ sơ dự án",
+  "Project summary": "Tổng kết công việc",
+  "Watch event film": "Xem video sự kiện",
+  "On this page": "Các phần trong trang",
   "Male MC": "MC nam",
   "Guest singer": "Ca sĩ khách mời",
   "Event organization & direction": "Tổ chức & Đạo diễn sự kiện",

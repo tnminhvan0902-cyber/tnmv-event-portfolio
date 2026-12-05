@@ -1,4 +1,5 @@
 export default {
+  "Scroll for more": "Cuộn để xem thêm",
   "Portrait of Trần Như Minh Vân with Event Planner lettering.": "Chân dung Trần Như Minh Vân với chữ Event Planner.",
   "Meet Minh Vân": "Gặp gỡ Minh Vân",
   "The work behind the moment": "Phía sau mỗi khoảnh khắc",

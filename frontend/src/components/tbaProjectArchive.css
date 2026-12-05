@@ -36,18 +36,6 @@
   filter: blur(25px);
 }
 
-.tba-archive__glass {
-  position: absolute;
-  z-index: -1;
-  inset: 19% 1% 7%;
-  border: 1px solid #d2dfed24;
-  border-radius: 26px;
-  background: linear-gradient(135deg, #2d43563b, #fff6e805 55%, #b8c4d918);
-  backdrop-filter: blur(9px);
-  box-shadow: inset 0 1px #ffffff16, 0 24px 64px #0003;
-  pointer-events: none;
-}
-
 .tba-archive__folder {
   position: relative;
   display: grid;

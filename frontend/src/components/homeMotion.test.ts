@@ -1,13 +1,14 @@
 ﻿import test from "node:test";
 import assert from "node:assert/strict";
 import { chapterAt, circleRadius, range } from "./homeMotion.ts";
+import { eventSlideAt } from './useEventSlides.ts';
 
 test("chapter navigation stops land inside each readable hold for all supported screen heights", () => {
   for (const [height, screens] of [
-    [900, 3.1],
-    [800, 3.1],
-    [768, 3.1],
-    [844, 2.8],
+    [900, 2.2],
+    [800, 2.2],
+    [768, 2.2],
+    [844, 2.15],
   ]) {
     const distance = height * screens - height;
     [0.12, 0.43, 0.74].forEach((stop, chapter) => {
@@ -17,6 +18,12 @@ test("chapter navigation stops land inside each readable hold for all supported 
     assert.equal(range(-80, 0, distance), 0);
     assert.equal(range(distance + 80, 0, distance), 1);
   }
+});
+
+test('event runway holds the first and last scene, reverses, and clamps overscroll', () => {
+  assert.deepEqual([-.2, 0, .1, .3, .65, .95, 1.2].map(p => eventSlideAt(p, 4)), [0, 0, 0, 1, 2, 3, 3]);
+  assert.deepEqual([1, 2 / 3, 1 / 3, 0].map(p => eventSlideAt(p, 4)), [3, 2, 1, 0]);
+  assert.equal(eventSlideAt(.5, 1), 0);
 });
 
 test("circle closes completely at zero and covers every corner at the handoff", () => {

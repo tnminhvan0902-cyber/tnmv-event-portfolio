@@ -25,6 +25,7 @@ import { TbaCaseStudyPage } from './pages/TbaCaseStudyPage.tsx';
 
 import {useLanguage} from './i18n/LanguageProvider.tsx';
 import {LoadingGate} from './components/stage3d/LoadingGate.tsx';
+import './experienceCaseRefinement.css';
 export default function App() {
   const {language}=useLanguage();
   const mainRef=useRef<HTMLElement>(null);

@@ -1,4 +1,5 @@
 export default {
+  "Team leadership": "Quản lý đội ngũ",
   "Product-based fundraising": "Gây quỹ qua hoạt động bán sản phẩm",
   "11 April – 17 May 2026": "11/4 – 17/5/2026",
   "Workshop & Guitar Show": "Workshop & Guitar Show",

@@ -1,0 +1,856 @@
+{
+  "base": "http://127.0.0.1:4177",
+  "reports": [
+    {
+      "label": "1440x900-en home",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en hero cue",
+      "track": 1980,
+      "height": 900,
+      "cue": {
+        "x": 654.984375,
+        "y": 832,
+        "width": 124.03125,
+        "height": 44,
+        "top": 832,
+        "right": 779.015625,
+        "bottom": 876,
+        "left": 654.984375
+      }
+    },
+    {
+      "label": "1440x900-en pinned 0",
+      "top": 64.40625,
+      "heading": 94.40625,
+      "ctaBottom": 703.7067260742188,
+      "controls": 790.40625,
+      "navBottom": 878.40625
+    },
+    {
+      "label": "1440x900-en pinned 1",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.4449462890625,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-en pinned 2",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.444091796875,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-en pinned 3",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.4454956054688,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-en main",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Main Experience.",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "1440x900-en tba",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en folder",
+      "count": 12,
+      "box": {
+        "x": 425.1300048828125,
+        "y": 216.08453369140625,
+        "width": 583.739990234375,
+        "height": 356.97796630859375,
+        "top": 216.08453369140625,
+        "right": 1008.8699951171875,
+        "bottom": 573.0625,
+        "left": 425.1300048828125
+      },
+      "nav": 126
+    },
+    {
+      "label": "1440x900-en tba interactions",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en uehg",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en nbd retained",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en choo",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-en choo outcomes",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi home",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi hero cue",
+      "track": 1980,
+      "height": 900,
+      "cue": {
+        "x": 641.859375,
+        "y": 832,
+        "width": 150.265625,
+        "height": 44,
+        "top": 832,
+        "right": 792.125,
+        "bottom": 876,
+        "left": 641.859375
+      }
+    },
+    {
+      "label": "1440x900-vi pinned 0",
+      "top": 64.40625,
+      "heading": 94.40625,
+      "ctaBottom": 704.193115234375,
+      "controls": 790.40625,
+      "navBottom": 878.40625
+    },
+    {
+      "label": "1440x900-vi pinned 1",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.4439697265625,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-vi pinned 2",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.4456787109375,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-vi pinned 3",
+      "top": 64,
+      "heading": 94,
+      "ctaBottom": 703.4439697265625,
+      "controls": 790,
+      "navBottom": 878
+    },
+    {
+      "label": "1440x900-vi main",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Kinh nghiệm chính.",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "1440x900-vi tba",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi folder",
+      "count": 12,
+      "box": {
+        "x": 425.1300048828125,
+        "y": 216.08453369140625,
+        "width": 583.739990234375,
+        "height": 356.97796630859375,
+        "top": 216.08453369140625,
+        "right": 1008.8699951171875,
+        "bottom": 573.0625,
+        "left": 425.1300048828125
+      },
+      "nav": 126
+    },
+    {
+      "label": "1440x900-vi tba interactions",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi uehg",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi nbd retained",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi choo",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "1440x900-vi choo outcomes",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en home",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en hero cue",
+      "track": 2253,
+      "height": 1024,
+      "cue": {
+        "x": 321.984375,
+        "y": 956,
+        "width": 124.03125,
+        "height": 44,
+        "top": 956,
+        "right": 446.015625,
+        "bottom": 1000,
+        "left": 321.984375
+      }
+    },
+    {
+      "label": "768x1024-en pinned 0",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 731.66259765625,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-en pinned 1",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 752.41455078125,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-en pinned 2",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 741.1689453125,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-en pinned 3",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 741.1689453125,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-en main",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Main Experience.",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "768x1024-en tba",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en folder",
+      "count": 12,
+      "box": {
+        "x": 92.1300048828125,
+        "y": 215.63140869140625,
+        "width": 583.739990234375,
+        "height": 356.97796630859375,
+        "top": 215.63140869140625,
+        "right": 675.8699951171875,
+        "bottom": 572.609375,
+        "left": 92.1300048828125
+      },
+      "nav": 126
+    },
+    {
+      "label": "768x1024-en tba interactions",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en uehg",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en nbd retained",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en choo",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-en choo outcomes",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi home",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi hero cue",
+      "track": 2253,
+      "height": 1024,
+      "cue": {
+        "x": 308.859375,
+        "y": 956,
+        "width": 150.265625,
+        "height": 44,
+        "top": 956,
+        "right": 459.125,
+        "bottom": 1000,
+        "left": 308.859375
+      }
+    },
+    {
+      "label": "768x1024-vi pinned 0",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 741.166015625,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-vi pinned 1",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 741.0067749023438,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-vi pinned 2",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 731.661376953125,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-vi pinned 3",
+      "top": 64,
+      "heading": 89,
+      "ctaBottom": 752.5758056640625,
+      "controls": 914,
+      "navBottom": 1002
+    },
+    {
+      "label": "768x1024-vi main",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Kinh nghiệm chính.",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "768x1024-vi tba",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi folder",
+      "count": 12,
+      "box": {
+        "x": 92.1300048828125,
+        "y": 215.63140869140625,
+        "width": 583.739990234375,
+        "height": 356.97796630859375,
+        "top": 215.63140869140625,
+        "right": 675.8699951171875,
+        "bottom": 572.609375,
+        "left": 92.1300048828125
+      },
+      "nav": 126
+    },
+    {
+      "label": "768x1024-vi tba interactions",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi uehg",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi nbd retained",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi choo",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "768x1024-vi choo outcomes",
+      "width": 768,
+      "scrollWidth": 768,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en home",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en hero cue",
+      "track": 1815,
+      "height": 844,
+      "cue": {
+        "x": 136.71875,
+        "y": 785,
+        "width": 116.5625,
+        "height": 44,
+        "top": 785,
+        "right": 253.28125,
+        "bottom": 829,
+        "left": 136.71875
+      }
+    },
+    {
+      "label": "390x844-en pinned 0",
+      "top": 64.140625,
+      "heading": 82.140625,
+      "ctaBottom": 609.085693359375,
+      "controls": 742.140625,
+      "navBottom": 830.140625
+    },
+    {
+      "label": "390x844-en pinned 1",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 624.1065673828125,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-en pinned 2",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 623.9451904296875,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-en pinned 3",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 623.9151000976562,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-en main",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Main Experience.",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "390x844-en tba",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en folder",
+      "count": 12,
+      "box": {
+        "x": 39.10340881347656,
+        "y": 198.27203369140625,
+        "width": 311.777587890625,
+        "height": 534.8685913085938,
+        "top": 198.27203369140625,
+        "right": 350.88099670410156,
+        "bottom": 733.140625,
+        "left": 39.10340881347656
+      },
+      "nav": 152
+    },
+    {
+      "label": "390x844-en tba interactions",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en uehg",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en nbd retained",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en choo",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-en choo outcomes",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi home",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi hero cue",
+      "track": 1815,
+      "height": 844,
+      "cue": {
+        "x": 124.609375,
+        "y": 785,
+        "width": 140.78125,
+        "height": 44,
+        "top": 785,
+        "right": 265.390625,
+        "bottom": 829,
+        "left": 124.609375
+      }
+    },
+    {
+      "label": "390x844-vi pinned 0",
+      "top": 64.140625,
+      "heading": 82.140625,
+      "ctaBottom": 637.9048461914062,
+      "controls": 742.140625,
+      "navBottom": 830.140625
+    },
+    {
+      "label": "390x844-vi pinned 1",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 652.60107421875,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-vi pinned 2",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 652.6021728515625,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-vi pinned 3",
+      "top": 64,
+      "heading": 82,
+      "ctaBottom": 652.4568481445312,
+      "controls": 742,
+      "navBottom": 830
+    },
+    {
+      "label": "390x844-vi main",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Kinh nghiệm chính.",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi gradient",
+      "top": {
+        "progress": "0.0000",
+        "warm": "0.85",
+        "cool": "0.12"
+      },
+      "bottom": {
+        "progress": "1.0000",
+        "warm": "0.2",
+        "cool": "0.9"
+      }
+    },
+    {
+      "label": "390x844-vi tba",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi folder",
+      "count": 12,
+      "box": {
+        "x": 39.10340881347656,
+        "y": 197.92828369140625,
+        "width": 311.777587890625,
+        "height": 534.8685913085938,
+        "top": 197.92828369140625,
+        "right": 350.88099670410156,
+        "bottom": 732.796875,
+        "left": 39.10340881347656
+      },
+      "nav": 152
+    },
+    {
+      "label": "390x844-vi tba interactions",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi uehg",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "UEH Guitar Club",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi nbd retained",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Nơi Bắt Đầu 2026 — Ngược Dòng",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi choo",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "390x844-vi choo outcomes",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "PEPSITết 2026",
+      "overflow": ""
+    },
+    {
+      "label": "reduced motion home",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Trần NhưMinh Vân.",
+      "overflow": ""
+    },
+    {
+      "label": "reduced motion folder",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "h1": "Project Administration",
+      "overflow": ""
+    }
+  ],
+  "errors": []
+}

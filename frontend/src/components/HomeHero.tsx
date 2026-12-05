@@ -10,7 +10,6 @@ import { DraggableAlbum } from "./DraggableAlbum.tsx";
 import { RevealWords } from "./RevealWords.tsx";
 import { translateText as t } from "../i18n/translate.ts";
 
-const chapters = ["Introduction", "My approach", "In the field"];
 const chapterStops = [0.12, 0.43, 0.74];
 
 export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
@@ -294,23 +293,8 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
               }
             >
               <ArrowDown size={15} />
-              {t("Scroll to discover")}
+              {t("Scroll for more")}
             </button>
-            <nav
-              className="home-chapter-nav"
-              aria-label={t("Introduction chapters")}
-            >
-              {chapters.map((label, index) => (
-                <button
-                  key={label}
-                  onClick={() => goToChapter(index)}
-                  aria-current={chapter === index ? "step" : undefined}
-                >
-                  <span />
-                  {t(label)}
-                </button>
-              ))}
-            </nav>
             <button
               className="home-motion-toggle"
               onClick={() => setPaused((value) => !value)}
