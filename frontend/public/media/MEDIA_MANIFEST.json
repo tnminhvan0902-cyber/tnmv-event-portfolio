@@ -1,0 +1,68 @@
+[
+  {
+    "source_upload": "image(20261117-105556).png",
+    "destination_in_frontend": "public/media/nbd2026/nbd-campaign-timeline.webp",
+    "scope": "NBD 2026",
+    "description": "Campaign key visual with timeline; date 24 Jan 2026 printed",
+    "output_pixels": [
+      1284,
+      490
+    ],
+    "sha256": "965eb71fff315f1a02d3786f51e480ca81fc16b2d1fc539a1a8c98db08c22209"
+  },
+  {
+    "source_upload": "image(20261117-105748).png",
+    "destination_in_frontend": "public/media/nbd2026/nbd-official-poster.webp",
+    "scope": "NBD 2026",
+    "description": "Vertical official promotional poster; date 24 Jan 2026 printed",
+    "output_pixels": [
+      1638,
+      2048
+    ],
+    "sha256": "225d6f06799ed0328dfd4e76238c1752bbf0efbf995809ecc13dfa012cd1e54a"
+  },
+  {
+    "source_upload": "image(20261117-105635).png",
+    "destination_in_frontend": "public/media/uehg-overview/uehg-group-monochrome.webp",
+    "scope": "UEHG overview ONLY",
+    "description": "Black and white club group image on stage",
+    "output_pixels": [
+      1273,
+      717
+    ],
+    "sha256": "09eae7f0a79a4f4d3c455d2228adf77938df4c2c6c7cf73a7413f000f1b7fc64"
+  },
+  {
+    "source_upload": "image(20261117-105642).png",
+    "destination_in_frontend": "public/media/uehg-overview/uehg-stage-purple.webp",
+    "scope": "UEHG overview ONLY",
+    "description": "Purple stage live performance UEHG branding",
+    "output_pixels": [
+      810,
+      540
+    ],
+    "sha256": "9e387736ef3b4ccf28660f6db48900884793a1007b4ed6b9300800ef20406822"
+  },
+  {
+    "source_upload": "image(20261117-105659).png",
+    "destination_in_frontend": "public/media/uehg-overview/uehg-stage-red.webp",
+    "scope": "UEHG overview ONLY",
+    "description": "Red-lit live event stage",
+    "output_pixels": [
+      2048,
+      1364
+    ],
+    "sha256": "eaf590ae4c9d0e260e18174778f6acda3846b06004e3734375bf7ef8a5ba449e"
+  },
+  {
+    "source_upload": "image(20261117-105708).png",
+    "destination_in_frontend": "public/media/uehg-overview/uehg-crowd-spotlight.webp",
+    "scope": "UEHG overview ONLY",
+    "description": "Crowd and performer under strong white spotlight",
+    "output_pixels": [
+      2048,
+      1364
+    ],
+    "sha256": "fabff289c7485cadff32afc8135160787b189cecde457ced81fcf88d467900a4"
+  }
+]

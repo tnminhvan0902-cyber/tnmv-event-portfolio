@@ -1,0 +1,130 @@
+/* Editorial surfaces are restricted to these two production case studies. */
+:is(article.nbd-case-study, article.httyt-page) .case-reading {
+  min-width: 0;
+  padding: clamp(22px, 2.4vw, 32px);
+  border-radius: 22px;
+  color: #eee7de;
+  background: var(--case-reading-bg,#10151ed9);
+  border: 1px solid var(--case-reading-rim,#e1c39724);
+  backdrop-filter: blur(var(--case-reading-blur,12px));
+  box-shadow: var(--case-reading-shadow,0 12px 36px #08090e22);
+}
+:is(article.nbd-case-study, article.httyt-page) .case-reading :is(p,li,dd) {color: #eee7de;}
+:is(article.nbd-case-study, article.httyt-page) .case-reading p:last-child {margin-bottom: 0;}
+:is(article.nbd-case-study, article.httyt-page) .case-reading .httyt-eyebrow {color: #e0c19b;}
+:is(article.nbd-case-study, article.httyt-page) .case-snapshot {padding-inline: 28px; border-radius: 22px; backdrop-filter: blur(12px); background: var(--case-snapshot-bg,#10151ed9);}
+:is(article.nbd-case-study, article.httyt-page) :is(h1,h2) {text-shadow: 0 2px 22px #08091055;}
+
+/* A photograph and its outcome read together, with no dashboard row. */
+.nbd-case-study .nbd-booth-result {padding: 18px 22px; background: #101722ed; border-radius: 0 0 20px 20px; margin-top: -2px;}
+.nbd-case-study .nbd-booth-result > p {font-size: .6875rem; letter-spacing: .1em; text-transform: uppercase; color: #d3b48f; margin: 0 0 10px;}
+.nbd-case-study .nbd-booth-result dl {display: grid; grid-template-columns: .8fr 1.2fr; gap: 20px; margin: 0;}
+.nbd-case-study .nbd-booth-result dt {font: 300 1.625rem/1.2 Newsreader,Georgia,serif; color: #edc1b6;}
+.nbd-case-study .nbd-booth-result dd {font-size: .8125rem; line-height: 1.6; margin: 7px 0 0; color: #e1d9cf;}
+.nbd-case-study .nbd-attendance-context {display: flex; align-items: center; gap: 24px; padding: 18px 24px; margin-top: 12px; border-left: 2px solid #c7a7a4; background: #111826ed; border-radius: 0 18px 18px 0;}
+.nbd-case-study .nbd-attendance-context strong {font: 300 2.75rem/1 Newsreader,Georgia,serif; color: #ead0ac;}
+.nbd-case-study .nbd-attendance-context span {font-size: .9375rem; color: #eee5db;}
+.nbd-case-study .nbd-attendance-context small {display: block; margin-top: 5px; color: #cdbca6; font-size: .75rem;}
+article.nbd-case-study .nbd-guest-attribution.case-reading {font-size: .875rem; line-height: 1.75; margin-top: 22px; padding: 14px 18px; background: linear-gradient(90deg,#171d2dcc,transparent); border: 0; border-left: 2px solid #dfc69e66; border-radius: 0; backdrop-filter: none; box-shadow: none;}
+.nbd-case-study .nbd-gallery-frame .editorial-image button:focus-visible {outline: 2px solid #e1c397; outline-offset: -5px;}
+
+/* The route is decorative; the ordered stop numbers and text carry its meaning. */
+
+.nbd-case-study .nbd-guests {
+  margin-top: 44px;
+}
+
+.nbd-case-study .nbd-guests > header h3 {
+  font-size: clamp(2rem,3vw,2.75rem);
+}
+
+.nbd-case-study .nbd-guest-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.35fr) minmax(0,1fr);
+  gap: 40px;
+  margin-block: 28px;
+  align-items: start;
+}
+
+.nbd-case-study .nbd-guest-group {
+  min-width: 0;
+  border-top: 1px solid #dfc69e44;
+  padding-top: 18px;
+}
+
+.nbd-case-study .nbd-guest-number {
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #dfc69e;
+  margin: 0 0 10px;
+}
+
+.nbd-case-study .nbd-guest-group h4 {
+  font: 300 1.5rem/1.3 Newsreader,Georgia,serif;
+  color: #f2e4d3;
+  min-height: 64px;
+  margin: 0 0 22px;
+}
+
+.nbd-case-study .nbd-guest-appreciation .editorial-image {
+  aspect-ratio: 2048/1365 !important;
+  height: auto;
+  border: 0;
+  border-radius: 18px;
+}
+
+.nbd-case-study .nbd-guest-primary-poster {
+  width: min(100%,340px);
+  margin: 0 auto;
+}
+
+.nbd-case-study .nbd-guest-primary-poster .editorial-image {
+  aspect-ratio: 4/5 !important;
+  height: auto;
+  border: 0;
+  border-radius: 18px;
+}
+
+.nbd-case-study .nbd-guest-group .editorial-image img {
+  object-fit: contain;
+}
+
+.nbd-case-study .nbd-guest-group figcaption {
+  font-size: .75rem;
+  line-height: 1.5;
+  padding: 8px 10px;
+}
+
+.nbd-case-study .nbd-guest-appreciation {
+  width: min(100%,600px);
+}
+
+@media(max-width: 900px) {
+  .nbd-case-study .nbd-guest-layout {
+    gap: 28px;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  .nbd-case-study .nbd-guest-group h4 {
+    font-size: 1.25rem;
+    min-height: 80px;
+  }
+}
+@media(max-width: 600px) {
+  :is(article.nbd-case-study,article.httyt-page) .case-reading {padding: 22px 20px; border-radius: 20px;}
+  .nbd-case-study .nbd-attendance-context {gap: 16px; padding: 18px;}
+  .nbd-case-study .nbd-booth-result {padding: 18px;}
+  .nbd-case-study .nbd-booth-result dl {gap: 14px;}
+  .nbd-case-study .nbd-booth-result dt {font-size: 1.375rem;}
+  .nbd-case-study .nbd-guest-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .nbd-case-study .nbd-guest-group h4 {
+    min-height: 0;
+  }
+  .nbd-case-study .nbd-guest-primary-poster {
+    width: min(100%,280px);
+    margin: 0;
+  }
+}

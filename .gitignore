@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Owner-supplied internal NBD evidence. Only reviewed excerpts may be public.
+**/NBD2026_EVIDENCE_SINGLE_FILE_HANDOFF.json
+/frontend/design/references/nbd2026-evidence/private/
+/frontend/design/references/nbd2026-trackers/

@@ -1,0 +1,207 @@
+import React, {useEffect, useRef, useState} from 'react';
+import {pageIdToHash} from '../router.ts';
+import {HttytAtmosphere} from '../components/HttytAtmosphere.tsx';
+import {HttytKyJourney} from '../components/HttytKyJourney.tsx';
+import {KY_PREPARATION, RAP_GUEST_PHOTOS, RAP_GUEST_ATTRIBUTION} from '../data/caseGuests2026.ts';
+import '../caseEditorial.css';
+import {HttytKyVideo} from '../components/HttytKyVideo.tsx';
+import {ProfessionalSnapshot} from '../components/ProfessionalSnapshot.tsx';
+import {HTTYT_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
+import {NextProjectPanel} from '../components/NextProjectPanel.tsx';
+import {HttytGallery, HttytPhoto} from '../components/HttytGallery.tsx';
+import {calendarSpan, approximatePreparationSpan, cyclicSelection} from '../httyt2026Interactions.ts';
+import {HTTYT_ACTS, HTTYT_CHAPTERS, HTTYT_CLOSING_PHOTO, HTTYT_OUTCOMES, HTTYT_RAP_WORLDS, HTTYT_REFLECTION, httytMedia, MONG_RESPONSIBILITIES, SHOW_RESPONSIBILITIES, WORKSHOP_RESPONSIBILITIES} from '../data/httyt2026.ts';
+import '../httyt2026.css';
+import '../caseSnapshot.css';
+
+function goToChapter(id: string) {
+  const chapter = document.getElementById(id);
+  chapter?.focus({preventScroll: true});
+  chapter?.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+}
+
+function ResponsibilityGroups({groups}: {groups: typeof MONG_RESPONSIBILITIES}) {
+  return <div className="httyt-responsibilities">{groups.map(group => <div key={group.title}><h4>{group.title}</h4><ul>{group.items.map(item => <li key={item}>{item}</li>)}</ul></div>)}</div>;
+}
+function ChapterNav({active}: {active: number}) {
+  const [expanded, setExpanded] = useState(false);
+  const toggle = useRef<HTMLButtonElement>(null);
+  const nav = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!expanded) return;
+    const outside = (event: PointerEvent) => {if (!nav.current?.contains(event.target as Node)) setExpanded(false);};
+    document.addEventListener('pointerdown', outside);
+    return () => document.removeEventListener('pointerdown', outside);
+  }, [expanded]);
+  return <nav ref={nav} className="httyt-chapter-nav" aria-label="HTTYT chapters" data-expanded={expanded}
+    onKeyDown={event => {if (event.key === 'Escape' && expanded) {setExpanded(false); toggle.current?.focus();}}}>
+    <button ref={toggle} type="button" className="httyt-chapter-toggle" aria-expanded={expanded} aria-controls="httyt-chapter-list" onClick={() => setExpanded(value => !value)}>Chapters · {HTTYT_CHAPTERS[active].label}<span aria-hidden="true">{expanded ? '−' : '+'}</span></button>
+    <ol id="httyt-chapter-list">{HTTYT_CHAPTERS.map((chapter, index) => <li key={chapter.id}>
+      <button type="button" aria-label={`Chapter ${index + 1}: ${chapter.label}`} aria-current={active === index ? 'location' : undefined}
+        aria-controls={chapter.id} onClick={() => {setExpanded(false); goToChapter(chapter.id);}}><span>{chapter.label}</span><i aria-hidden="true"/></button>
+    </li>)}</ol>
+  </nav>;
+}
+
+export function RapWorlds({world, setWorld}: {world: 'workshop' | 'show'; setWorld: (value: 'workshop' | 'show') => void}) {
+  const switches = useRef<Array<HTMLButtonElement | null>>([]);
+  const select = (next: 'workshop' | 'show') => {
+    if (next === world) return;
+    setWorld(next);
+  };
+  return <div className="httyt-rap-worlds" data-world={world}>
+    <div className="httyt-world-switch" role="tablist" aria-label="Choose the Rạp experience" onKeyDown={event => {
+      const current = switches.current.indexOf(event.target as HTMLButtonElement);
+      if (current < 0) return;
+      const next = cyclicSelection(current, event.key, 2);
+      if (next === null) return;
+      event.preventDefault();
+      select(next === 0 ? 'workshop' : 'show'); switches.current[next]?.focus({preventScroll: true});
+    }}>
+      {(['workshop', 'show'] as const).map((item, index) => <button
+        ref={element => {switches.current[index] = element;}} type="button" key={item}
+        id={`httyt-tab-${item}`} role="tab" className="httyt-world-tab" aria-selected={world === item} tabIndex={world === item ? 0 : -1} aria-controls={`httyt-world-${item}`}
+        onClick={() => select(item)}>{item === 'workshop' ? 'Workshop' : 'Guitar Show'}</button>)}
+    </div>
+    <div className="httyt-active-stage">
+      {(['workshop', 'show'] as const).map(item => {
+        const scene = HTTYT_RAP_WORLDS[item];
+        const groups = item === 'workshop' ? WORKSHOP_RESPONSIBILITIES : SHOW_RESPONSIBILITIES;
+        const supporting = item === 'show' ? [{id: 'httyt-rap-live-stage-side', caption: 'Live stage · Rạp Guitar Show'}, scene.supporting[1]] : scene.supporting;
+        const supportingMedia = <div className="httyt-supporting-frames" data-rap-anchor="supporting"><div className="httyt-media-rail">{supporting.map(photo => <HttytPhoto key={photo.id} {...photo}/>)}</div></div>;
+        return <section id={`httyt-world-${item}`} key={item} role="tabpanel" tabIndex={world === item ? 0 : -1} className={`httyt-stage-layer httyt-world-${item}`}
+          data-active={world === item} aria-hidden={world !== item} inert={world !== item}
+          aria-labelledby={`httyt-tab-${item}`}>
+          <HttytGallery photos={[scene.primary, ...supporting, ...(item === 'show' ? RAP_GUEST_PHOTOS : [])]} label={item === 'workshop' ? 'Workshop photographs' : 'Guitar Show photographs'}>
+          <header className="httyt-world-heading" data-rap-anchor="intro">
+            <div><h3 id={`httyt-world-title-${item}`}>{scene.title}</h3><p>{scene.line}</p></div>
+            {item === 'show' && <p className="httyt-sold-out"><strong>SOLD OUT</strong><span>Guitar Show · Collective program result</span></p>}
+          </header>
+          <div className="httyt-world-body"><div className="httyt-stage-media" data-rap-anchor="photography">
+            <HttytPhoto {...scene.primary} className="httyt-primary-photo"/>
+            {supportingMedia}
+          </div>
+          <div className="httyt-workshop-side"><div className={`httyt-world-contribution ${item === 'workshop' ? 'httyt-contribution-strip' : 'case-reading'}`} data-rap-anchor="contribution"><p className="httyt-eyebrow">My contribution · Event Department</p><ResponsibilityGroups groups={groups}/></div></div></div>
+          {item === 'show' && <aside className="httyt-rap-guests" aria-labelledby="httyt-rap-guests-title">
+            <header><p className="httyt-eyebrow">Sharing the Stage</p><h3 id="httyt-rap-guests-title">Guest Performers &amp; Collaborators</h3></header>
+            <div className="httyt-rap-guest-photos">{RAP_GUEST_PHOTOS.map(photo => <HttytPhoto key={photo.id} {...photo}/>)}</div>
+            <p className="httyt-guest-attribution">{RAP_GUEST_ATTRIBUTION}</p>
+          </aside>}
+          </HttytGallery>
+        </section>;
+      })}
+    </div>
+  </div>;
+}
+
+export function Httyt2026Page() {
+  const [active, setActive] = useState(0);
+  const [world, setWorld] = useState<'workshop' | 'show'>('workshop');
+  const page = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const header = document.querySelector<HTMLElement>('.theatre-header');
+    if (!header) return;
+    const measure = () => page.current?.style.setProperty('--httyt-header-height', `${header.getBoundingClientRect().height}px`);
+    const observer = new ResizeObserver(measure); observer.observe(header); measure();
+    return () => observer.disconnect();
+  }, []);
+  useEffect(() => {
+    const scenes = HTTYT_CHAPTERS.map(item => document.getElementById(item.id));
+    let frame = 0, lastActive = -1;
+    const read = () => {
+      frame = 0; let current = 0;
+      scenes.forEach((scene, index) => {if (scene && scene.getBoundingClientRect().top <= window.innerHeight * .35) current = index;});
+      if (current !== lastActive) {lastActive = current; setActive(current);}
+    };
+    const schedule = () => {if (!frame) frame = requestAnimationFrame(read);};
+    read(); window.addEventListener('scroll', schedule, {passive: true}); window.addEventListener('resize', schedule);
+    return () => {cancelAnimationFrame(frame); window.removeEventListener('scroll', schedule); window.removeEventListener('resize', schedule);};
+  }, []);
+  const poster = httytMedia('httyt-official-poster');
+  const openingScene = httytMedia('rap-show-stage-rehearsal');
+  const playbill = {id: poster.id, caption: 'Official Mộng Rạp Ký playbill'};
+  const atmosphere = httytMedia(active < 2 ? openingScene.id : active === 2 ? poster.id : active === 4 || active === 5 ? 'ky-outdoor-games' : active === 6 ? HTTYT_CLOSING_PHOTO.id : world === 'show' ? 'httyt-rap-live-stage-side' : 'rap-workshop-welcome-sign');
+  return <article ref={page} className="httyt-page" data-chapter={active} data-world={world}>
+    <HttytAtmosphere scene={{src: atmosphere.src, tone: active === 4 || active === 5 ? 'community' : active === 2 ? 'amber' : 'stage', focal: atmosphere.focalPoint.desktop, mobileFocal: atmosphere.focalPoint.mobile}}/>
+    <ChapterNav active={active}/>
+    <section id="httyt-opening" tabIndex={-1} className="httyt-opening" aria-labelledby="httyt-title">
+      <div className="httyt-opening-visual" aria-hidden="true"><img className="httyt-opening-scene" src={openingScene.src} width={openingScene.width} height={openingScene.height} alt="" loading="eager" fetchPriority="high" decoding="async"/></div>
+      <div className="httyt-shell httyt-opening-inner">
+        <a className="httyt-back" href={pageIdToHash('experience/uehg')}>Back to UEHG</a>
+        <header className="httyt-opening-copy">
+          <p className="httyt-eyebrow">UEH Guitar Club · 2026</p>
+          <p className="httyt-project-name">Hành Trình Trao Yêu Thương 2026</p>
+          <h1 id="httyt-title">Mộng<br/><em>Rạp Ký.</em></h1>
+          <p className="httyt-deck">A Theatre of Three Acts</p>
+        </header>
+        <div className="httyt-playbill"><HttytGallery photos={[playbill]} label="Official playbill"><HttytPhoto {...playbill} priority/></HttytGallery></div>
+        <div className="httyt-hero-scope"><div><p className="httyt-role">Head of Event Department</p><p className="httyt-hero-context">April–June 2026 <span>Multi-stage charity initiative</span></p></div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <div className="httyt-shell httyt-snapshot-wrap"><ProfessionalSnapshot content={HTTYT_SNAPSHOT}/></div>
+
+    <section id="httyt-story" tabIndex={-1} className="httyt-section httyt-story" aria-labelledby="httyt-story-title">
+      <div className="httyt-shell">
+        <div className="httyt-story-intro"><header><p className="httyt-eyebrow">The Story</p><h2 id="httyt-story-title">More than an event.</h2></header>
+          <div className="httyt-story-context case-reading"><p>Organized by UEH Guitar Club, Hành Trình Trao Yêu Thương 2026 connects product-based fundraising, a workshop and Guitar Show, and charitable outreach through Mộng, Rạp and Ký.</p>
+          <p>As Head of Event Department, my contribution covered research, planning, task allocation, progress monitoring and coordination within the department’s scope.</p></div>
+        </div>
+        <div className="httyt-timeline" aria-label="Three acts on a shared April–June calendar"><div className="httyt-timeline-axis" aria-hidden="true"><span>11 April</span><span>May</span><span>June</span><span>12 June</span></div>{HTTYT_ACTS.map(act => {
+          const span = calendarSpan(act.start, act.end);
+          const preparation = span.point ? approximatePreparationSpan(act.end) : null;
+          return <button type="button" key={act.id} data-act={act.id} aria-current={HTTYT_CHAPTERS[active].id === act.id ? 'step' : undefined} onClick={() => goToChapter(act.id)}>
+            <span className="httyt-timeline-name">{act.name}<small>{act.purpose}</small><span className="httyt-timeline-date">{span.point ? 'Community Day · 12 June 2026' : act.dates}</span>{span.point && <span className="httyt-preparation-duration">{KY_PREPARATION.duration} of preparation beforehand</span>}</span>
+            <span className="httyt-timeline-track" aria-hidden="true"><i className={preparation ? 'httyt-estimated-duration' : undefined} style={{left: `${preparation?.left ?? span.left}%`, width: `${preparation?.width ?? span.width}%`}}/></span><span className="httyt-timeline-action">Explore {act.name}</span>
+          </button>;
+        })}</div><p className="httyt-note httyt-calendar-note">Mộng and Rạp overlapped in the program calendar.</p>
+      </div>
+    </section>
+
+    <section id="httyt-mong" tabIndex={-1} className="httyt-section httyt-mong" aria-labelledby="httyt-mong-title">
+      <div className="httyt-shell httyt-market">
+        <header className="httyt-market-copy">
+          <p className="httyt-eyebrow">Mộng · 11 April – 17 May 2026</p>
+          <h2 id="httyt-mong-title">From Planning<br/><em>to Purpose.</em></h2>
+          <div className="httyt-profit httyt-fundraising-note"><p className="httyt-eyebrow">Collective fundraising outcome</p><strong><span>VND</span> {HTTYT_OUTCOMES.fundraisingSalesProfit.toLocaleString('en-US')}</strong><p>Recorded fundraising sales profit</p><small>Mộng · Product-based fundraising</small></div>
+        </header>
+        <div className="httyt-workstreams case-reading"><p className="httyt-eyebrow">My contribution · Fundraising strategy</p><ol>{MONG_RESPONSIBILITIES.map((group, index) => <li key={group.title}><span className="httyt-workstream-step" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span><div><h3>{index === 2 ? 'Performance Tracking' : group.title}</h3><ul>{group.items.map(item => <li key={item}>{item}</li>)}</ul></div></li>)}</ol></div>
+      </div>
+    </section>
+
+    <section id="httyt-rap" tabIndex={-1} className="httyt-section httyt-rap" aria-labelledby="httyt-rap-title">
+      <div className="httyt-shell"><header className="httyt-section-heading"><p className="httyt-eyebrow">Rạp · 24 April – 23 May 2026</p>
+        <h2 id="httyt-rap-title">Two Worlds,<br/><em>One Production.</em></h2></header>
+        <RapWorlds world={world} setWorld={setWorld}/>
+      </div>
+    </section>
+
+    <section id="httyt-ky" tabIndex={-1} className="httyt-ky" aria-labelledby="httyt-ky-title">
+      <header className="httyt-shell httyt-ky-opening"><p className="httyt-eyebrow">Ký · Community Day · 12 June 2026</p><h2 id="httyt-ky-title">The purpose,<br/><em>beyond the production.</em></h2></header>
+      <div className="httyt-shell httyt-documentary"><HttytKyJourney/><HttytKyVideo/></div>
+    </section>
+
+    <section id="httyt-reflection" tabIndex={-1} className="httyt-section httyt-reflection" aria-labelledby="httyt-reflection-title">
+      <div className="httyt-shell httyt-reflection-inner"><header><p className="httyt-eyebrow">Professional Reflection</p><h2 id="httyt-reflection-title">From lessons<br/><em>to action.</em></h2><a className="httyt-text-link" href={pageIdToHash('experience/uehg/nbd-2026')}>Previous experience · Nơi Bắt Đầu 2026</a></header>
+        <div className="httyt-reflection-copy case-reading">{HTTYT_REFLECTION.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>
+      </div>
+    </section>
+
+    <section id="httyt-final-bow" tabIndex={-1} className="httyt-section httyt-final-bow" aria-labelledby="httyt-final-title">
+      <div className="httyt-shell"><div className="httyt-closing">
+        <HttytGallery photos={[HTTYT_CLOSING_PHOTO]} label="HTTYT production photograph"><HttytPhoto {...HTTYT_CLOSING_PHOTO}/></HttytGallery>
+        <div className="httyt-closing-copy case-reading"><p className="httyt-eyebrow">Final Bow · Collective outcomes</p><h2 id="httyt-final-title">From making it happen<br/><em>to making it matter.</em></h2>
+        <p className="httyt-closing-takeaway">Structured preparation, effective delegation, and the ability to connect people and resources toward a shared purpose.</p>
+        <dl className="httyt-final-highlights"><div><dt>16.6M <small>VND</small></dt><dd>Fundraising sales profit<span>VND 16,614,000 · Collective outcome</span></dd></div>
+        <div><dt>SOLD OUT</dt><dd>Guitar Show<span>Collective program result</span></dd></div>
+        <div><dt>388</dt><dd>Recorded educational support gift packages<span>80 support + 308 encouragement packages</span></dd></div>
+      </dl>
+      </div></div>
+      <div className="case-ending"><a className="httyt-back" href={pageIdToHash('experience/uehg')}>Back to UEHG</a><NextProjectPanel page="experience/uehg/nbd-2026" title="Nơi Bắt Đầu 2026 — Ngược Dòng" image="/media/nbd2026/stage-title.webp"/></div>
+      </div>
+    </section>
+  </article>;
+}

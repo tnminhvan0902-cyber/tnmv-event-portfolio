@@ -1,0 +1,329 @@
+{
+  "design": "layered-guide-loft-4",
+  "desktop": {
+    "file": "velvet-curtains.glb",
+    "bytes": 2042508,
+    "sha256": "d1f6d881b379ed51e101aef62780523ca7eb802511522eca9c2ab71e0c6e6e77",
+    "stats": [
+      {
+        "side": "left",
+        "layer": "front",
+        "vertices": 12274,
+        "triangles": 22112,
+        "bounds": {
+          "min": [
+            -18.012401580810547,
+            0.06568989157676697,
+            -0.0623956173658371
+          ],
+          "max": [
+            -5.998208045959473,
+            14.891718864440918,
+            2.2976131439208984
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "front",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.7979310344827586
+        }
+      },
+      {
+        "side": "left",
+        "layer": "middle",
+        "vertices": 3578,
+        "triangles": 5936,
+        "bounds": {
+          "min": [
+            -15.010318756103516,
+            0.01899999938905239,
+            -0.8092794418334961
+          ],
+          "max": [
+            -9.183176040649414,
+            14.891112327575684,
+            1.51889967918396
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "middle",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.3351724137931035
+        }
+      },
+      {
+        "side": "left",
+        "layer": "rear",
+        "vertices": 6020,
+        "triangles": 10292,
+        "bounds": {
+          "min": [
+            -14.65541934967041,
+            0.01899999938905239,
+            -1.2914825677871704
+          ],
+          "max": [
+            -8.934659957885742,
+            14.890711784362793,
+            0.7353309392929077
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "rear",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.08827586206896551
+        }
+      },
+      {
+        "side": "right",
+        "layer": "front",
+        "vertices": 12274,
+        "triangles": 22112,
+        "bounds": {
+          "min": [
+            5.998287200927734,
+            0.06626638770103455,
+            -0.039878733456134796
+          ],
+          "max": [
+            18.01192855834961,
+            14.891656875610352,
+            2.2983620166778564
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "front",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.8110344827586207
+        }
+      },
+      {
+        "side": "right",
+        "layer": "middle",
+        "vertices": 3578,
+        "triangles": 5936,
+        "bounds": {
+          "min": [
+            9.182307243347168,
+            0.01900588721036911,
+            -0.7691009044647217
+          ],
+          "max": [
+            15.009862899780273,
+            14.890829086303711,
+            1.524999737739563
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "middle",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.34620689655172415
+        }
+      },
+      {
+        "side": "right",
+        "layer": "rear",
+        "vertices": 6020,
+        "triangles": 10292,
+        "bounds": {
+          "min": [
+            8.933786392211914,
+            0.01899999938905239,
+            -1.2547059059143066
+          ],
+          "max": [
+            14.655176162719727,
+            14.890610694885254,
+            0.7328190207481384
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "rear",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.10551724137931034
+        }
+      }
+    ]
+  },
+  "compact": {
+    "file": "velvet-curtains-mobile.glb",
+    "bytes": 1010284,
+    "sha256": "d406c4872baebc891a54d00973ae0d71ba36cc9c8866fc7b91358b69c6cec1b2",
+    "stats": [
+      {
+        "side": "left",
+        "layer": "front",
+        "vertices": 5610,
+        "triangles": 9616,
+        "bounds": {
+          "min": [
+            -18.70734977722168,
+            0.06575997173786163,
+            -0.05460454896092415
+          ],
+          "max": [
+            -7.455365180969238,
+            14.891592979431152,
+            2.2975926399230957
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "front",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.7572413793103449
+        }
+      },
+      {
+        "side": "left",
+        "layer": "middle",
+        "vertices": 2098,
+        "triangles": 3296,
+        "bounds": {
+          "min": [
+            -15.91262149810791,
+            0.019115034490823746,
+            -0.8173428773880005
+          ],
+          "max": [
+            -9.189871788024902,
+            14.890826225280762,
+            1.5065807104110718
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "middle",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.31724137931034485
+        }
+      },
+      {
+        "side": "left",
+        "layer": "rear",
+        "vertices": 3200,
+        "triangles": 5196,
+        "bounds": {
+          "min": [
+            -15.503535270690918,
+            0.01899999938905239,
+            -1.2905447483062744
+          ],
+          "max": [
+            -8.934699058532715,
+            14.890606880187988,
+            0.7404897809028625
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "rear",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.16413793103448276
+        }
+      },
+      {
+        "side": "right",
+        "layer": "front",
+        "vertices": 5610,
+        "triangles": 9616,
+        "bounds": {
+          "min": [
+            7.455839157104492,
+            0.06631583720445633,
+            -0.03624308481812477
+          ],
+          "max": [
+            18.707393646240234,
+            14.891505241394043,
+            2.2983322143554688
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "front",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.7558620689655172
+        }
+      },
+      {
+        "side": "right",
+        "layer": "middle",
+        "vertices": 2098,
+        "triangles": 3296,
+        "bounds": {
+          "min": [
+            9.189215660095215,
+            0.019115086644887924,
+            -0.7337977290153503
+          ],
+          "max": [
+            15.912763595581055,
+            14.89065170288086,
+            1.4665508270263672
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "middle",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.31655172413793103
+        }
+      },
+      {
+        "side": "right",
+        "layer": "rear",
+        "vertices": 3200,
+        "triangles": 5196,
+        "bounds": {
+          "min": [
+            8.933833122253418,
+            0.01899999938905239,
+            -1.2539265155792236
+          ],
+          "max": [
+            15.50377082824707,
+            14.890594482421875,
+            0.7383341193199158
+          ]
+        },
+        "contactOcclusion": {
+          "layer": "rear",
+          "method": "two-ray visibility to existing grazing light, coarse occluder shells, bilinear 25x29 samples",
+          "samples": 725,
+          "min": 0,
+          "max": 1,
+          "mean": 0.17793103448275863
+        }
+      }
+    ]
+  }
+}

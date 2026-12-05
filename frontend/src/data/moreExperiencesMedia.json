@@ -1,0 +1,238 @@
+{
+    "sourceBundle":  "More_Experiences_Complete_Media_For_Codex.zip",
+    "proposalSource":  "PROPOSAL NMSK.pdf",
+    "pdf":  {
+                "src":  "/documents/boats-the-musical-highlights.pdf",
+                "source":  "BOATS_Selected_Proposal_Highlights_V2.pdf",
+                "proposalPages":  [
+                                      1,
+                                      6,
+                                      13,
+                                      17,
+                                      18,
+                                      24,
+                                      25,
+                                      26,
+                                      21,
+                                      36,
+                                      37,
+                                      41,
+                                      47,
+                                      60,
+                                      61
+                                  ],
+                "sha256":  "2c45408b045875fae97e34c766a6378b74f151cf0c51aae3b2be7cd445bd5787"
+            },
+    "assets":  {
+                   "BOATS-01":  {
+                                    "src":  "/media/more-experiences/boats/page-01.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Cover",
+                                    "sha256":  "086b44bb1fbcfd91e0c2b9f60a93fc16eb76ae9daf301ca7b7cc67f2f93b2a7e",
+                                    "proposalPage":  1
+                                },
+                   "BOATS-06":  {
+                                    "src":  "/media/more-experiences/boats/page-06.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Interplay Productions concept",
+                                    "sha256":  "d95893da5bd016398b727f1b64dddfac7f211f52c4226bde7780a89658245410",
+                                    "proposalPage":  6
+                                },
+                   "BOATS-08":  {
+                                    "src":  "/media/more-experiences/boats/page-08.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Project overview / 5W1H",
+                                    "sha256":  "8ed89db8077a4316fb1783f80b6024c8ca24c9c21edbd29d8d52062ea5fdbad0",
+                                    "proposalPage":  8
+                                },
+                   "BOATS-13":  {
+                                    "src":  "/media/more-experiences/boats/page-13.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Big Idea",
+                                    "sha256":  "73f89ffe55cc06127eaee60e755627369c566006abb6d0814ad95c65ff4805d9",
+                                    "proposalPage":  13
+                                },
+                   "BOATS-17":  {
+                                    "src":  "/media/more-experiences/boats/page-17.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Key Visual",
+                                    "sha256":  "e3c036a8795253c39575bb1194ec25225b70efb2315adc99cfea3fd7a7167f4e",
+                                    "proposalPage":  17
+                                },
+                   "BOATS-18":  {
+                                    "src":  "/media/more-experiences/boats/page-18.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Merchandise",
+                                    "sha256":  "39e73a187d364710533a3259ef61e4fb64360ccf2cd7aa9f35d9c7a5cd3f7634",
+                                    "proposalPage":  18
+                                },
+                   "BOATS-21":  {
+                                    "src":  "/media/more-experiences/boats/page-21.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Audience Journey",
+                                    "sha256":  "f1032e40e6bdc37ad0113c83911e4f0f350d9d9ab86a36487021188fdce911cc",
+                                    "proposalPage":  21
+                                },
+                   "BOATS-24":  {
+                                    "src":  "/media/more-experiences/boats/page-24.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Website introduction",
+                                    "sha256":  "bbc928bb5fb0a6c1c2853b070b4099c4befed238bd670d0efddadd7c0391e3eb",
+                                    "proposalPage":  24
+                                },
+                   "BOATS-25":  {
+                                    "src":  "/media/more-experiences/boats/page-25.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Homepage and ticket information",
+                                    "sha256":  "a7aae8f2719378ec260d1ca2c63258e06b99e8623da804b4a37c31575e842032",
+                                    "proposalPage":  25
+                                },
+                   "BOATS-26":  {
+                                    "src":  "/media/more-experiences/boats/page-26.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Booking and merchandise",
+                                    "sha256":  "f6783a0e1baf667564fee2a1af8873cbf9071c9b41f6cda2857f2f42e3297ffa",
+                                    "proposalPage":  26
+                                },
+                   "BOATS-29":  {
+                                    "src":  "/media/more-experiences/boats/page-29.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Simulated checkout; sample payment block masked",
+                                    "sha256":  "b77b61c5b2fe6ece415cdc690eb53e75ab1e585853653972330e5957a6a94c89",
+                                    "proposalPage":  29
+                                },
+                   "BOATS-36":  {
+                                    "src":  "/media/more-experiences/boats/page-36.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Work Breakdown Structure",
+                                    "sha256":  "a07398da7f1cd8f6abbf46c73c7059160b97f189a9bcfc8abce4db118da57166",
+                                    "proposalPage":  36
+                                },
+                   "BOATS-37":  {
+                                    "src":  "/media/more-experiences/boats/page-37.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Gantt chart",
+                                    "sha256":  "44b48a5c311dd80e1bcd665db9b22f7d4d6ca2a3072e734bb26d013dfc56e62b",
+                                    "proposalPage":  37
+                                },
+                   "BOATS-41":  {
+                                    "src":  "/media/more-experiences/boats/page-41.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Master Layout",
+                                    "sha256":  "d5b34074d96a55564b4310f96567bdf18f0b10b41753716c6fb9b7052c87d07f",
+                                    "proposalPage":  41
+                                },
+                   "BOATS-47":  {
+                                    "src":  "/media/more-experiences/boats/page-47.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Proposed ticket pricing",
+                                    "sha256":  "48c84037e6b26367e2ed0fccaf0bd9007eb293b52142077939736e2d09a80173",
+                                    "proposalPage":  47
+                                },
+                   "BOATS-57":  {
+                                    "src":  "/media/more-experiences/boats/page-57.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Detailed expense estimates",
+                                    "sha256":  "938c89a226e58339440fc49c95d7461ff0071aefd96d79cc0612b83c149b3b05",
+                                    "proposalPage":  57
+                                },
+                   "BOATS-60":  {
+                                    "src":  "/media/more-experiences/boats/page-60.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Projected cost summary",
+                                    "sha256":  "430206ab7aef5163bf8fb18b0d0b2091832b08d6828088e763b6cea9ab928419",
+                                    "proposalPage":  60
+                                },
+                   "BOATS-61":  {
+                                    "src":  "/media/more-experiences/boats/page-61.jpg",
+                                    "source":  "PROPOSAL NMSK.pdf",
+                                    "width":  2880,
+                                    "height":  1620,
+                                    "description":  "Projected revenue and Base Case",
+                                    "sha256":  "a83732b308d02250524e6b4d96a525b3afceae338170b638fc5a990e96e66746",
+                                    "proposalPage":  61
+                                },
+                   "TSMT-01":  {
+                                   "src":  "/media/more-experiences/tiep-suc-mua-thi/entrance-support.jpg",
+                                   "source":  "originals/tiep_suc_mua_thi_2025/513766898_1129961712498710_2321261546927490719_n.jpg",
+                                   "width":  2048,
+                                   "height":  1366,
+                                   "description":  "Entrance / Volunteer support",
+                                   "sha256":  "849007920ac84e24d41e4178082203ecdb092582e55882232266d0ac050a96a8"
+                               },
+                   "TSMT-02":  {
+                                   "src":  "/media/more-experiences/tiep-suc-mua-thi/team-cheering.jpg",
+                                   "source":  "originals/tiep_suc_mua_thi_2025/513936463_1129963142498567_409977712458128587_n.jpg",
+                                   "width":  2048,
+                                   "height":  1365,
+                                   "description":  "Main / Volunteer team cheering",
+                                   "sha256":  "fb8962df4bf0a9db257f6d62ff6f46bd1b0ba440e7d66574c032b3f10f21ae3e"
+                               },
+                   "TSMT-03":  {
+                                   "src":  "/media/more-experiences/tiep-suc-mua-thi/rain-assistance.jpg",
+                                   "source":  "originals/tiep_suc_mua_thi_2025/514264696_1133284352166446_1088736078420374541_n.jpg",
+                                   "width":  1280,
+                                   "height":  854,
+                                   "description":  "Support / Assistance in rain",
+                                   "sha256":  "253be8c63efb1eba793b0319db9bd2696ee93493244e609330cf5d24dc5a6322"
+                               },
+                   "XDV-01":  {
+                                  "src":  "/media/more-experiences/xich-dao-vuong/group-photo.jpg",
+                                  "source":  "originals/xich_dao_vuong_2024/490669567_1114600780707504_857646884402089286_n.jpg",
+                                  "width":  2048,
+                                  "height":  1365,
+                                  "description":  "Group / Event closing photograph",
+                                  "sha256":  "cd377bd5e11e393c851274fb9bfa0cde26c04331e3130ccf34280307339f1dd5"
+                              },
+                   "XDV-02":  {
+                                  "src":  "/media/more-experiences/xich-dao-vuong/pathfinder-stage.jpg",
+                                  "source":  "originals/xich_dao_vuong_2024/490267429_1114600880707494_7992534496585463858_n.jpg",
+                                  "width":  2048,
+                                  "height":  1365,
+                                  "description":  "Stage / The Pathfinder overview",
+                                  "sha256":  "28c0be4d4464822451a3123f302b13e9d80fdf2701f677811d2af77e202d465c"
+                              },
+                   "XDV-03":  {
+                                  "src":  "/media/more-experiences/xich-dao-vuong/stage-angle.jpg",
+                                  "source":  "originals/xich_dao_vuong_2024/490770514_1114601097374139_6655550202351391807_n.jpg",
+                                  "width":  2048,
+                                  "height":  1365,
+                                  "description":  "Stage / Guest interaction",
+                                  "sha256":  "553bfdf503f94ff3c152f0024ccc8cf3c7073a9047f4dea57c82c8be77d6fb82"
+                              }
+               }
+}

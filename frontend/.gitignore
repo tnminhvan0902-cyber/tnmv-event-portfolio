@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.vercel/
+*.log
+.env*
+!.env.example
+.DS_Store
+
+# Internal production sources; safe excerpts live under public/media/nbd2026/evidence.
+design/references/nbd2026-evidence/private/
+design/references/nbd2026-trackers/

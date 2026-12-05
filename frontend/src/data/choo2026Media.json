@@ -1,0 +1,669 @@
+{
+  "project": "CHOO Communications x PEPSI 2026",
+  "sourceBrief": "design/references/choo2026/APPROVED_IMPLEMENTATION_BRIEF.txt",
+  "audit": {
+    "filesScanned": 16863,
+    "rasterFilesOutsideDependenciesAndBuild": 412,
+    "archivesInspected": 36,
+    "eventPhotosLocated": 18,
+    "anonymousSourceImagesVisuallyReviewed": 39,
+    "additionalArchiveImages": 0,
+    "internalDocumentsLocated": 0,
+    "mockupLocated": false,
+    "originalsPreserved": true,
+    "expectedHandoffPhotos": 18,
+    "eventOriginalPhotosLocated": 0,
+    "contactSheetPreviewsPrepared": 0,
+    "handoffSource": "CHOO_2026_MEDIA_MANIFEST.json",
+    "personalPhotoSubjectConfirmed": true,
+    "restoredFromSingleFileBundle": 18,
+    "allTransferHashesVerified": true
+  },
+  "assets": [
+    {
+      "id": "hero",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/activation-gateway-day.webp",
+      "publicPath": "/media/choo2026/campaign/activation-gateway-day.webp",
+      "category": "Event Atmosphere",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Hero alternative / Campaign overview",
+      "focalPoint": {
+        "desktop": "50% 52%",
+        "mobile": "50% 52%"
+      },
+      "caption": "The PEPSI activation gateway and visitors at Nguyen Hue Walking Street",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "caad9df2be1c0e51cec839d7074ce48eca78d417172fe05542ae64070d5bec72",
+      "canonicalTarget": "/media/choo2026/campaign/activation-gateway-day.webp",
+      "originalFilename": "HAI05389.jpg",
+      "expectedOriginalSha256": "ad2da02eb5dc37d79d8eb3637cdd98477cd4b3fecceffca53a7b6eadd9fa7f82",
+      "expectedWebpSha256": "caad9df2be1c0e51cec839d7074ce48eca78d417172fe05542ae64070d5bec72",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Image of actual event; use only as campaign context",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "activation-avenue-wide",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/activation-avenue-wide.webp",
+      "publicPath": "/media/choo2026/campaign/activation-avenue-wide.webp",
+      "category": "Event Atmosphere",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Campaign overview / spatial context",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Visitors and installations along the activation avenue",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "cbdd48cb5209c44f26feced782558f9f6052946143274147d725d8fe37a55508",
+      "canonicalTarget": "/media/choo2026/campaign/activation-avenue-wide.webp",
+      "originalFilename": "HAI05468.jpg",
+      "expectedOriginalSha256": "124b16478a430eb16a13720c4487629cea8efd44c75ef16b4f4e4d13fd5a0bfc",
+      "expectedWebpSha256": "cbdd48cb5209c44f26feced782558f9f6052946143274147d725d8fe37a55508",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Good context, avoid duplicate main hero",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "campaign-identity",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/experience-gateway-crowd.webp",
+      "publicPath": "/media/choo2026/campaign/experience-gateway-crowd.webp",
+      "category": "Guest Experience",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Customer journey context",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Visitors at the blue campaign experience gateway",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "523c89c1ffb046d1e77f69eb63e4ce8d0f65b3c8993cf3ed0c479d4f8884d2c7",
+      "canonicalTarget": "/media/choo2026/campaign/experience-gateway-crowd.webp",
+      "originalFilename": "HAI05472.jpg",
+      "expectedOriginalSha256": "3ed1bb91ea9b4cd4ed623ce9e30b585b2eb4b1af41d8826972aecc983d6fe135",
+      "expectedWebpSha256": "523c89c1ffb046d1e77f69eb63e4ce8d0f65b3c8993cf3ed0c479d4f8884d2c7",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Does not evidence personal management of all stations",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "peak-redemption",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/operations/redemption-queue-night.webp",
+      "publicPath": "/media/choo2026/operations/redemption-queue-night.webp",
+      "category": "Event Pressure",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Under Pressure main photographic candidate",
+      "focalPoint": {
+        "desktop": "50% 58%",
+        "mobile": "50% 58%"
+      },
+      "caption": "Evening visitors around the gift redemption area",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "6ccb50555aa6a42be858a62f3faef7b8c39af535eda82fdb6c4fac26d18f211c",
+      "canonicalTarget": "/media/choo2026/operations/redemption-queue-night.webp",
+      "originalFilename": "HAI06028.jpg",
+      "expectedOriginalSha256": "fa246cbf1baca895951171fe2f3944872c1b01ff89e529d1daaed2143078262e",
+      "expectedWebpSha256": "6ccb50555aa6a42be858a62f3faef7b8c39af535eda82fdb6c4fac26d18f211c",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "High-priority real peak-period atmosphere; exact date/peak sequence needs confirmation",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "giant-pepsi-can",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/giant-pepsi-can.webp",
+      "publicPath": "/media/choo2026/campaign/giant-pepsi-can.webp",
+      "category": "Campaign Identity",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Hero primary candidate",
+      "focalPoint": {
+        "desktop": "50% 54%",
+        "mobile": "50% 54%"
+      },
+      "caption": "The giant PEPSI can installation",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "71eee90558b7ea03c93ce866b91f28cabf4aac89a127b150331c3f7c8749eec1",
+      "canonicalTarget": "/media/choo2026/campaign/giant-pepsi-can.webp",
+      "originalFilename": "TNHA9290.jpg",
+      "expectedOriginalSha256": "83946373d1ca8458c8802753e0fc249c38e12f25c5fcd86337cd663e0bf71cbb",
+      "expectedWebpSha256": "71eee90558b7ea03c93ce866b91f28cabf4aac89a127b150331c3f7c8749eec1",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Strong identity; may use dark overlay for readable copy",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "official-jan18-schedule-art",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/official-jan18-schedule-art.webp",
+      "publicPath": "/media/choo2026/campaign/official-jan18-schedule-art.webp",
+      "category": "Campaign Identity",
+      "resolution": {
+        "width": 2048,
+        "height": 2048
+      },
+      "aspectRatio": "2048 / 2048",
+      "usage": "Internal reference, optional date context after clearance",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Original January 18 campaign schedule artwork",
+      "verificationStatus": "reference-only-hours-pending",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": false,
+      "publicDeploymentAllowed": false,
+      "sha256": "2ba38cde7a2595f13614d9a2bb49e82c698f308c2c9161e5f275ee06781059d6",
+      "canonicalTarget": "/media/choo2026/campaign/official-jan18-schedule-art.webp",
+      "originalFilename": "z7609280077310_92ec0e01c6f4681dbe9affb1948c7f3e.jpg",
+      "expectedOriginalSha256": "d8872e16b96ef17291a61611cb98fb14426d82e303532e60d3776366e0af3f82",
+      "expectedWebpSha256": "2ba38cde7a2595f13614d9a2bb49e82c698f308c2c9161e5f275ee06781059d6",
+      "originalResolution": {
+        "width": 2048,
+        "height": 2048
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Operational hour conflict in references: do not publish fixed hours without confirmation",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": false
+    },
+    {
+      "id": "branded-photo-frame-installation",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/branded-photo-frame-installation.webp",
+      "publicPath": "/media/choo2026/campaign/branded-photo-frame-installation.webp",
+      "category": "Campaign Identity",
+      "resolution": {
+        "width": 1920,
+        "height": 1920
+      },
+      "aspectRatio": "1920 / 1920",
+      "usage": "Supporting campaign identity",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Original campaign composite of the installation",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "9cadf6eb04e1e025cfa0c4d3bcab54f0a8fc6d57a8727625509943f7d979074e",
+      "canonicalTarget": "/media/choo2026/campaign/branded-photo-frame-installation.webp",
+      "originalFilename": "z7609280089053_d3f33ce268757c4964170d5bb8f26290.jpg",
+      "expectedOriginalSha256": "dcef87c99a95d87d3d53250a95f4c7f124027df111ee6514d52c619beadabb01",
+      "expectedWebpSha256": "9cadf6eb04e1e025cfa0c4d3bcab54f0a8fc6d57a8727625509943f7d979074e",
+      "originalResolution": {
+        "width": 1920,
+        "height": 1920
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Contains marketing border and text; do not treat as unframed raw photograph",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "inventory-operations",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/operations/branded-photo-frame-redemption.webp",
+      "publicPath": "/media/choo2026/operations/branded-photo-frame-redemption.webp",
+      "category": "Redemption Zone",
+      "resolution": {
+        "width": 1920,
+        "height": 1920
+      },
+      "aspectRatio": "1920 / 1920",
+      "usage": "Redemption booth supporting visual",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Original campaign composite of the gift redemption booth",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "9647f58c2fa002e0561ed58d677bce35299eeedb851fa597e07d022c653ae822",
+      "canonicalTarget": "/media/choo2026/operations/branded-photo-frame-redemption.webp",
+      "originalFilename": "z7609280090567_bb1671c93fa709de00d014c1ccdb567c.jpg",
+      "expectedOriginalSha256": "0dd97645db42c977148f0af257fa41c06949fa37532a987e5f2abfbb481be253",
+      "expectedWebpSha256": "9647f58c2fa002e0561ed58d677bce35299eeedb851fa597e07d022c653ae822",
+      "originalResolution": {
+        "width": 1920,
+        "height": 1920
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Border, labels and date are original part of composite",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "branded-photo-frame-experience",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/branded-photo-frame-experience.webp",
+      "publicPath": "/media/choo2026/campaign/branded-photo-frame-experience.webp",
+      "category": "Guest Experience",
+      "resolution": {
+        "width": 2000,
+        "height": 2000
+      },
+      "aspectRatio": "2000 / 2000",
+      "usage": "Supporting experience context",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Original campaign composite of visitor activities",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "6446e3f79ff6ea6ffa79ee582d90d488dbaeb410b332e6feb81c3efdb2e18eda",
+      "canonicalTarget": "/media/choo2026/campaign/branded-photo-frame-experience.webp",
+      "originalFilename": "z7609280096698_1e273075d12d554d6a54b472a964dfa0.jpg",
+      "expectedOriginalSha256": "22b21c0544f763cc64eea5b3ac76a86137b6dc4ef0d14852e8d644d9d635d6fb",
+      "expectedWebpSha256": "6446e3f79ff6ea6ffa79ee582d90d488dbaeb410b332e6feb81c3efdb2e18eda",
+      "originalResolution": {
+        "width": 2000,
+        "height": 2000
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Not an evidence of user managing all stations",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "guest-experience",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/branded-photo-frame-station.webp",
+      "publicPath": "/media/choo2026/campaign/branded-photo-frame-station.webp",
+      "category": "Guest Experience",
+      "resolution": {
+        "width": 2000,
+        "height": 2000
+      },
+      "aspectRatio": "2000 / 2000",
+      "usage": "Journey supporting visual",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Original campaign composite of an experience station",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "3c7d78d3bb13f8f580e8084702228ecafceea34b716282c459bddfbe17acaae7",
+      "canonicalTarget": "/media/choo2026/campaign/branded-photo-frame-station.webp",
+      "originalFilename": "z7609280101869_aafbe592bfc491f0dc01844e5151f39e.jpg",
+      "expectedOriginalSha256": "6383453e52f4dbf111d875034323f53f43b25e0c76b21323a6cb38ef838aea59",
+      "expectedWebpSha256": "3c7d78d3bb13f8f580e8084702228ecafceea34b716282c459bddfbe17acaae7",
+      "originalResolution": {
+        "width": 2000,
+        "height": 2000
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Do not publish operational sequence from photo alone",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "event-credits",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/team/operations-credits-tower.webp",
+      "publicPath": "/media/choo2026/team/operations-credits-tower.webp",
+      "category": "Operations Team",
+      "resolution": {
+        "width": 1536,
+        "height": 2048
+      },
+      "aspectRatio": "1536 / 2048",
+      "usage": "Credits evidence candidate",
+      "focalPoint": {
+        "desktop": "50% 33%",
+        "mobile": "50% 33%"
+      },
+      "caption": "Operations Team credits · Vân Trần",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "2aa9b0ae02b725db04caa5fafa10b6f487a628da56c0225585f61110cca11cc9",
+      "canonicalTarget": "/media/choo2026/team/operations-credits-tower.webp",
+      "originalFilename": "z7609280107935_20abccd67b7287a970b96fe7fd053352.jpg",
+      "expectedOriginalSha256": "44016e0e60e8633e841a9fc198df781c706d76c8dd4900d47152b02017ead850",
+      "expectedWebpSha256": "2aa9b0ae02b725db04caa5fafa10b6f487a628da56c0225585f61110cca11cc9",
+      "originalResolution": {
+        "width": 1536,
+        "height": 2048
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Verify exact relevant name and public reuse permission; readable version preferable",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true,
+      "captionScope": "The owner explicitly requested identification of VÂN TRẦN in the official Operations Team credits in the latest art-direction brief.",
+      "subjectVerification": "Owner-provided credits name, confirmed by the visible text in the original credits-tower photograph."
+    },
+    {
+      "id": "operations-credits-close",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/team/operations-credits-close.webp",
+      "publicPath": "/media/choo2026/team/operations-credits-close.webp",
+      "category": "Operations Team",
+      "resolution": {
+        "width": 960,
+        "height": 1280
+      },
+      "aspectRatio": "960 / 1280",
+      "usage": "Secondary credits image, avoid redundant use",
+      "focalPoint": {
+        "desktop": "50% 35%",
+        "mobile": "50% 35%"
+      },
+      "caption": "A closer view of the on-screen operations credits",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "7cd879732d8fdc46fc3b755f0867296985bb49c77c10b7fa5d6deb162789c551",
+      "canonicalTarget": "/media/choo2026/team/operations-credits-close.webp",
+      "originalFilename": "z7609280110803_608f46fa59f44434a0ba1daa7e3d9b33.jpg",
+      "expectedOriginalSha256": "6c080f6f7fdb865707b9f6dc313f88bed4fec6e4c11de2a61eb63f7c7ce60714",
+      "expectedWebpSha256": "7cd879732d8fdc46fc3b755f0867296985bb49c77c10b7fa5d6deb162789c551",
+      "originalResolution": {
+        "width": 960,
+        "height": 1280
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Lower resolution; do not enlarge beyond legibility",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "activation-audience-wide",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/campaign/activation-audience-wide.webp",
+      "publicPath": "/media/choo2026/campaign/activation-audience-wide.webp",
+      "category": "Supporting Context",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Event atmosphere / contextual visual",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "The wider activation audience; campaign context",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "8b2f689a1029dc453cd38955d1bba0b5aca43491adc0f5cdc5b1148d5be2448a",
+      "canonicalTarget": "/media/choo2026/campaign/activation-audience-wide.webp",
+      "originalFilename": "z7609280112977_2cac25a07707e98893eae336dbf92af6.jpg",
+      "expectedOriginalSha256": "1f7f86ddea8f4bca267debca47caa5cb77ad3d5cc7184449c198ff48946013ee",
+      "expectedWebpSha256": "8b2f689a1029dc453cd38955d1bba0b5aca43491adc0f5cdc5b1148d5be2448a",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Do not interpret all visible audience as redemption customers",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "personal-contribution",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/personal/frontline-guest-conversation.webp",
+      "publicPath": "/media/choo2026/personal/frontline-guest-conversation.webp",
+      "category": "Personal Contribution",
+      "resolution": {
+        "width": 2044,
+        "height": 1366
+      },
+      "aspectRatio": "2044 / 1366",
+      "usage": "My Role PRIMARY image candidate",
+      "focalPoint": {
+        "desktop": "50% 58%",
+        "mobile": "50% 58%"
+      },
+      "caption": "My participant-facing work at the Gift Redemption Zone",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "63ff8b32e0866fe1fa4be15438a4c3d95342a7c1a1b6dd1a875e6bc889505acd",
+      "canonicalTarget": "/media/choo2026/personal/frontline-guest-conversation.webp",
+      "originalFilename": "z7609280121663_bc1ca516c151cc80792a6949044ef908.jpg",
+      "expectedOriginalSha256": "05c79b1efacf6d4c96786bffbb987c74ed8973c17e3c25dab436422beebe476a",
+      "expectedWebpSha256": "63ff8b32e0866fe1fa4be15438a4c3d95342a7c1a1b6dd1a875e6bc889505acd",
+      "originalResolution": {
+        "width": 2044,
+        "height": 1366
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Confirm whether subject is portfolio owner before labeling as My Role",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true,
+      "subjectVerification": "Owner confirmed the person wearing the blue shirt and operational communication equipment in this photograph."
+    },
+    {
+      "id": "operations-team",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/team/operations-team-blue-stage.webp",
+      "publicPath": "/media/choo2026/team/operations-team-blue-stage.webp",
+      "category": "Operations Team",
+      "resolution": {
+        "width": 2048,
+        "height": 1366
+      },
+      "aspectRatio": "2048 / 1366",
+      "usage": "Closing team photograph candidate",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "The campaign team gathered at the stage",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "4901967329143120e5ce3cd87e4913cd2796d19e5c497ee3a28c9fd47297a445",
+      "canonicalTarget": "/media/choo2026/team/operations-team-blue-stage.webp",
+      "originalFilename": "z7609280129472_ca6151ce84a42e34b9cc3a69ae2a70b1.jpg",
+      "expectedOriginalSha256": "e56884e8ddfe48a3073dae4ed21c9e0c8cb1aee5cc0d4767c11a617651a3a685",
+      "expectedWebpSha256": "4901967329143120e5ce3cd87e4913cd2796d19e5c497ee3a28c9fd47297a445",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1366
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Do not identify owner from photo unless confirmed",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "redemption-zone",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/operations/redemption-guest-assistance.webp",
+      "publicPath": "/media/choo2026/operations/redemption-guest-assistance.webp",
+      "category": "Operations & Resources",
+      "resolution": {
+        "width": 2048,
+        "height": 1386
+      },
+      "aspectRatio": "2048 / 1386",
+      "usage": "Redemption/verification operations supporting image",
+      "focalPoint": {
+        "desktop": "50% 47%",
+        "mobile": "50% 47%"
+      },
+      "caption": "Guest assistance at the redemption area",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "267f70133765d136fc1401b2e1ce20e207765174d96e4b4f805fcacda9c491a0",
+      "canonicalTarget": "/media/choo2026/operations/redemption-guest-assistance.webp",
+      "originalFilename": "z7609280129973_7483418f67986d3d0e92d0bfd84ae6c2.jpg",
+      "expectedOriginalSha256": "8bec85d212889131892f947f4d3ecbdff43ef85386cede3b0ba3e1feca671057",
+      "expectedWebpSha256": "267f70133765d136fc1401b2e1ce20e207765174d96e4b4f805fcacda9c491a0",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1386
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Do not identify named staff or customers from image",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "peak-redemption-night-secondary",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/operations/peak-redemption-night.webp",
+      "publicPath": "/media/choo2026/operations/peak-redemption-night.webp",
+      "category": "Event Pressure",
+      "resolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "aspectRatio": "2048 / 1365",
+      "usage": "Under Pressure secondary image",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "Visitors and materials around the redemption counter at night",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "7a7baa844098aa316a84362db198c5e843a591319b43d1d438bdfad088f8d90d",
+      "canonicalTarget": "/media/choo2026/operations/peak-redemption-night.webp",
+      "originalFilename": "z7609280248463_b2d2ea9d5d7f3f414a632cec429827f3.jpg",
+      "expectedOriginalSha256": "2c2fdc6d943b32b743746f759c7cfa66465b22d5b280d2c208a968ec1a598659",
+      "expectedWebpSha256": "7a7baa844098aa316a84362db198c5e843a591319b43d1d438bdfad088f8d90d",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1365
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Good visual of busy redemption operations; no unverified wait-time claim",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "operations-team-orange-stage",
+      "sourcePath": "CHOO_2026_SINGLE_FILE_MEDIA_BUNDLE.json#files/team/operations-team-orange-stage.webp",
+      "publicPath": "/media/choo2026/team/operations-team-orange-stage.webp",
+      "category": "Operations Team",
+      "resolution": {
+        "width": 2048,
+        "height": 1366
+      },
+      "aspectRatio": "2048 / 1366",
+      "usage": "Closing group alternate",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "caption": "The campaign team at the orange-lit stage",
+      "verificationStatus": "verified",
+      "publicationStatus": "PENDING_OWNER_RIGHTS_REVIEW",
+      "localPreviewAllowed": true,
+      "publicDeploymentAllowed": false,
+      "sha256": "753db3df180c6e51518c66e3ae4717aa1e7348a1f4049e304a876d3155303b70",
+      "canonicalTarget": "/media/choo2026/team/operations-team-orange-stage.webp",
+      "originalFilename": "z7609280255778_0f50124bff89d19a858b2e8995050e92.jpg",
+      "expectedOriginalSha256": "1b778e0b52f50d2b27f7fae611ddec52711d6052cffd77cb9d454932d18bc2e8",
+      "expectedWebpSha256": "753db3df180c6e51518c66e3ae4717aa1e7348a1f4049e304a876d3155303b70",
+      "originalResolution": {
+        "width": 2048,
+        "height": 1366
+      },
+      "originalJpgLocated": false,
+      "sourceCautions": "Choose only one primary team group image",
+      "provenance": "verified-transfer-bundle-webp",
+      "renderInGallery": true
+    },
+    {
+      "id": "official-aftermovie-thumbnail",
+      "sourcePath": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=1hTiw_G1FZo&format=json",
+      "publicPath": "https://i.ytimg.com/vi/1hTiw_G1FZo/hqdefault.jpg",
+      "category": "Supporting Context",
+      "resolution": {
+        "width": 480,
+        "height": 360
+      },
+      "aspectRatio": "4:3",
+      "usage": "Official aftermovie link only; concert context, not proof of personal production responsibility",
+      "focalPoint": {
+        "desktop": "50% 58%",
+        "mobile": "50% 58%"
+      },
+      "caption": "Official aftermovie thumbnail supplied by YouTube; CHOO Communications",
+      "verificationStatus": "verified-external-video-thumbnail",
+      "publicationStatus": "external-official-thumbnail",
+      "sha256": "9f3fe269049ef597b2b2ebf40fe2ff6d7b8d04e1ae273f7266dae92727002c22"
+    }
+  ],
+  "aftermovie": {
+    "watch": "https://www.youtube.com/watch?v=1hTiw_G1FZo",
+    "title": "#pepsi  Ngan khoanh khac vang - Mang Tet ve nha | Aftermovie | CHOO Communications",
+    "author": "CHOO Communications",
+    "channel": "https://www.youtube.com/@choocommunications646",
+    "identityVerification": "YouTube watch-page search result and live official oEmbed response",
+    "verifiedDate": "2026-11-26",
+    "presentation": "external",
+    "embeddingStatus": "oEmbed provided an iframe; playback not verified, external link retained"
+  }
+}

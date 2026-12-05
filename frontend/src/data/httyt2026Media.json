@@ -1,0 +1,1352 @@
+{
+  "project": "HTTYT 2026 — Mộng Rạp Ký",
+  "missingFundraisingPhotos": true,
+  "mongMediaStatus": "No verified fundraising-sales photograph located. Use official artwork.",
+  "assets": [
+    {
+      "id": "httyt-official-poster",
+      "phase": "shared",
+      "originalUpload": "image(20261119-152944).png",
+      "classification": "verified",
+      "description": "Official Mộng Rạp Ký theatrical poster",
+      "available": true,
+      "src": "/media/httyt2026/shared/httyt-official-poster.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.poster",
+      "width": 512,
+      "height": 640,
+      "bytes": 63298,
+      "sha256": "a5dea9c48d836e3f1ddb5ce8e121482795d7a99feb5b09ee069ad102c51c8457",
+      "canonicalFilename": "httyt-official-poster.webp",
+      "destination": "public/media/httyt2026/shared/httyt-official-poster.webp",
+      "chapter": "httyt-opening",
+      "intendedUsage": "OPENING / HERO — Playbill chính; dùng ảnh nét foreground, không kéo giãn poster 512×640",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        512,
+        640
+      ],
+      "expectedOriginalSha256": "6efeedcc853b531ce61abf57576919fb0b98aba10f6e97591887c84264c5be69",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-opening",
+          "usage": "Official playbill",
+          "maxDisplayWidth": 300
+        }
+      ],
+      "actualAspectRatio": "512 / 640",
+      "visualRole": "Official playbill",
+      "maxForegroundWidth": 300
+    },
+    {
+      "id": "httyt-team-ueh",
+      "phase": "shared",
+      "originalUpload": "image(20261119-153919).png",
+      "classification": "unverified-event-context",
+      "description": "UEHG team group photograph at UEH anniversary backdrop",
+      "available": true,
+      "src": "/media/httyt2026/shared/httyt-team-ueh.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.team",
+      "width": 1250,
+      "height": 833,
+      "bytes": 101438,
+      "sha256": "dceee7c6cac4c22e5582df36e8f90f164ea5c221404cbbc1a8e4219272a007c3",
+      "canonicalFilename": "httyt-team-ueh.webp",
+      "destination": "public/media/httyt2026/shared/httyt-team-ueh.webp",
+      "chapter": null,
+      "intendedUsage": "OPTIONAL / CONTEXT — Ảnh nhóm trong bối cảnh UEH, KHÔNG xác nhận là đội hình riêng HTTYT; chỉ dùng nếu xác minh",
+      "confidence": "context-only",
+      "contextStatus": "unverified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "766a1a6692a4429602af682337cd69a900100b2248d326814199703e1cfd0779",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Withheld. UEH backdrop does not establish an HTTYT-specific team or fundraising activity.",
+      "renderedUses": [],
+      "actualAspectRatio": "1250 / 833",
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-workshop-reception",
+      "phase": "rap-workshop",
+      "originalUpload": "image(20261119-153837).png",
+      "classification": "probable",
+      "description": "Participants at indoor HTTYT booth and reception",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-workshop-reception.webp",
+      "destination": "public/media/httyt2026/rap-workshop/rap-workshop-reception.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / WORKSHOP — Khu tiếp đón/booth có người tham gia; xác minh đúng thời điểm",
+      "confidence": "probable",
+      "contextStatus": "unverified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "98e6d609c2cc8e221b72b3f510e25099f8de3caa5ca69104c841991b71089dfb",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-workshop-booth",
+      "phase": "rap-workshop",
+      "originalUpload": "image(20261119-155847).png",
+      "classification": "probable",
+      "description": "Striped HTTYT booth and staff with laptops",
+      "available": true,
+      "src": "/media/httyt2026/rap-workshop/rap-workshop-booth.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.booth",
+      "width": 1700,
+      "height": 1133,
+      "bytes": 159018,
+      "sha256": "15dc801d68fb64803d81fe44d5b31bbe9e011220014688907cfe0c7255302e64",
+      "canonicalFilename": "rap-workshop-booth.webp",
+      "destination": "public/media/httyt2026/rap-workshop/rap-workshop-booth.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / WORKSHOP — Ảnh bao quát booth/nhân sự; nền và supporting photo",
+      "confidence": "probable",
+      "contextStatus": "unverified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "77917db9af197842a95d28edc5009541318d132533ba8c21ad7244d1ecb51455",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "HTTYT booth context only. Exact activity and timing remain unverified.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Workshop supporting context; exact timing unverified",
+          "maxDisplayWidth": 310
+        }
+      ],
+      "actualAspectRatio": "1700 / 1133",
+      "visualRole": "Workshop supporting context; exact timing unverified",
+      "maxForegroundWidth": 310
+    },
+    {
+      "id": "rap-workshop-craft",
+      "phase": "rap-workshop",
+      "originalUpload": "image(20261119-155855).png",
+      "classification": "verified",
+      "description": "Hands-on paper craft / keychain-style activity on table",
+      "available": true,
+      "src": "/media/httyt2026/rap-workshop/rap-workshop-craft.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.workshop",
+      "width": 1250,
+      "height": 833,
+      "bytes": 57760,
+      "sha256": "29239a29b19196b3428ad243d3d968423d57b3be713488e334f269eb627baa6a",
+      "canonicalFilename": "rap-workshop-craft.webp",
+      "destination": "public/media/httyt2026/rap-workshop/rap-workshop-craft.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / WORKSHOP — Ảnh chi tiết thao tác thủ công; foreground chủ đạo",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "1bdb32cc4b050b5bf5cf8c0756134cfe1666c6a76fba3020dab20f07e6ac1a24",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Workshop primary photograph",
+          "maxDisplayWidth": 640
+        }
+      ],
+      "actualAspectRatio": "1250 / 833",
+      "visualRole": "Workshop primary photograph",
+      "maxForegroundWidth": 640
+    },
+    {
+      "id": "rap-workshop-welcome-sign",
+      "phase": "rap-workshop",
+      "originalUpload": "image(20261119-155901).png",
+      "classification": "verified",
+      "description": "Welcome to UEHG hand-crafted carnival sign",
+      "available": true,
+      "src": "/media/httyt2026/rap-workshop/rap-workshop-welcome-sign.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.welcome",
+      "width": 1250,
+      "height": 833,
+      "bytes": 54248,
+      "sha256": "863d7055474a07f48cfbdb015d27f10fd26fb0d991d125aaf1664b3304ef290c",
+      "canonicalFilename": "rap-workshop-welcome-sign.webp",
+      "destination": "public/media/httyt2026/rap-workshop/rap-workshop-welcome-sign.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / WORKSHOP — Chi tiết bảng hiệu hội chợ; vật thể tạo bản sắc",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "b119abddd96c2e1bdeda28e941624d7ead822be09c71b64fb478ed110325e088",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Workshop atmosphere only",
+          "maxDisplayWidth": null
+        }
+      ],
+      "actualAspectRatio": "1250 / 833",
+      "visualRole": "Workshop atmosphere only",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-workshop-display",
+      "phase": "rap-workshop",
+      "originalUpload": "image(20261119-155909).png",
+      "classification": "verified",
+      "description": "Handcrafted hanging charms and themed phrases on wire mesh",
+      "available": true,
+      "src": "/media/httyt2026/rap-workshop/rap-workshop-display.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.activity",
+      "width": 1250,
+      "height": 833,
+      "bytes": 92444,
+      "sha256": "c59ec81c11bd42069c639a945f826d4001c5825bf21661f823f96e7e91b11876",
+      "canonicalFilename": "rap-workshop-display.webp",
+      "destination": "public/media/httyt2026/rap-workshop/rap-workshop-display.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / WORKSHOP — Các sản phẩm treo/décor; cận cảnh texture",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "c36e6e6875430a5daca710259b6976573efd4fe189189ac4d7f480fffafb39a2",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Workshop supporting detail",
+          "maxDisplayWidth": 310
+        }
+      ],
+      "actualAspectRatio": "1250 / 833",
+      "visualRole": "Workshop supporting detail",
+      "maxForegroundWidth": 310
+    },
+    {
+      "id": "rap-show-stage-rehearsal",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-153825).png",
+      "classification": "probable",
+      "description": "Wide concert stage with HTTYT LED artwork and spectators",
+      "available": true,
+      "src": "/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.stage",
+      "width": 1200,
+      "height": 800,
+      "bytes": 55564,
+      "sha256": "cd0d3972f49f53e0b32098044c3397405ca5176c07a71e89853d493337a9697d",
+      "canonicalFilename": "rap-show-stage-rehearsal.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp",
+      "chapter": "httyt-opening",
+      "intendedUsage": "RẠP / GUITAR SHOW — Ảnh mở rộng sân khấu + poster LED; không tự khẳng định đúng lúc rehearsal",
+      "confidence": "probable",
+      "contextStatus": "unverified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1200,
+        800
+      ],
+      "expectedOriginalSha256": "528ba53e7399077c01f910d69a9731013826c1c7cfd429fc9a2a9159ae05bd79",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "HTTYT stage context only. Rehearsal timing is unverified.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-opening",
+          "usage": "Atmospheric stage context; no rehearsal claim",
+          "maxDisplayWidth": null
+        },
+        {
+          "chapter": "httyt-story",
+          "usage": "Continuing stage atmosphere",
+          "maxDisplayWidth": null
+        }
+      ],
+      "actualAspectRatio": "1200 / 800",
+      "visualRole": "Atmospheric stage context; no rehearsal claim",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-production-group",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-153832).png",
+      "classification": "verified",
+      "description": "Large post-event gathering at concert stage",
+      "available": true,
+      "src": "/media/httyt2026/rap-show/rap-show-production-group.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.group",
+      "width": 1700,
+      "height": 957,
+      "bytes": 130978,
+      "sha256": "43ed29f096ec62cb28e625a501180f689d185041142a83d911f091b77d027090",
+      "canonicalFilename": "rap-show-production-group.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-production-group.webp",
+      "chapter": "httyt-final-bow",
+      "intendedUsage": "FINAL BOW — Ảnh tập thể sân khấu; kết bài nếu đã xác minh ngữ cảnh",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1013
+      ],
+      "expectedOriginalSha256": "5b73c385e94b25faaed176891b398447c098ff2d53c29a2135cf89ea0000ce01",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-final-bow",
+          "usage": "Collective production photograph; verified program context",
+          "maxDisplayWidth": 720
+        }
+      ],
+      "actualAspectRatio": "1700 / 957",
+      "visualRole": "Collective production photograph; verified program context",
+      "maxForegroundWidth": 720
+    },
+    {
+      "id": "rap-show-audience",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-153852).png",
+      "classification": "verified",
+      "description": "Audience in seated theater",
+      "available": true,
+      "src": "/media/httyt2026/rap-show/rap-show-audience.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.audience",
+      "width": 1250,
+      "height": 833,
+      "bytes": 58048,
+      "sha256": "8a94171e92167cd03d5898dc3e5b2c892072ab8e29a31b7d2cd53a8abe81740e",
+      "canonicalFilename": "rap-show-audience.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-audience.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / GUITAR SHOW — Đám đông/hội trường; phản ánh không khí, không suy diễn số lượng",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1800,
+        1200
+      ],
+      "expectedOriginalSha256": "ed5d0dce5fb1e2f7b24bb519a288ca0b0e7399d26762f8eaaa1da42a917e325d",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Guitar Show audience detail",
+          "maxDisplayWidth": 220
+        }
+      ],
+      "actualAspectRatio": "1250 / 833",
+      "visualRole": "Guitar Show audience detail",
+      "maxForegroundWidth": 220
+    },
+    {
+      "id": "rap-show-team-celebration",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-153929).png",
+      "classification": "verified",
+      "description": "Team and audience celebration near stage",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-team-celebration.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-team-celebration.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / SUPPORTING — Khoảnh khắc tập thể, dùng nếu không lặp ảnh Finale",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": "e80512e0a7c3742af38986a70e3b76a44fbf8c7fe864aafc21b5c3dfdbe77bd4",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-huddle",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-153949).png",
+      "classification": "verified",
+      "description": "Team members hugging under stage light",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-huddle.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-huddle.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / SUPPORTING — Khoảnh khắc đội ngũ, cảm xúc teamwork",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "177eff4e01f0324142fa1155d6ec80291b4865c909a17eeb55fb2449c6bfacf0",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-performer-fullbody",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-154033).png",
+      "classification": "verified",
+      "description": "Singer performing under pink-purple lighting, portrait full-length",
+      "available": true,
+      "src": "/media/httyt2026/rap-show/rap-show-performer-fullbody.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.singer",
+      "width": 833,
+      "height": 1250,
+      "bytes": 86648,
+      "sha256": "7347e29c4d38951901a273647ebb7d596281f059cf0274758b81abfface10318",
+      "canonicalFilename": "rap-show-performer-fullbody.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-performer-fullbody.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / GUITAR SHOW — Một ảnh chân dung nghệ sĩ chính; không tự nhận diện tên nghệ sĩ",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1365,
+        2048
+      ],
+      "expectedOriginalSha256": "abd0ae0676307c16db5bb7f50cee4f2c782b871194a558a083de3463ed56ba75",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Do not identify the performer by appearance. Keep the complete image and original logos.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Guitar Show performer detail; identity not inferred",
+          "maxDisplayWidth": 150
+        }
+      ],
+      "actualAspectRatio": "833 / 1250",
+      "visualRole": "Guitar Show performer detail; identity not inferred",
+      "maxForegroundWidth": 150
+    },
+    {
+      "id": "rap-show-performer-close",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-154035).png",
+      "classification": "verified",
+      "description": "Closer portrait of singer on stage",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-performer-close.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-performer-close.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / SUPPORTING — Ảnh chân dung cùng bối cảnh; chọn 1 trong 2 để tránh lặp",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        1365,
+        2048
+      ],
+      "expectedOriginalSha256": "fd50e046e25b018c0687f047706f93588a8c905967eefd578cf70e988db64c1e",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-auditorium-wide",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-155609).png",
+      "classification": "verified",
+      "description": "Wide auditorium, bright show lights, audience and stage",
+      "available": true,
+      "src": "/media/httyt2026/rap-show/rap-show-auditorium-wide.webp",
+      "provenance": "embedded-prototype-webp",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "sourceReference": "design/references/HTTYT_2026_Theatre_of_Three_Acts_Prototype_V2.html#MEDIA.stagewide",
+      "width": 1700,
+      "height": 1132,
+      "bytes": 137246,
+      "sha256": "c7d6f3b317cf0f6d44d25b61d98d7dcd5b07a3ac63fa3966af8c59bd6d379aea",
+      "canonicalFilename": "rap-show-auditorium-wide.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-auditorium-wide.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / GUITAR SHOW — Ảnh toàn cảnh dùng atmospheric background; giữ stage làm focal point",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "ccb8d2e72070da46f2bf33292602171860276757db6a2546a36ba23033b0b49b",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 43%",
+        "mobile": "50% 43%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [
+        {
+          "chapter": "httyt-rap",
+          "usage": "Guitar Show primary photograph",
+          "maxDisplayWidth": 760
+        }
+      ],
+      "actualAspectRatio": "1700 / 1132",
+      "visualRole": "Guitar Show primary photograph",
+      "maxForegroundWidth": 760
+    },
+    {
+      "id": "rap-show-stage-finale",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-155721).png",
+      "classification": "verified",
+      "description": "Wide stage and audience celebrating under white beams",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-stage-finale.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-stage-finale.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / SUPPORTING — Ảnh sân khấu và tập thể; không suy diễn lượng vé",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "a24ec9794803af0590b7f0f7721e50857f946f3b1cea7dbcb579f7c96fdf959a",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-stage-artwork",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-155810).png",
+      "classification": "verified",
+      "description": "Concert stage LED screen displaying Mộng Rạp Ký identity",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-stage-artwork.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-stage-artwork.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "OPENING / RẠP — Đặc tả visual identity trên màn LED, supporting",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "62048c1075f58d682bcde9e533007fcc7b5cbde5bb80af4fad3f04e595c6590c",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "rap-show-backstage-operations",
+      "phase": "rap-show",
+      "originalUpload": "image(20261119-155830).png",
+      "classification": "context-only",
+      "description": "Person with in-ear headset near stage/technical setup",
+      "available": false,
+      "src": null,
+      "provenance": "missing",
+      "publicationReview": "Review original image rights and credits before public deployment",
+      "qualityNote": "Original upload and canonical WebP not found in workspace.",
+      "canonicalFilename": "rap-show-backstage-operations.webp",
+      "destination": "public/media/httyt2026/rap-show/rap-show-backstage-operations.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "RẠP / SUPPORTING — Ảnh một thành viên gần sân khấu; không tự nhận diện là người làm portfolio",
+      "confidence": "context-only",
+      "contextStatus": "unverified",
+      "localPreviewAllowed": false,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": "986cab1d0b422cfbaaae726486956ae7083eb47248cee0c27b41475bcbf06198",
+      "expectedConvertedSha256": null,
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "visualRole": "Not rendered",
+      "maxForegroundWidth": null
+    },
+    {
+      "id": "ky-school-decoration",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110723).png",
+      "classification": "verified",
+      "description": "School-site wall painting and decoration; preparation at the outreach venue",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-school-decoration.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        10,
+        20,
+        440,
+        307
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 92030,
+      "sha256": "13a8f02e8859a4d2e1eebb82a3ed84838f6fd1f7218795cfbd49e24259bbba2f",
+      "canonicalFilename": "ky-school-decoration.webp",
+      "destination": "public/media/httyt2026/ky/ky-school-decoration.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / PREPARATION — Các tình nguyện viên trang trí tại điểm hoạt động; program-level",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "02606aeb5c207295b66529eb87b27b7571820d9eb1256d0fc25c741128176da1",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Preparation supporting photograph",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Preparation supporting photograph",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-children-community",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110758).png",
+      "classification": "verified",
+      "description": "Community gathering of schoolchildren with a volunteer",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-children-community.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        460,
+        20,
+        890,
+        307
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 165472,
+      "sha256": "834438d7dfafe6f56fd914ce4cb99cf80dcdd3e653c84249487243585a496d70",
+      "canonicalFilename": "ky-children-community.webp",
+      "destination": "public/media/httyt2026/ky/ky-children-community.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / PHOTO ESSAY — Nhóm trẻ và tình nguyện viên; cần xem xét quyền công bố",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "077235f1437fc8f9791f2eeed49bc358350792ca1399e810a0110748d66b9704",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Optional supporting gallery",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Optional supporting gallery",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-team-activities",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110805).png",
+      "classification": "verified",
+      "description": "Volunteer team leading group activities with children",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-team-activities.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        910,
+        20,
+        1340,
+        307
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 169788,
+      "sha256": "215ab024bcfaedfb92b62b0baca6b54102b7c222e97191ce4ac882e97ea369df",
+      "canonicalFilename": "ky-team-activities.webp",
+      "destination": "public/media/httyt2026/ky/ky-team-activities.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / PHOTO ESSAY — Các hoạt động tập thể, tương tác cùng trẻ em",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "193a06e234c21e0dec0874a5f9c699ee87c634a7b35d096b7a99ccfabb246ae3",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Optional supporting gallery",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Optional supporting gallery",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-games-flags",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110806).png",
+      "classification": "verified",
+      "description": "Participants playing outdoor flag activities",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-games-flags.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        10,
+        350,
+        440,
+        637
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 148980,
+      "sha256": "7ee2937449f3bc13183d29b4ecd3a33a3c78d5e382ef78af3c9650cc1b0e297c",
+      "canonicalFilename": "ky-games-flags.webp",
+      "destination": "public/media/httyt2026/ky/ky-games-flags.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / SUPPORTING — Trò chơi vận động với cờ",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "7f35603ad6ca1741ef0bdc6fa18de7f4bf14b113f9309f5397446fa0cc74dbbe",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Optional supporting gallery",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Optional supporting gallery",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-outdoor-games",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110834).png",
+      "classification": "verified",
+      "description": "Outdoor group games with schoolchildren",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-outdoor-games.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        460,
+        350,
+        890,
+        637
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 169518,
+      "sha256": "87f0e901f36e76a75dae8731ffe1d851c8e069953d7a799c1e7b4760e2a5763c",
+      "canonicalFilename": "ky-outdoor-games.webp",
+      "destination": "public/media/httyt2026/ky/ky-outdoor-games.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / SUPPORTING — Hoạt động ngoài trời; hỗ trợ chuỗi ảnh",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "812304bb6b5805261cd25eb838003538d848b2a49af08a9fccf86cd15c2e1757",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Optional supporting gallery",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Optional supporting gallery",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-community-performance",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110855).png",
+      "classification": "verified",
+      "description": "Musical performance during community outreach",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-community-performance.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        910,
+        350,
+        1340,
+        637
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 146496,
+      "sha256": "854c5214d110f299df95b855854042687e221aa4647ab3736c5f8eef5f363024",
+      "canonicalFilename": "ky-community-performance.webp",
+      "destination": "public/media/httyt2026/ky/ky-community-performance.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / PHOTO ESSAY — Hoạt động biểu diễn âm nhạc tại điểm thiện nguyện",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "998e1236ef431f8533a1c7fda4638a684e351155dea99ba01673cd29694a6637",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Photo essay primary photograph; program documentation",
+          "maxDisplayWidth": 400
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Photo essay primary photograph; program documentation",
+      "maxForegroundWidth": 400
+    },
+    {
+      "id": "ky-educational-gifts-01",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110915).png",
+      "classification": "verified",
+      "description": "Children receiving educational gift bags on stage",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-educational-gifts-01.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        10,
+        680,
+        440,
+        967
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 149234,
+      "sha256": "83d164322dd4b86876c2d1d85468af062cc64546a623f823170f906198930aad",
+      "canonicalFilename": "ky-educational-gifts-01.webp",
+      "destination": "public/media/httyt2026/ky/ky-educational-gifts-01.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / PHOTO ESSAY — Trao quà học tập; dùng một ảnh chính",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "e1b24dc987cf58d152ee2e2d7f0c8b91c5990af98b65c498b5013a33c35a4f15",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Giving Back supporting photograph; collective outcome",
+          "maxDisplayWidth": 280
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Giving Back supporting photograph; collective outcome",
+      "maxForegroundWidth": 280
+    },
+    {
+      "id": "ky-educational-gifts-02",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110936).png",
+      "classification": "verified",
+      "description": "Another view of children holding educational gift bags",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-educational-gifts-02.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        460,
+        680,
+        890,
+        967
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 148852,
+      "sha256": "73450a24347e79078bd061299c4bd00321c7f79e117e7e8a9e641c1585950a88",
+      "canonicalFilename": "ky-educational-gifts-02.webp",
+      "destination": "public/media/httyt2026/ky/ky-educational-gifts-02.webp",
+      "chapter": "httyt-ky",
+      "intendedUsage": "KÝ / SUPPORTING — Góc trao quà khác; tránh dùng như ảnh chính thứ hai trùng nội dung",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "e2cd463a9935f9626c37acd41c079435bca1b6ca3d1d4cf733833369c43c987e",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Optional supporting gallery",
+          "maxDisplayWidth": 240
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Optional supporting gallery",
+      "maxForegroundWidth": 240
+    },
+    {
+      "id": "ky-community-finale",
+      "phase": "ky",
+      "originalUpload": "image(20261124-110954).png",
+      "classification": "verified",
+      "description": "Group photograph of the outreach community and volunteers",
+      "available": true,
+      "src": "/media/httyt2026/ky/ky-community-finale.webp",
+      "provenance": "contact-sheet-preview",
+      "publicationReview": "Review child-image rights before public deployment",
+      "sourceReference": "HTTYT_KY_9_Photos_Contact_Sheet.jpg",
+      "sourceSha256": "0ca27fb1d61d9d87e600784b2a6bd98d570cf58533a9279df27635f172e40535",
+      "sourceRectangle": [
+        910,
+        680,
+        1340,
+        967
+      ],
+      "qualityNote": "430x287 contact-sheet preview. Full-resolution original pending.",
+      "width": 430,
+      "height": 287,
+      "bytes": 174318,
+      "sha256": "d2e1561f1d721366efe71b3b8e5c60d2ca6833318fc703749637de8009cd213f",
+      "canonicalFilename": "ky-community-finale.webp",
+      "destination": "public/media/httyt2026/ky/ky-community-finale.webp",
+      "chapter": "httyt-final-bow",
+      "intendedUsage": "KÝ / FINALE — Ảnh tập thể tình nguyện viên và trẻ em; kiểm tra quyền công bố",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-publication-approval",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1365
+      ],
+      "expectedOriginalSha256": null,
+      "expectedConvertedSha256": "0ee1d943c0eeb8551eeebac087aeba4502513ab29a410fdb068449ab61873da5",
+      "focalPoint": {
+        "desktop": "50% 50%",
+        "mobile": "50% 50%"
+      },
+      "foregroundFit": "contain",
+      "usageCaveat": "Organizing Team activity only. Does not establish on-site attendance by the portfolio owner.",
+      "renderedUses": [
+        {
+          "chapter": "httyt-ky",
+          "usage": "Collective Moment photo essay closing photograph",
+          "maxDisplayWidth": 320
+        }
+      ],
+      "actualAspectRatio": "430 / 287",
+      "visualRole": "Collective Moment photo essay closing photograph",
+      "maxForegroundWidth": 320
+    },
+    {
+      "id": "httyt-rap-live-stage-side",
+      "phase": "rap-show",
+      "originalUpload": "image(20261126-150401).png",
+      "classification": "verified",
+      "description": "Real performance photograph from user, side-on stage with acoustic guitarist; guest association is user-provided, not face-identified",
+      "available": true,
+      "src": "/media/httyt2026/guests/httyt-rap-live-stage-side.webp",
+      "provenance": "owner-delta-handoff-20261126",
+      "publicationReview": "Owner-supplied program photography; individual performer identity is not inferred from appearance.",
+      "sourceReference": "design/references/uehg-artdirection-20261126/restoration-audit.json",
+      "width": 2048,
+      "height": 1365,
+      "bytes": 359230,
+      "sha256": "3e77b74cee3cc52e6bbe39084c8e0695e35b28e50b9b512a68ada95154f0c23f",
+      "canonicalFilename": "httyt-rap-live-stage-side.webp",
+      "destination": "public/media/httyt2026/guests/httyt-rap-live-stage-side.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "Rạp guest showcase: contextual wide scene and possible atmospheric background",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "2e7ebcb4bf9c5111864cc98e35619e5d3113d360a4384f4e59ef3ca49503cddc",
+      "expectedConvertedSha256": "3e77b74cee3cc52e6bbe39084c8e0695e35b28e50b9b512a68ada95154f0c23f",
+      "focalPoint": {
+        "desktop": "45% 45%",
+        "mobile": "43% 43%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "actualAspectRatio": "1700 / 1132",
+      "visualRole": "Guitar Show primary photograph",
+      "maxForegroundWidth": 760
+    },
+    {
+      "id": "httyt-rap-guest-ensemble",
+      "phase": "rap-show",
+      "originalUpload": "image(20261126-150405).png",
+      "classification": "verified",
+      "description": "Real stage group photograph; contextual material for invited performers as described by user",
+      "available": true,
+      "src": "/media/httyt2026/guests/httyt-rap-guest-ensemble.webp",
+      "provenance": "owner-delta-handoff-20261126",
+      "publicationReview": "Owner-supplied program photography; individual performer identity is not inferred from appearance.",
+      "sourceReference": "design/references/uehg-artdirection-20261126/restoration-audit.json",
+      "width": 1683,
+      "height": 1122,
+      "bytes": 270676,
+      "sha256": "97bec89618c5306df98dbba0e76dbe7f55c2d7899becf80d3144f15db38ce5ed",
+      "canonicalFilename": "httyt-rap-guest-ensemble.webp",
+      "destination": "public/media/httyt2026/guests/httyt-rap-guest-ensemble.webp",
+      "chapter": "httyt-rap",
+      "intendedUsage": "Rạp Sharing the Stage or supporting image",
+      "confidence": "verified",
+      "contextStatus": "verified",
+      "localPreviewAllowed": true,
+      "rightsStatus": "pending-source-rights-review",
+      "originalLocated": false,
+      "expectedOriginalSize": [
+        2048,
+        1364
+      ],
+      "expectedOriginalSha256": "781665d0041f64ca2230457f4eab979be197dee78f1043b0f22f2d5b701ccb5c",
+      "expectedConvertedSha256": "97bec89618c5306df98dbba0e76dbe7f55c2d7899becf80d3144f15db38ce5ed",
+      "focalPoint": {
+        "desktop": "45% 45%",
+        "mobile": "43% 43%"
+      },
+      "foregroundFit": "contain",
+      "renderedUses": [],
+      "actualAspectRatio": "1700 / 1132",
+      "visualRole": "Guitar Show primary photograph",
+      "maxForegroundWidth": 760
+    }
+  ],
+  "handoffReference": "design/references/HTTYT_2026_CODEX_MEDIA_CONTENT_HANDOFF.md",
+  "inventoryReference": "design/references/HTTYT_2026_ALL_ACTS_MEDIA_INVENTORY.json",
+  "mongContextStatus": "unverified",
+  "workspaceAudit": {
+    "recursiveScan": true,
+    "rasterFilesChecked": 461,
+    "expectedSourceOrConvertedHashes": 27,
+    "exactInventoryHashMatches": 0,
+    "availablePrototypeWebPs": 11,
+    "availableContactSheetPreviews": 9,
+    "missingVariants": 7,
+    "originalUploadsLocated": 0,
+    "archivesChecked": 36
+  },
+  "artDirectionReference": "Owner-supplied Art Direction Correction & Production Refinement brief, 25 November 2026",
+  "storyboardStatus": "Not located in workspace after recursive media audit"
+}

@@ -1,0 +1,158 @@
+{
+  "project": "Hành Trình Trao Yêu Thương 2026 — Mộng Rạp Ký",
+  "scope": "ACT III — Ký; these nine images are documentation of the final charity visit, not evidence of the portfolio owner attending onsite.",
+  "intended_destination": "frontend/public/media/httyt2026/",
+  "youtube_recap": "https://www.youtube.com/watch?v=YkvGXdScMJU",
+  "notes": [
+    "Original user-supplied PNGs preserved in conversation. Converted webp copies only; no retouch or synthetic alterations.",
+    "Images feature minors; verify public website publication permission and privacy before going live.",
+    "Only 1–3 focal photos should be primary in the Ký layout; remaining should be optional compact gallery or lightbox.",
+    "Do not infer individual responsibilities from photos."
+  ],
+  "assets": [
+    {
+      "filename": "ky-school-decoration.webp",
+      "source_filename": "image(20261124-110723).png",
+      "description": "School-site wall painting and decoration; preparation at the outreach venue",
+      "recommended_usage": "planning / contextual illustration; do not attribute to user on-site",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "02606aeb5c207295b66529eb87b27b7571820d9eb1256d0fc25c741128176da1",
+      "size_kb": 66
+    },
+    {
+      "filename": "ky-children-community.webp",
+      "source_filename": "image(20261124-110758).png",
+      "description": "Community gathering of schoolchildren with a volunteer",
+      "recommended_usage": "secondary photo; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "077235f1437fc8f9791f2eeed49bc358350792ca1399e810a0110748d66b9704",
+      "size_kb": 292
+    },
+    {
+      "filename": "ky-team-activities.webp",
+      "source_filename": "image(20261124-110805).png",
+      "description": "Volunteer team leading group activities with children",
+      "recommended_usage": "activities photo; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "193a06e234c21e0dec0874a5f9c699ee87c634a7b35d096b7a99ccfabb246ae3",
+      "size_kb": 235
+    },
+    {
+      "filename": "ky-games-flags.webp",
+      "source_filename": "image(20261124-110806).png",
+      "description": "Participants playing outdoor flag activities",
+      "recommended_usage": "secondary photo; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "7f35603ad6ca1741ef0bdc6fa18de7f4bf14b113f9309f5397446fa0cc74dbbe",
+      "size_kb": 129
+    },
+    {
+      "filename": "ky-outdoor-games.webp",
+      "source_filename": "image(20261124-110834).png",
+      "description": "Outdoor group games with schoolchildren",
+      "recommended_usage": "secondary photo; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "812304bb6b5805261cd25eb838003538d848b2a49af08a9fccf86cd15c2e1757",
+      "size_kb": 349
+    },
+    {
+      "filename": "ky-community-performance.webp",
+      "source_filename": "image(20261124-110855).png",
+      "description": "Musical performance during community outreach",
+      "recommended_usage": "major photo for the Ký photo essay",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "998e1236ef431f8533a1c7fda4638a684e351155dea99ba01673cd29694a6637",
+      "size_kb": 181
+    },
+    {
+      "filename": "ky-educational-gifts-01.webp",
+      "source_filename": "image(20261124-110915).png",
+      "description": "Children receiving educational gift bags on stage",
+      "recommended_usage": "gift-giving evidence; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "e1b24dc987cf58d152ee2e2d7f0c8b91c5990af98b65c498b5013a33c35a4f15",
+      "size_kb": 163
+    },
+    {
+      "filename": "ky-educational-gifts-02.webp",
+      "source_filename": "image(20261124-110936).png",
+      "description": "Another view of children holding educational gift bags",
+      "recommended_usage": "alternative view, avoid redundant main placement",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "e2cd463a9935f9626c37acd41c079435bca1b6ca3d1d4cf733833369c43c987e",
+      "size_kb": 165
+    },
+    {
+      "filename": "ky-community-finale.webp",
+      "source_filename": "image(20261124-110954).png",
+      "description": "Group photograph of the outreach community and volunteers",
+      "recommended_usage": "Ký recap hero / embedded video poster; child privacy review",
+      "source_resolution": [
+        2048,
+        1365
+      ],
+      "webp_resolution": [
+        1600,
+        1066
+      ],
+      "sha256": "0ee1d943c0eeb8551eeebac087aeba4502513ab29a410fdb068449ab61873da5",
+      "size_kb": 387
+    }
+  ]
+}

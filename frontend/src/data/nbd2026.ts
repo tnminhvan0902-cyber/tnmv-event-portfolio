@@ -1,0 +1,28 @@
+import type {PhotoSlotItem} from '../types.ts';
+
+// Approved V2 copy from design/references/NBD2026_CONTENT_CONTEXT_FOR_CODEX.md.
+export const NBD_COPY = {
+  "overview": "Nơi Bắt Đầu 2026 — Ngược Dòng was a live music event organized by UEH Guitar Club, welcoming over 900 attendees. Built around the concept of a salmon swimming upstream, the event brought together creative development, promotional activations, production planning, and live performance. As Head of Event Department, I contributed to the concept development process, led key promotional activities, oversaw planning deliverables, and coordinated the event's staff during show day.",
+  "vision": "I facilitated a collaborative ideation process in which club members were encouraged to contribute ideas for the event. Together with the Executive Board, I helped evaluate, refine, and finalize the Ngược Dòng concept, transforming collective ideas into a direction for the event's activities and preparation. This process taught me the importance of balancing creativity with practicality while ensuring that different teams work toward the same vision.",
+  "booth": "I took primary responsibility for developing the promotional booth's concept, decoration direction, and interactive activities, ensuring that they supported the event's overarching theme and promotional objectives. My responsibilities included leading the development and final review of booth activities and decoration plans; managing staff allocation, preparation, setup, and operational coordination; reviewing and approving budget estimates, operational checklists, and key Event Department deliverables; and providing on-site supervision and support during booth operations. The promotional booth engaged over 700 students and contributed to approximately 100 additional ticket sales. These results were achieved through the collective efforts of the team, with my role focused on planning, decision-making, and coordination.",
+  "planning": "As Head of Event Department, I led a 26-member team and worked within a leadership structure involving the Executive Board, department heads, and core team leaders. I oversaw task allocation, progress tracking, and final review of Event Department deliverables. Decisions affecting multiple departments were discussed and finalized collaboratively with the Executive Board. Preparation covered operational timelines, staffing arrangements, venue layouts, check-in procedures, promotional activities, rehearsal planning, and coordination with production-related teams. Staff assignments were organized through HR Maps, supported by pre-event briefings and staff rehearsals to clarify individual responsibilities, working positions, and event flow. My priority was to maintain clear ownership, monitor progress, and make sure teams were prepared before the event.",
+  "showtime": "On show day, I served as the lead coordinator for the event's staff, overseeing personnel deployment across operational areas. Using pre-established HR Maps, on-site communication, and walkie-talkies, I coordinated staff assignments, monitored activities, and responded directly to operational issues. This required maintaining awareness of multiple working areas while ensuring that information and instructions reached the right people. The event proceeded smoothly, reflecting the preparation and collective coordination of the organizing team.",
+  "challenges": "One of the challenges during pre-production involved delays in communication-related deliverables, which affected the planned ticket sales timeline. The Executive Board reviewed the situation, collectively agreed to reschedule the ticket sales launch, and communicated the change to the audience. A second challenge was maintaining visual consistency between the promotional booth and communication materials. Although both were developed around the same Ngược Dòng concept, their visual execution differed from the original shared direction. These experiences highlighted the importance of managing dependencies between departments, not just monitoring individual task completion.",
+  "lessons": "Event results: Over 900 attendees at the live music event; over 700 students engaged through promotional booth activities; approximately 100 additional tickets sold through the booth. This production deepened my understanding of event leadership, from guiding collaborative ideation and reviewing deliverables to coordinating people during live execution. It also challenged me to reflect on how creative alignment, task initiation, and communication checkpoints could be established earlier. Following the event, I brought these lessons into Hành Trình Trao Yêu Thương 2026 — Mộng Rạp Ký, where we applied improvements to planning timelines, task initiation, and cross-department coordination. The experience reinforced a principle I continue to value: successful execution depends not only on how well each team performs, but also on how effectively everyone works together toward a shared goal.",
+  "statement": "From a shared creative vision to coordinated execution, my role was to connect the plans, people, and decisions behind the production."
+} as const;
+
+export const NBD_TEAM_PHOTO: PhotoSlotItem = {
+  id: 'nbd-uehg-team',
+  src: '/media/nbd2026/uehg-team.webp',
+  label: 'Nơi Bắt Đầu 2026 · Team photograph',
+  caption: 'Nơi Bắt Đầu 2026 · Team photograph',
+  aspectRatio: '4:3',
+  metadata: {
+    source: 'Owner-supplied NBD2026 Complete Handoff',
+    event: 'Nơi Bắt Đầu 2026 — Ngược Dòng',
+    year: '2026',
+    publicationPermission: 'confirmed',
+    alt: 'A UEH Guitar Club group photograph on the Nơi Bắt Đầu stage',
+  },
+};

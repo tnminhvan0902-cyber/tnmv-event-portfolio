@@ -1,0 +1,37 @@
+{
+  "schema": "CHOO_BRAND_ASSETS_V1",
+  "assetCount": 2,
+  "assets": [
+    {
+      "filename": "choo-red-transparent.png",
+      "description": "CHOO Communications red wordmark, transparent background",
+      "usage": "Primary agency logo for dark editorial CHOO page; contrast-check red text on navy. Do not stretch or recolor.",
+      "relativePublicPath": "media/choo2026/brand/choo-red-transparent.png",
+      "mime": "image/png",
+      "width": 1864,
+      "height": 887,
+      "mode": "RGBA",
+      "bytes": 144793,
+      "sha256": "a543e19a5afd18db9edb5f3f58d71ddf5250bfa3cbc87e92574b384f07fd2aca"
+    },
+    {
+      "filename": "choo-white-on-red-square.png",
+      "description": "CHOO Communications white lockup on red square, including GroupCOM text in supplied artwork",
+      "usage": "Secondary original asset; use only if meaningful and readable, e.g. brand/agency identity or team credit. Do not crop away the supplied footer or present GroupCOM relationship as newly verified claim.",
+      "relativePublicPath": "media/choo2026/brand/choo-white-on-red-square.png",
+      "mime": "image/png",
+      "width": 500,
+      "height": 501,
+      "mode": "RGB",
+      "bytes": 151634,
+      "sha256": "4d90010f5240c102307492a08c9d60350fdf01453e79054bd16ade6f22459cdd"
+    }
+  ],
+  "rules": [
+    "Use supplied logo assets as-is: no recoloring, artificial effects, distortion, watermark removal, or implied new claims",
+    "Logo assets are distinct from operational evidence photographs",
+    "Check display contrast and image clarity on desktop/mobile",
+    "Reuse existing verified PEPSI brand media; do not generate new brand marks",
+    "Do not expose internal event site maps, operations app screenshots, or participants personal data"
+  ]
+}

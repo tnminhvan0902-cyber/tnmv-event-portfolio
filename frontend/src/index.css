@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-charcoal: #111317;
+  --color-burgundy: #612536;
+  --color-gold: #B69B78;
+  --color-ivory: #F5F1EA;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #111317;
+  color: #F5F1EA;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Custom smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111317;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(182, 155, 120, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(182, 155, 120, 0.5);
+}
+
+/* Phase 1: the Home art direction is intentionally scoped to this Hero. */
+.home-theatre {
+  --theatre-black: #050303;
+  --theatre-gold: #cfab76;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100svh;
+  min-height: 820px;
+  max-height: 1080px;
+  overflow: hidden;
+  background: var(--theatre-black);
+  color: #f3e9d8;
+  font-family: "Manrope", var(--font-sans);
+}
+
+.home-theatre__content {
+  position: absolute;
+  top: 35.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  width: min(100% - 40px, 850px);
+  margin-inline: auto;
+  text-align: center;
+  pointer-events: none;
+}
+
+.home-theatre__name {
+  margin: 0;
+  font-family: "Noto Serif Display", "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(68px, 5.2vw, 86px);
+  font-weight: 400;
+  font-optical-sizing: auto;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+}
+
+.home-theatre__name > span,
+.home-theatre__name > em {
+  display: block;
+  white-space: nowrap;
+}
+
+.home-theatre__name > em {
+  margin-top: 5px;
+  color: var(--theatre-gold);
+  font-size: 1.065em;
+  font-weight: 400;
+  letter-spacing: -0.045em;
+}
+
+.home-theatre__role {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin: 28px 0 0;
+  color: #e1ceb0;
+  font-size: clamp(11px, 0.95vw, 15px);
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.home-theatre__role > span:first-child,
+.home-theatre__role > span:last-child {
+  width: 40px;
+  height: 1px;
+  flex-shrink: 0;
+  background: #8d683a;
+}
+
+.home-theatre__intro {
+  max-width: 630px;
+  margin: 20px auto 0;
+  color: #c2b6a7;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.9;
+  text-wrap: pretty;
+  word-spacing: 0.035em;
+}
+
+.home-theatre__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 22px;
+  margin-top: 32px;
+  pointer-events: auto;
+}
+
+.home-theatre__actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 48px;
+  border-radius: 999px;
+  padding: 0 29px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.home-theatre__primary {
+  min-width: 310px;
+  border: 1px solid #d4b07b;
+  background: #d0ac79;
+  color: #170e07;
+}
+.home-theatre__primary:hover { background: #e4c99e; }
+.home-theatre__secondary { border: 1px solid #83613a; background: #0e0905b3; color: #d5b585; }
+.home-theatre__secondary:hover { background: #2c1c10; border-color: #c9a673; }
+.home-theatre__actions button:focus-visible { outline: 2px solid #f0d2a2; outline-offset: 6px; }
+
+.theatre-header { font-family: "Manrope", var(--font-sans); transition: background-color 180ms ease; }
+.theatre-header--home { background: transparent; border-bottom: 1px solid transparent; }
+.theatre-header--scrolled { background: rgb(8 6 5 / 68%); border-bottom-color: rgb(182 155 120 / 10%); backdrop-filter: blur(4px); }
+.theatre-header--page { background: rgb(17 19 23 / 96%); border-bottom: 1px solid rgb(182 155 120 / 15%); }
+.theatre-header button:focus-visible { outline: 1px solid #d2af79; outline-offset: 5px; }
+
+@media (max-width: 1023px) {
+  .home-theatre { min-height: 900px; max-height: 1100px; }
+  .home-theatre__content { top: 35%; width: min(100% - 48px, 650px); }
+  .home-theatre__name { font-size: clamp(52px, 8.6vw, 73px); }
+  .home-theatre__role { gap: 16px; font-size: 11px; }
+  .home-theatre__role > span:first-child, .home-theatre__role > span:last-child { width: 24px; }
+  .home-theatre__intro { max-width: 490px; font-size: 13px; }
+}
+
+@media (max-width: 599px) {
+  .home-theatre { height: 100svh; min-height: 812px; max-height: none; }
+  .home-theatre__content { width: calc(100% - 40px); top: 270px; }
+  .home-theatre__name { font-size: clamp(41px, 12vw, 57px); line-height: 1.12; }
+  .home-theatre__name > em { margin-top: 2px; }
+  .home-theatre__role { max-width: 320px; margin: 21px auto 0; font-size: 10px; line-height: 1.85; letter-spacing: 0.14em; }
+  .home-theatre__role > span:first-child, .home-theatre__role > span:last-child { display: none; }
+  .home-theatre__intro { max-width: 325px; margin-top: 15px; font-size: 12px; line-height: 1.9; }
+  .home-theatre__actions { gap: 12px; margin-top: 25px; }
+  .home-theatre__actions button { min-height: 44px; padding-inline: 24px; font-size: 10px; letter-spacing: 0.1em; }
+  .home-theatre__primary { min-width: 232px; }
+  .home-theatre__secondary { min-width: 132px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-theatre *, .theatre-header, .theatre-header * { transition: none !important; }
+}
+
+/* Immersive Home: normal-flow HTML can grow on short screens/zoom without
+   clipping a CTA. Only the independent Canvas container clips its pixels. */
+.home-theatre { height:auto; min-height:100svh; max-height:none; overflow:visible; }
+.home-theatre__content {
+  position:relative; top:auto; left:auto; transform:none;
+  margin-inline:auto; padding-block:35.5svh 16svh; pointer-events:auto;
+}
+@media (max-width:1023px) {
+  .home-theatre__content { padding-block:35svh 16svh; }
+}
+@media (max-width:599px) {
+  .home-theatre__content { padding-block:clamp(160px,31svh,270px) 12svh; }
+}
+.skip-link {
+  position:fixed; left:16px; top:12px; z-index:100;
+  padding:12px 18px; background:#f3e9d8; color:#170e07;
+  transform:translateY(-160%);
+}
+.skip-link:focus { transform:translateY(0); }
+:where(a,button,[tabindex]):focus-visible { outline:2px solid #d2af79; outline-offset:4px; }
+main:focus { outline:none; }
+.theatre-header a:focus-visible { outline:1px solid #d2af79; outline-offset:5px; }
+.experience-groups { display:flex; gap:24px; flex-wrap:wrap; }
+.experience-groups a {
+  display:inline-flex; align-items:center; gap:12px;
+  min-height:44px; padding:10px 0; border-bottom:1px solid transparent;
+  color:#aaa49c; font-size:13px; letter-spacing:.035em;
+}
+.experience-groups a[aria-current] { color:#d3bb97; border-color:#b69b78; }
+.experience-groups a:hover { color:#f5f1ea; }
+.experience-groups a span { font-size:10px; font-variant-numeric:tabular-nums; }
+
+@font-face{font-family:Newsreader;src:url('/fonts/option-a/newsreader-font.ttf') format('truetype');font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:'Be Vietnam Pro';src:url('/fonts/option-a/bevietnampro-font.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@theme{--font-serif:Newsreader,Georgia,serif;--font-sans:'Be Vietnam Pro',sans-serif}
+body,.home-theatre,.theatre-header{font-family:'Be Vietnam Pro',sans-serif;font-synthesis:none}
+h1,h2,h3,.font-serif,.home-theatre__name{font-family:Newsreader,Georgia,serif;font-optical-sizing:auto}
+.home-theatre__name{font-weight:400;line-height:1.14;letter-spacing:-.035em;font-variation-settings:'opsz' 72,'wght' 400}
+.home-theatre__name>em{font-style:normal;font-size:1em;letter-spacing:-.035em}
+.home-theatre__role,.home-theatre__actions button,.theatre-header a,.theatre-header button{font-weight:400}
+.theatre-header--page,.theatre-header--scrolled{background:rgb(8 6 5 / 55%);border-bottom-color:rgb(182 155 120 / 8%);backdrop-filter:blur(10px)}
+.theatre-header nav a{letter-spacing:.12em}
+.theatre-header nav a[aria-current]{font-weight:400}
+.theatre-header nav a>span{height:1px;opacity:.65}
+.shared-stage{position:absolute;inset:0;z-index:0;pointer-events:none}
+.shared-stage[data-active=false]{position:fixed;visibility:hidden;opacity:0;height:100svh}
+main,footer{position:relative;z-index:1}
+.home-theatre{background:transparent}
+
+button,input,select,textarea,.font-mono{font-family:'Be Vietnam Pro',sans-serif;font-synthesis:none}
+
+.shared-stage{width:100vw}
+.shared-stage[data-transition]{position:fixed!important;inset:0;z-index:30;visibility:visible!important;height:100svh!important}
+.shared-stage[data-transition=out]{animation:stageDeparture 780ms ease both}
+.shared-stage[data-transition=in]{z-index:0;animation:none}
+.stage-echo,.stage-echo *{pointer-events:none!important}
+.stage-echo{position:absolute;inset:0}
+.shared-stage[data-transition=out] .stage-echo{animation:echoDeparture 240ms ease both}
+html[data-navigation-cue] main{animation:contentCue 780ms cubic-bezier(.2,.7,.2,1) both}
+/* Finish the outgoing Hero before revealing the next route. The lit stage
+   stays visible across this handoff; navigation and focus remain immediate. */
+html[data-navigation-cue=out] main,html[data-navigation-cue=out] footer{animation:contentAfterHome 780ms linear both}
+@keyframes stageDeparture{0%,32%{opacity:1}70%{opacity:.32}100%{opacity:0}}
+@keyframes echoDeparture{to{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(-8px)}}
+@keyframes contentCue{0%{opacity:.12;clip-path:inset(5px 0 0)}100%{opacity:1;clip-path:inset(0)}}
+@keyframes contentAfterHome{0%,34%{opacity:0;clip-path:inset(5px 0 0)}100%{opacity:1;clip-path:inset(0)}}
+.shared-stage[data-transition=bridge]{animation:stageBridge 780ms ease both}
+@keyframes stageBridge{0%,100%{opacity:0}30%{opacity:.5}}
+.opening-skip{position:fixed;right:24px;bottom:20px;z-index:50;color:#d3b17d;background:#110d09c9;border:1px solid #b69b7866;border-radius:30px;padding:9px 16px;font-size:12px}
+html[data-opening] .home-theatre__content>*{opacity:0}
+html[data-opening=true] .home-theatre__name{animation:openingText 650ms 650ms both}
+html[data-opening=true] .home-theatre__role,html[data-opening=true] .home-theatre__intro{animation:openingText 600ms 1000ms both}
+html[data-opening=true] .home-theatre__actions{animation:openingText 500ms 1250ms both}
+@keyframes openingText{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:none}}
+main[data-page=experience]::before,main[data-page=about]::before,main[data-page=contact]::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 75% 0%,#be96500b,transparent 65%)}
+main[data-page=about]::before{background:radial-gradient(ellipse at 20% 15%,#b88f6010,transparent 65%)}
+main[data-page=contact]::before{background:radial-gradient(ellipse at 50% 0%,#d7b77a12,transparent 55%)}
+@media(prefers-reduced-motion:reduce){html[data-navigation-cue] main,html[data-navigation-cue] footer,.shared-stage[data-transition],.stage-echo{animation:none!important}}
+

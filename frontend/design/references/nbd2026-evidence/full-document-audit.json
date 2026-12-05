@@ -1,0 +1,62 @@
+{
+  "files": [
+    {
+      "name": "01-production-task-tracker-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/01-production-task-tracker-original.png",
+      "sha256": "4fde29dbc36fd14243fd848bec5451c1d0f9e5447ab0cecd1938a1d2871a1bf9",
+      "width": 1831,
+      "height": 712,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "02-show-rundown-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/02-show-rundown-original.png",
+      "sha256": "11e2708a3ff440c06d3f29012fdce072f15848c3858d740b2e77a4359ce6bbc1",
+      "width": 1854,
+      "height": 763,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "03-risk-register-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/03-risk-register-original.png",
+      "sha256": "422fe8a4bdaaf6c537b1c64dffe8b831a416f4489f763ce50599c48411017280",
+      "width": 1444,
+      "height": 697,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "04-hr-map-upper-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/04-hr-map-upper-original.png",
+      "sha256": "6151eed0984f034ccf1d27744c95c490a56f2701348d3b12c4f1f16cb0663c8a",
+      "width": 1771,
+      "height": 795,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "05-hr-map-lower-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/05-hr-map-lower-original.png",
+      "sha256": "33e934c7f1c10569acea033727af4910ca780b40288c737bc7ab1a23426d7062",
+      "width": 1768,
+      "height": 799,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "06-hr-map-legend-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/06-hr-map-legend-original.png",
+      "sha256": "0161958ccec6cc5fea87298be65991eeba64861e921e32fa64faf318cda8f7df",
+      "width": 417,
+      "height": 666,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    },
+    {
+      "name": "07-lighting-cue-sheet-original.png",
+      "publicPath": "/media/nbd2026/evidence/full/07-lighting-cue-sheet-original.png",
+      "sha256": "42b37ee08091d9a90b1991327cfc856291d8fb927e9f0d27a6320152486fcb61",
+      "width": 1876,
+      "height": 703,
+      "authorization": "Owner authorized all seven supplied NBD screenshots for portfolio in the current brief; originals unmodified"
+    }
+  ],
+  "thirdPartyNotes": "Some sources contain personal names, internal-link labels, HR positions/movement instructions, MC script and song lyrics. Separate third-party clearance is not established. No storage URL is exposed; only these seven public file paths are whitelisted.",
+  "rawStorage": "Original bundle and private reference directories remain ignored and blocked by the dev server."
+}

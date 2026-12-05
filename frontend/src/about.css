@@ -1,0 +1,448 @@
+﻿.portfolio-editorial.about-page {
+  --about-ivory: #f0e8dc;
+  --about-champagne: #d8bf9c;
+  --about-line: #d8bf9c36;
+  --editorial-muted: #d0c5bb;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  color: var(--about-ivory);
+  background: #100d0e;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.about-page .about-chapter {
+  padding-block: clamp(44px, 5vw, 72px);
+  border-block-end: 1px solid var(--about-line);
+}
+
+.about-page .about-chapter-inner {
+  width: min(100% - clamp(40px, 11vw, 160px), 1160px);
+  margin-inline: auto;
+}
+
+.about-page :is(h1, h2, h3) {
+  color: var(--about-ivory);
+}
+
+.about-page h2 {
+  margin: 5px 0 28px;
+  font-size: clamp(2.125rem, 3.1vw, 2.75rem);
+}
+
+.about-page h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1.25rem, 1.65vw, 1.5rem);
+}
+
+.about-page :is(p, li, dd) {
+  margin: 0;
+  font-size: .9375rem;
+  line-height: 1.68;
+}
+
+.about-page p + p {
+  margin-block-start: 10px;
+}
+
+.about-page .editorial-kicker {
+  color: var(--about-champagne);
+  font-size: .75rem;
+  letter-spacing: .15em;
+}
+
+.about-page .about-person {
+  padding-block: clamp(44px, 5.8vw, 83px);
+  background: radial-gradient(ellipse at 76% 29%, #3b2225, #1e1517 44%, #120e10 79%);
+}
+
+.about-page .about-person-layout {
+  display: grid;
+  grid-template:
+    'intro portrait' auto
+    'note portrait' 1fr / minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 30px clamp(30px, 7.1vw, 102px);
+  align-items: start;
+}
+
+.about-page .about-intro {
+  grid-area: intro;
+}
+
+.about-page .about-intro h1 {
+  margin: 17px 0 12px;
+  font-size: clamp(3.625rem, 5.9vw, 5rem);
+  line-height: .98;
+  text-wrap: balance;
+}
+
+.about-page .about-intro h1 em {
+  color: #ead1af;
+  white-space: nowrap;
+}
+
+.about-page .about-intro .editorial-role {
+  margin-bottom: 27px;
+  color: var(--about-champagne);
+  font-size: .8125rem;
+  letter-spacing: .07em;
+}
+
+.about-page .about-intro h2 {
+  margin: 0 0 9px;
+  font-size: clamp(1.625rem, 2.5vw, 2.125rem);
+}
+
+.about-page .about-why-plan {
+  grid-area: note;
+  border-block-start: 1px solid var(--about-line);
+  padding-block-start: 20px;
+}
+
+.about-page .about-why-plan blockquote {
+  margin: 15px 0 0;
+}
+
+.about-page .about-why-plan blockquote p,
+.about-page p.about-closing {
+  color: #ead1af;
+  font: italic clamp(1.25rem, 2.25vw, 1.65rem)/1.23 'Newsreader', serif;
+  text-wrap: pretty;
+}
+
+.about-page .about-portrait {
+  grid-area: portrait;
+  width: min(100%, 447px);
+  aspect-ratio: 3 / 4;
+  justify-self: end;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #d8bf9c52;
+  border-radius: 16px;
+  background: #261e20;
+  box-shadow: 0 20px 45px #0604056b;
+}
+
+.about-page .about-portrait img,
+.about-page .about-hosting-photos img {
+  display: block;
+  width: 100%;
+}
+
+.about-page .about-portrait img {
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  filter: brightness(1.08);
+}
+
+.about-page .about-approach {
+  background: linear-gradient(110deg, #181215, #161113 64%, #21161a);
+}
+
+.about-page .about-approach-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(22px, 3vw, 44px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-page .about-step-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-block: 12px 14px;
+  border-block-start: 1px solid var(--about-line);
+  color: var(--about-champagne);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.about-page .about-step-number {
+  color: #bfa381;
+  font-variant-numeric: tabular-nums;
+}
+
+.about-page .about-capabilities {
+  background: radial-gradient(ellipse at top right, #281b1e, #110f11 63%);
+}
+
+.about-page :is(.about-capabilities-layout, .about-foundation-layout, .about-direction-layout) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: clamp(26px, 5vw, 72px);
+}
+
+.about-page .about-capability-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(17px, 2.3vw, 34px);
+  row-gap: 25px;
+  align-content: start;
+}
+
+.about-page .about-capability-group {
+  padding-block-start: 14px;
+  border-block-start: 1px solid var(--about-line);
+}
+
+.about-page .about-capability-group ul {
+  margin: 0;
+  padding-inline-start: 1.1em;
+}
+
+.about-page .about-capability-group li {
+  margin-block: 3px;
+}
+
+.about-page .about-capability-group li::marker {
+  color: var(--about-champagne);
+}
+
+.about-page .about-hosting-photos {
+  display: grid;
+  align-content: start;
+  gap: 17px;
+}
+
+.about-page .about-hosting-photos figure {
+  margin: 0;
+}
+
+.about-page .about-hosting-photos figure + figure {
+  width: 75%;
+  justify-self: end;
+}
+
+.about-page .about-hosting-photos img {
+  height: auto;
+  border: 1px solid var(--about-line);
+  border-radius: 10px;
+}
+
+.about-page .about-hosting-photos figcaption {
+  margin-block-start: 8px;
+  color: var(--about-champagne);
+  font-size: .8125rem;
+  line-height: 1.5;
+}
+
+.about-page .about-foundation {
+  background: #151113;
+}
+
+.about-page .about-foundation-layout {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.about-page .about-university {
+  color: var(--about-ivory);
+}
+
+.about-page .about-education p + p {
+  margin-block-start: 3px;
+}
+
+.about-page .about-education dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 20px 0 0;
+  padding-block-start: 13px;
+  border-block-start: 1px solid var(--about-line);
+}
+
+.about-page .about-education dt {
+  color: var(--about-champagne);
+  font-size: .8125rem;
+}
+
+.about-page .about-education dd {
+  margin-top: 3px;
+  color: var(--about-ivory);
+  font-variant-numeric: tabular-nums;
+}
+
+.about-page .about-foundation-skills {
+  display: grid;
+  gap: 13px;
+}
+
+.about-page .about-foundation-skills h3 {
+  margin-bottom: 3px;
+}
+
+.about-page .about-direction {
+  background: radial-gradient(ellipse at 23% 70%, #3e2028, #26191d 55%, #1b1317);
+}
+
+.about-page .about-direction-layout {
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  row-gap: 24px;
+}
+
+.about-page .about-direction h2 {
+  margin-bottom: 13px;
+}
+
+.about-page .about-direction-focus {
+  color: var(--about-champagne);
+}
+
+.about-page .about-direction-reading {
+  max-width: 62ch;
+}
+
+.about-page p.about-closing {
+  margin-top: 18px;
+}
+
+.about-page .about-ending {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+  padding-block-start: 15px;
+  border-block-start: 1px solid var(--about-line);
+}
+
+.about-page :is(.about-ending a, .about-cv-pill) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  color: var(--about-champagne);
+  font-size: .875rem;
+  text-decoration-color: #d8bf9c72;
+  transition: color 190ms ease, background-color 190ms ease, border-color 190ms ease;
+}
+
+.about-page :is(.about-ending a, .about-cv-pill):hover {
+  color: #fff0d8;
+  text-decoration-color: currentColor;
+}
+
+.about-page :is(.about-connect, .about-cv-pill) {
+  padding-inline: 17px;
+  border: 1px solid #d8bf9c70;
+  border-radius: 999px;
+  background: #d8bf9c10;
+  text-decoration: none;
+}
+
+.about-page :is(.about-connect, .about-cv-pill):hover {
+  border-color: var(--about-champagne);
+  background: #d8bf9c30;
+}
+
+.about-page .about-cv-access:not(:empty) {
+  margin-top: 14px;
+}
+
+@media (max-width: 900px) {
+  .about-page .about-person-layout {
+    grid-template-rows: auto auto;
+    gap: 22px 27px;
+  }
+
+  .about-page .about-intro h1 {
+    font-size: clamp(3.2rem, 7.4vw, 4.2rem);
+  }
+
+  .about-page .about-capabilities-layout {
+    grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .about-page .about-chapter {
+    padding-block: 36px;
+  }
+
+  .about-page .about-person-layout {
+    grid-template:
+      'intro'
+      'portrait'
+      'note' / minmax(0, 1fr);
+    row-gap: 22px;
+  }
+
+  .about-page .about-intro h1 {
+    max-width: 420px;
+    margin-top: 12px;
+    font-size: clamp(2.88rem, 11.5vw, 4.125rem);
+    text-wrap: initial;
+  }
+
+  .about-page .about-intro .editorial-role {
+    margin-bottom: 17px;
+  }
+
+  .about-page .about-portrait {
+    width: min(100%, 330px);
+    justify-self: start;
+  }
+
+  .about-page .about-approach-steps {
+    display: block;
+    padding-inline-start: 8px;
+  }
+
+  .about-page .about-approach-steps li {
+    position: relative;
+    padding: 0 0 22px 19px;
+    border-inline-start: 1px solid var(--about-line);
+  }
+
+  .about-page .about-approach-steps li:last-child {
+    padding-block-end: 0;
+  }
+
+  .about-page .about-step-label {
+    padding: 0 0 8px;
+    border: 0;
+  }
+
+  .about-page .about-step-label::before {
+    content: '';
+    position: absolute;
+    inset: .66em auto auto -3px;
+    width: 5px;
+    height: 5px;
+    border-radius: 100%;
+    background: var(--about-champagne);
+  }
+
+  .about-page :is(.about-capabilities-layout, .about-foundation-layout, .about-direction-layout) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 23px;
+  }
+
+  .about-page .about-hosting-photos figure + figure {
+    width: 82%;
+    justify-self: start;
+  }
+
+  .about-page .about-ending {
+    gap: 10px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-page .about-capability-groups {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page :is(.about-ending a, .about-cv-pill) {
+    transition: none;
+  }
+}

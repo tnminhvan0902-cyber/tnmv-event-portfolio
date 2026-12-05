@@ -1,0 +1,422 @@
+{
+  "project": "HTTYT 2026 — Mộng Rạp Ký",
+  "version": "all_acts_review_v1",
+  "counts": {
+    "original_images_stage1_2_shared": 18,
+    "ky_images": 9,
+    "total": 27
+  },
+  "media_status": {
+    "mong": "No fundraising-sales photo positively identified among uploaded images; search workspace for additional genuine Act I source materials, otherwise use confirmed artwork & typography.",
+    "rap": "Workshop and Guitar Show photos identified in 2026-11-19 uploads. Some stage/booth assignment requires context check.",
+    "ky": "Nine outreach photos have direct source mapping; YouTube recap available."
+  },
+  "youtube_recap": "https://www.youtube.com/watch?v=YkvGXdScMJU",
+  "assets": [
+    {
+      "source_filename": "image(20261119-152944).png",
+      "suggested_filename": "httyt-official-poster.webp",
+      "phase": "shared",
+      "visual_description": "Official Mộng Rạp Ký theatrical poster",
+      "suggested_usage": "Opening playbill, not a stage-specific activity photo",
+      "phase_confidence": "verified",
+      "source_size": [
+        512,
+        640
+      ],
+      "source_sha256": "6efeedcc853b531ce61abf57576919fb0b98aba10f6e97591887c84264c5be69",
+      "public_destination": "frontend/public/media/httyt2026/httyt-official-poster.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-153919).png",
+      "suggested_filename": "httyt-team-ueh.webp",
+      "phase": "shared",
+      "visual_description": "UEHG team group photograph at UEH anniversary backdrop",
+      "suggested_usage": "Optional team context, not proof of fundraising sales",
+      "phase_confidence": "context-only",
+      "source_size": [
+        2048,
+        1364
+      ],
+      "source_sha256": "766a1a6692a4429602af682337cd69a900100b2248d326814199703e1cfd0779",
+      "public_destination": "frontend/public/media/httyt2026/httyt-team-ueh.webp",
+      "caveat": "Suggested mapping, confirm exact event phase from organizer context before publishing."
+    },
+    {
+      "source_filename": "image(20261119-153837).png",
+      "suggested_filename": "rap-workshop-reception.webp",
+      "phase": "rap-workshop",
+      "visual_description": "Participants at indoor HTTYT booth and reception",
+      "suggested_usage": "Workshop reception / visitor flow",
+      "phase_confidence": "probable",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "98e6d609c2cc8e221b72b3f510e25099f8de3caa5ca69104c841991b71089dfb",
+      "public_destination": "frontend/public/media/httyt2026/rap-workshop-reception.webp",
+      "caveat": "Suggested mapping, confirm exact event phase from organizer context before publishing."
+    },
+    {
+      "source_filename": "image(20261119-155847).png",
+      "suggested_filename": "rap-workshop-booth.webp",
+      "phase": "rap-workshop",
+      "visual_description": "Striped HTTYT booth and staff with laptops",
+      "suggested_usage": "Workshop/activation station; confirm exact activity",
+      "phase_confidence": "probable",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "77917db9af197842a95d28edc5009541318d132533ba8c21ad7244d1ecb51455",
+      "public_destination": "frontend/public/media/httyt2026/rap-workshop-booth.webp",
+      "caveat": "Suggested mapping, confirm exact event phase from organizer context before publishing."
+    },
+    {
+      "source_filename": "image(20261119-155855).png",
+      "suggested_filename": "rap-workshop-craft.webp",
+      "phase": "rap-workshop",
+      "visual_description": "Hands-on paper craft / keychain-style activity on table",
+      "suggested_usage": "Workshop detail; hero supporting close-up",
+      "phase_confidence": "verified",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "1bdb32cc4b050b5bf5cf8c0756134cfe1666c6a76fba3020dab20f07e6ac1a24",
+      "public_destination": "frontend/public/media/httyt2026/rap-workshop-craft.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155901).png",
+      "suggested_filename": "rap-workshop-welcome-sign.webp",
+      "phase": "rap-workshop",
+      "visual_description": "Welcome to UEHG hand-crafted carnival sign",
+      "suggested_usage": "Ambient scene / decorative backdrop",
+      "phase_confidence": "verified",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "b119abddd96c2e1bdeda28e941624d7ead822be09c71b64fb478ed110325e088",
+      "public_destination": "frontend/public/media/httyt2026/rap-workshop-welcome-sign.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155909).png",
+      "suggested_filename": "rap-workshop-display.webp",
+      "phase": "rap-workshop",
+      "visual_description": "Handcrafted hanging charms and themed phrases on wire mesh",
+      "suggested_usage": "Workshop visual artifact; detail photo",
+      "phase_confidence": "verified",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "c36e6e6875430a5daca710259b6976573efd4fe189189ac4d7f480fffafb39a2",
+      "public_destination": "frontend/public/media/httyt2026/rap-workshop-display.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-153825).png",
+      "suggested_filename": "rap-show-stage-rehearsal.webp",
+      "phase": "rap-show",
+      "visual_description": "Wide concert stage with HTTYT LED artwork and spectators",
+      "suggested_usage": "Show opener or production preparation; verify moment",
+      "phase_confidence": "probable",
+      "source_size": [
+        1200,
+        800
+      ],
+      "source_sha256": "528ba53e7399077c01f910d69a9731013826c1c7cfd429fc9a2a9159ae05bd79",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-stage-rehearsal.webp",
+      "caveat": "Suggested mapping, confirm exact event phase from organizer context before publishing."
+    },
+    {
+      "source_filename": "image(20261119-153832).png",
+      "suggested_filename": "rap-show-production-group.webp",
+      "phase": "rap-show",
+      "visual_description": "Large post-event gathering at concert stage",
+      "suggested_usage": "Final Bow / collective production team photo",
+      "phase_confidence": "verified",
+      "source_size": [
+        1800,
+        1013
+      ],
+      "source_sha256": "5b73c385e94b25faaed176891b398447c098ff2d53c29a2135cf89ea0000ce01",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-production-group.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-153852).png",
+      "suggested_filename": "rap-show-audience.webp",
+      "phase": "rap-show",
+      "visual_description": "Audience in seated theater",
+      "suggested_usage": "Guitar Show audience experience",
+      "phase_confidence": "verified",
+      "source_size": [
+        1800,
+        1200
+      ],
+      "source_sha256": "ed5d0dce5fb1e2f7b24bb519a288ca0b0e7399d26762f8eaaa1da42a917e325d",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-audience.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-153929).png",
+      "suggested_filename": "rap-show-team-celebration.webp",
+      "phase": "rap-show",
+      "visual_description": "Team and audience celebration near stage",
+      "suggested_usage": "Collective team moment",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "source_sha256": "e80512e0a7c3742af38986a70e3b76a44fbf8c7fe864aafc21b5c3dfdbe77bd4",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-team-celebration.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-153949).png",
+      "suggested_filename": "rap-show-huddle.webp",
+      "phase": "rap-show",
+      "visual_description": "Team members hugging under stage light",
+      "suggested_usage": "Emotional production moment; no individual claims",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1364
+      ],
+      "source_sha256": "177eff4e01f0324142fa1155d6ec80291b4865c909a17eeb55fb2449c6bfacf0",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-huddle.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-154033).png",
+      "suggested_filename": "rap-show-performer-fullbody.webp",
+      "phase": "rap-show",
+      "visual_description": "Singer performing under pink-purple lighting, portrait full-length",
+      "suggested_usage": "Performer portrait; do not assign name by appearance",
+      "phase_confidence": "verified",
+      "source_size": [
+        1365,
+        2048
+      ],
+      "source_sha256": "abd0ae0676307c16db5bb7f50cee4f2c782b871194a558a083de3463ed56ba75",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-performer-fullbody.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-154035).png",
+      "suggested_filename": "rap-show-performer-close.webp",
+      "phase": "rap-show",
+      "visual_description": "Closer portrait of singer on stage",
+      "suggested_usage": "Alternative performer portrait; avoid duplicate main placements",
+      "phase_confidence": "verified",
+      "source_size": [
+        1365,
+        2048
+      ],
+      "source_sha256": "fd50e046e25b018c0687f047706f93588a8c905967eefd578cf70e988db64c1e",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-performer-close.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155609).png",
+      "suggested_filename": "rap-show-auditorium-wide.webp",
+      "phase": "rap-show",
+      "visual_description": "Wide auditorium, bright show lights, audience and stage",
+      "suggested_usage": "Primary live show atmospheric background",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1364
+      ],
+      "source_sha256": "ccb8d2e72070da46f2bf33292602171860276757db6a2546a36ba23033b0b49b",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-auditorium-wide.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155721).png",
+      "suggested_filename": "rap-show-stage-finale.webp",
+      "phase": "rap-show",
+      "visual_description": "Wide stage and audience celebrating under white beams",
+      "suggested_usage": "Supporting show photo, not evidence of attendance figure",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1364
+      ],
+      "source_sha256": "a24ec9794803af0590b7f0f7721e50857f946f3b1cea7dbcb579f7c96fdf959a",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-stage-finale.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155810).png",
+      "suggested_filename": "rap-show-stage-artwork.webp",
+      "phase": "rap-show",
+      "visual_description": "Concert stage LED screen displaying Mộng Rạp Ký identity",
+      "suggested_usage": "Scenography / stage identity",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1364
+      ],
+      "source_sha256": "62048c1075f58d682bcde9e533007fcc7b5cbde5bb80af4fad3f04e595c6590c",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-stage-artwork.webp",
+      "caveat": "Do not infer individual responsibilities from photograph."
+    },
+    {
+      "source_filename": "image(20261119-155830).png",
+      "suggested_filename": "rap-show-backstage-operations.webp",
+      "phase": "rap-show",
+      "visual_description": "Person with in-ear headset near stage/technical setup",
+      "suggested_usage": "Production atmosphere; do not identify person as user",
+      "phase_confidence": "context-only",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "source_sha256": "986cab1d0b422cfbaaae726486956ae7083eb47248cee0c27b41475bcbf06198",
+      "public_destination": "frontend/public/media/httyt2026/rap-show-backstage-operations.webp",
+      "caveat": "Suggested mapping, confirm exact event phase from organizer context before publishing."
+    },
+    {
+      "source_filename": "image(20261124-110723).png",
+      "suggested_filename": "ky-school-decoration.webp",
+      "phase": "ky",
+      "visual_description": "School-site wall painting and decoration; preparation at the outreach venue",
+      "suggested_usage": "planning / contextual illustration; do not attribute to user on-site",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "02606aeb5c207295b66529eb87b27b7571820d9eb1256d0fc25c741128176da1",
+      "public_destination": "frontend/public/media/httyt2026/ky-school-decoration.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110758).png",
+      "suggested_filename": "ky-children-community.webp",
+      "phase": "ky",
+      "visual_description": "Community gathering of schoolchildren with a volunteer",
+      "suggested_usage": "secondary photo; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "077235f1437fc8f9791f2eeed49bc358350792ca1399e810a0110748d66b9704",
+      "public_destination": "frontend/public/media/httyt2026/ky-children-community.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110805).png",
+      "suggested_filename": "ky-team-activities.webp",
+      "phase": "ky",
+      "visual_description": "Volunteer team leading group activities with children",
+      "suggested_usage": "activities photo; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "193a06e234c21e0dec0874a5f9c699ee87c634a7b35d096b7a99ccfabb246ae3",
+      "public_destination": "frontend/public/media/httyt2026/ky-team-activities.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110806).png",
+      "suggested_filename": "ky-games-flags.webp",
+      "phase": "ky",
+      "visual_description": "Participants playing outdoor flag activities",
+      "suggested_usage": "secondary photo; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "7f35603ad6ca1741ef0bdc6fa18de7f4bf14b113f9309f5397446fa0cc74dbbe",
+      "public_destination": "frontend/public/media/httyt2026/ky-games-flags.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110834).png",
+      "suggested_filename": "ky-outdoor-games.webp",
+      "phase": "ky",
+      "visual_description": "Outdoor group games with schoolchildren",
+      "suggested_usage": "secondary photo; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "812304bb6b5805261cd25eb838003538d848b2a49af08a9fccf86cd15c2e1757",
+      "public_destination": "frontend/public/media/httyt2026/ky-outdoor-games.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110855).png",
+      "suggested_filename": "ky-community-performance.webp",
+      "phase": "ky",
+      "visual_description": "Musical performance during community outreach",
+      "suggested_usage": "major photo for the Ký photo essay",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "998e1236ef431f8533a1c7fda4638a684e351155dea99ba01673cd29694a6637",
+      "public_destination": "frontend/public/media/httyt2026/ky-community-performance.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110915).png",
+      "suggested_filename": "ky-educational-gifts-01.webp",
+      "phase": "ky",
+      "visual_description": "Children receiving educational gift bags on stage",
+      "suggested_usage": "gift-giving evidence; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "e1b24dc987cf58d152ee2e2d7f0c8b91c5990af98b65c498b5013a33c35a4f15",
+      "public_destination": "frontend/public/media/httyt2026/ky-educational-gifts-01.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110936).png",
+      "suggested_filename": "ky-educational-gifts-02.webp",
+      "phase": "ky",
+      "visual_description": "Another view of children holding educational gift bags",
+      "suggested_usage": "alternative view, avoid redundant main placement",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "e2cd463a9935f9626c37acd41c079435bca1b6ca3d1d4cf733833369c43c987e",
+      "public_destination": "frontend/public/media/httyt2026/ky-educational-gifts-02.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    },
+    {
+      "source_filename": "image(20261124-110954).png",
+      "suggested_filename": "ky-community-finale.webp",
+      "phase": "ky",
+      "visual_description": "Group photograph of the outreach community and volunteers",
+      "suggested_usage": "Ký recap hero / embedded video poster; child privacy review",
+      "phase_confidence": "verified",
+      "source_size": [
+        2048,
+        1365
+      ],
+      "converted_sha256": "0ee1d943c0eeb8551eeebac087aeba4502513ab29a410fdb068449ab61873da5",
+      "public_destination": "frontend/public/media/httyt2026/ky-community-finale.webp",
+      "caveat": "Contains children; publication rights/privacy review before public deployment. Does not establish that portfolio owner attended onsite."
+    }
+  ]
+}
