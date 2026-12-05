@@ -20,7 +20,7 @@ test('gallery defaults empty; hover is temporary and click locks its choice',()=
  state=galleryReducer(state,{type:'lock',id:'choo'});assert.equal(previewId(state),'choo');assert.equal(state.transient,null);
 });
 test('media cannot publish without confirmed permission and provenance',()=>{
- const slot=CASE_STUDIES[0].heroSlot;assert.equal(publishableSource(slot),undefined);
+ const slot={...CASE_STUDIES[0].heroSlot,src:undefined,metadata:undefined};assert.equal(publishableSource(slot),undefined);
  assert.equal(publishableSource({...slot,src:'/test-only.jpg'}),undefined);
  assert.equal(publishableSource({...slot,src:'/test-only.jpg',metadata:{source:'test fixture',publicationPermission:'pending'}}),undefined);
  assert.equal(publishableSource({...slot,src:'/test-only.jpg',metadata:{source:'test fixture',publicationPermission:'confirmed'}}),'/test-only.jpg');
@@ -29,5 +29,5 @@ test('media cannot publish without confirmed permission and provenance',()=>{
 test('M3 corrections preserve attendance and planned-gift scope',()=>{
  assert.equal(HOME_PROOF_POINTS[2].label,'Event Attendees');assert.ok(HOME_PROOF_POINTS[2].context.includes('Nơi Bắt Đầu 2026'));
  const uehg=CASE_STUDIES[1];assert.ok(uehg.outcomes.metrics[1].context.includes('not the number of people directly managed'));assert.ok(uehg.oneLineSummary.includes('26'));
- assert.ok(CASE_STUDIES[2].oneLineSummary.includes('2 PG + 2 helpers'));assert.equal(CASE_STUDIES[0].oneLineSummary,'22 project documentation items across 2 corporate events.');
+ assert.ok(CASE_STUDIES[2].oneLineSummary.includes('2 PG + 2 helpers'));assert.equal(CASE_STUDIES[0].oneLineSummary,'22 service/vendor workstreams across 2 corporate events.');
 });

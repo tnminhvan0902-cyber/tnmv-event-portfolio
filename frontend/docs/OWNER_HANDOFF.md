@@ -4,7 +4,7 @@ Branch: `feat/cinematic-portfolio-landing` → base: `main`.
 
 The branch combines the landing work with main's bilingual content, official CVs and case studies. It adds a dark follow-spot opening, stronger PALM-style word/bullet reveals, a faster three-chapter hero, draggable/inertial event photos, gesture-triggered burn slides, the supplied About portrait and upgraded Contact. The burn now lasts 1.65 seconds.
 
-Validation: `cd frontend`, then `npm ci`, `npm run lint`, `npm test`, `npm run build`. Current local results: 71 passing tests, one intentional private-evidence skip. Read `docs/qa/cinematic-opening/REPORT.md` and `docs/HOME_LANDING.md` for behavior and limitations.
+Validation: `cd frontend`, then `npm ci`, `npm run lint`, `npm test`, `npm run build`. Current owner review: lint/build pass and all 80 tests pass with the local private evidence available. Read `docs/qa/owner-review/REPORT.md`, `docs/qa/cinematic-opening/REPORT.md` and `docs/HOME_LANDING.md` for behavior and limitations. Keep the dynamic landing as the default; reduced motion remains an accessibility fallback. The owner will merge the follow-up PR after reviewing the protected Vercel preview.
 
 ## Prompt for the repository owner
 

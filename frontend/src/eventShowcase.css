@@ -1,6 +1,8 @@
 ﻿.event-showcase {
   position: relative;
   height: calc(100svh - 64px);
+  /* Entering text must not enlarge the mobile layout viewport. */
+  overflow-x: clip;
   background: #f3efe6;
   color: #302820;
   scroll-margin-top: 64px;
