@@ -1,0 +1,509 @@
+[
+  {
+    "album": {
+      "moved": 57.99639892578125,
+      "glide": 29.3585205078125,
+      "settled": {
+        "x": 901.0609741210938,
+        "y": 354.93572998046875,
+        "width": 236.27508544921875,
+        "height": 232.8004150390625
+      }
+    }
+  },
+  {
+    "slides": "wheel burst, reverse, direct navigation, keyboard, boundaries, entry and audio passed",
+    "audio": [
+      {
+        "duration": 0.95,
+        "at": 4019.199999999255
+      },
+      {
+        "duration": 0.95,
+        "at": 5391.89999999851
+      },
+      {
+        "duration": 0.95,
+        "at": 7657.39999999851
+      },
+      {
+        "duration": 0.95,
+        "at": 9525.699999999255
+      },
+      {
+        "duration": 0.95,
+        "at": 11686.39999999851
+      },
+      {
+        "duration": 0.95,
+        "at": 13411.89999999851
+      },
+      {
+        "duration": 0.95,
+        "at": 16024.5
+      }
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "locale": "EN",
+    "overflow": false,
+    "stage": {
+      "top": 64.234375,
+      "bottom": 900.234375,
+      "height": 836
+    },
+    "copy": {
+      "top": 259.375,
+      "bottom": 776.234375,
+      "height": 516.859375
+    },
+    "copyChildren": [
+      {
+        "top": 333.078125,
+        "bottom": 347.46875,
+        "height": 14.390625
+      },
+      {
+        "top": 360.46875,
+        "bottom": 414.15625,
+        "height": 53.6875
+      },
+      {
+        "top": 422.15625,
+        "bottom": 439.75,
+        "height": 17.59375
+      },
+      {
+        "top": 459.75,
+        "bottom": 505.34375,
+        "height": 45.59375
+      },
+      {
+        "top": 527.34375,
+        "bottom": 636.515625,
+        "height": 109.171875
+      },
+      {
+        "top": 658.515625,
+        "bottom": 702.515625,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 834.234375,
+      "bottom": 878.234375,
+      "height": 44
+    },
+    "heroTrack": 2790,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "locale": "VI",
+    "overflow": false,
+    "stage": {
+      "top": 64.234375,
+      "bottom": 900.234375,
+      "height": 836
+    },
+    "copy": {
+      "top": 259.375,
+      "bottom": 776.234375,
+      "height": 516.859375
+    },
+    "copyChildren": [
+      {
+        "top": 333.078125,
+        "bottom": 347.46875,
+        "height": 14.390625
+      },
+      {
+        "top": 360.46875,
+        "bottom": 414.15625,
+        "height": 53.6875
+      },
+      {
+        "top": 422.15625,
+        "bottom": 439.75,
+        "height": 17.59375
+      },
+      {
+        "top": 459.75,
+        "bottom": 505.34375,
+        "height": 45.59375
+      },
+      {
+        "top": 527.34375,
+        "bottom": 636.515625,
+        "height": 109.171875
+      },
+      {
+        "top": 658.515625,
+        "bottom": 702.515625,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 834.234375,
+      "bottom": 878.234375,
+      "height": 44
+    },
+    "heroTrack": 2790,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "locale": "EN",
+    "overflow": false,
+    "stage": {
+      "top": 63.765625,
+      "bottom": 799.765625,
+      "height": 736
+    },
+    "copy": {
+      "top": 247.03125,
+      "bottom": 675.765625,
+      "height": 428.734375
+    },
+    "copyChildren": [
+      {
+        "top": 279.65625,
+        "bottom": 294.046875,
+        "height": 14.390625
+      },
+      {
+        "top": 307.046875,
+        "bottom": 354.765625,
+        "height": 47.71875
+      },
+      {
+        "top": 362.765625,
+        "bottom": 380.359375,
+        "height": 17.59375
+      },
+      {
+        "top": 400.359375,
+        "bottom": 445.953125,
+        "height": 45.59375
+      },
+      {
+        "top": 467.953125,
+        "bottom": 577.125,
+        "height": 109.171875
+      },
+      {
+        "top": 599.125,
+        "bottom": 643.125,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 733.765625,
+      "bottom": 777.765625,
+      "height": 44
+    },
+    "heroTrack": 2480,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "locale": "VI",
+    "overflow": false,
+    "stage": {
+      "top": 63.765625,
+      "bottom": 799.765625,
+      "height": 736
+    },
+    "copy": {
+      "top": 247.03125,
+      "bottom": 675.765625,
+      "height": 428.734375
+    },
+    "copyChildren": [
+      {
+        "top": 279.65625,
+        "bottom": 294.046875,
+        "height": 14.390625
+      },
+      {
+        "top": 307.046875,
+        "bottom": 354.765625,
+        "height": 47.71875
+      },
+      {
+        "top": 362.765625,
+        "bottom": 380.359375,
+        "height": 17.59375
+      },
+      {
+        "top": 400.359375,
+        "bottom": 445.953125,
+        "height": 45.59375
+      },
+      {
+        "top": 467.953125,
+        "bottom": 577.125,
+        "height": 109.171875
+      },
+      {
+        "top": 599.125,
+        "bottom": 643.125,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 733.765625,
+      "bottom": 777.765625,
+      "height": 44
+    },
+    "heroTrack": 2480,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "locale": "EN",
+    "overflow": false,
+    "stage": {
+      "top": 63.65625,
+      "bottom": 767.65625,
+      "height": 704
+    },
+    "copy": {
+      "top": 218.921875,
+      "bottom": 643.65625,
+      "height": 424.734375
+    },
+    "copyChildren": [
+      {
+        "top": 272.875,
+        "bottom": 287.265625,
+        "height": 14.390625
+      },
+      {
+        "top": 300.265625,
+        "bottom": 338.453125,
+        "height": 38.1875
+      },
+      {
+        "top": 346.453125,
+        "bottom": 364.046875,
+        "height": 17.59375
+      },
+      {
+        "top": 378.046875,
+        "bottom": 423.640625,
+        "height": 45.59375
+      },
+      {
+        "top": 436.640625,
+        "bottom": 532.703125,
+        "height": 96.0625
+      },
+      {
+        "top": 545.703125,
+        "bottom": 589.703125,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 701.65625,
+      "bottom": 745.65625,
+      "height": 44
+    },
+    "heroTrack": 2381,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "locale": "VI",
+    "overflow": false,
+    "stage": {
+      "top": 63.65625,
+      "bottom": 767.65625,
+      "height": 704
+    },
+    "copy": {
+      "top": 218.921875,
+      "bottom": 643.65625,
+      "height": 424.734375
+    },
+    "copyChildren": [
+      {
+        "top": 272.875,
+        "bottom": 287.265625,
+        "height": 14.390625
+      },
+      {
+        "top": 300.265625,
+        "bottom": 338.453125,
+        "height": 38.1875
+      },
+      {
+        "top": 346.453125,
+        "bottom": 364.046875,
+        "height": 17.59375
+      },
+      {
+        "top": 378.046875,
+        "bottom": 423.640625,
+        "height": 45.59375
+      },
+      {
+        "top": 436.640625,
+        "bottom": 532.703125,
+        "height": 96.0625
+      },
+      {
+        "top": 545.703125,
+        "bottom": 589.703125,
+        "height": 44
+      }
+    ],
+    "nav": {
+      "top": 701.65625,
+      "bottom": 745.65625,
+      "height": 44
+    },
+    "heroTrack": 2381,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "locale": "EN",
+    "overflow": false,
+    "stage": {
+      "top": 63.734375,
+      "bottom": 843.734375,
+      "height": 780
+    },
+    "copy": {
+      "top": 365.953125,
+      "bottom": 737.734375,
+      "height": 371.78125
+    },
+    "copyChildren": [
+      {
+        "top": 365.953125,
+        "bottom": 378.75,
+        "height": 12.796875
+      },
+      {
+        "top": 386.75,
+        "bottom": 419.515625,
+        "height": 32.765625
+      },
+      {
+        "top": 423.515625,
+        "bottom": 439.515625,
+        "height": 16
+      },
+      {
+        "top": 448.515625,
+        "bottom": 482.515625,
+        "height": 34
+      },
+      {
+        "top": 490.515625,
+        "bottom": 578.515625,
+        "height": 88
+      },
+      {
+        "top": 586.515625,
+        "bottom": 622.515625,
+        "height": 36
+      }
+    ],
+    "nav": {
+      "top": 785.734375,
+      "bottom": 829.734375,
+      "height": 44
+    },
+    "heroTrack": 2363,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "locale": "VI",
+    "overflow": false,
+    "stage": {
+      "top": 63.734375,
+      "bottom": 843.734375,
+      "height": 780
+    },
+    "copy": {
+      "top": 394.609375,
+      "bottom": 737.734375,
+      "height": 343.125
+    },
+    "copyChildren": [
+      {
+        "top": 394.609375,
+        "bottom": 407.40625,
+        "height": 12.796875
+      },
+      {
+        "top": 415.40625,
+        "bottom": 448.171875,
+        "height": 32.765625
+      },
+      {
+        "top": 452.171875,
+        "bottom": 468.171875,
+        "height": 16
+      },
+      {
+        "top": 477.171875,
+        "bottom": 511.171875,
+        "height": 34
+      },
+      {
+        "top": 519.171875,
+        "bottom": 607.171875,
+        "height": 88
+      },
+      {
+        "top": 615.171875,
+        "bottom": 651.171875,
+        "height": 36
+      }
+    ],
+    "nav": {
+      "top": 785.734375,
+      "bottom": 829.734375,
+      "height": 44
+    },
+    "heroTrack": 2363,
+    "untranslated": []
+  },
+  {
+    "reducedMotion": "4 static events retained"
+  },
+  {
+    "errors": []
+  }
+]

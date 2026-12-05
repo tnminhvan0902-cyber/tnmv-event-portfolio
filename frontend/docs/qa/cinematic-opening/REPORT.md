@@ -1,0 +1,14 @@
+# Cinematic opening and PALM reveal QA
+
+Validated locally on 5 December 2026 in Chromium on Windows. The main reference is commit `463fbc9`; all work is on `feat/cinematic-portfolio-landing`.
+
+- A 4.8-second opening begins after actual scene readiness. The scene is dark while follow spots sweep, the beams converge on the measured HTML name, then the house lights and supporting copy rise. `openingCue` tests verify this ordering. The load deadline stops when the scene is ready so a completed download cannot time out halfway through the show.
+- `checks.json` records search with name/support opacity 0, then the name at approximately 1 while supporting copy remains 0, followed by the lights phase. Software-rendered screenshots and a mobile screencast record the presentation; capture timing includes software GPU/compositor delays and is not an FPS benchmark.
+- Skip intro releases the page. Reduced motion bypasses the opening, creates no canvases and keeps all four events visible in document flow. `opening-mobile.json` records these checks with zero uncaught page errors.
+- Actual PALM `use-reveal.ts`, `motion.module.css` and chapter styles were inspected. The portfolio adapts word masks, staggered children, image wipes, line drawing and individually timed bullet dots. Vietnamese mask insets retain accents. Hero bullet samples progress from staggered opacities/transforms to opacity 1 and identity transforms.
+- Desktop/mobile layouts were checked at 1440×900, 1280×800, 1024×768 and 390×844, including Vietnamese event content. No horizontal overflow, summary/navigation overlap, missing translations, uncaught page errors or shader errors were found.
+- The event burn now takes 1.65 seconds. Checks confirm it remains in transition after 750ms and finishes automatically. Existing gesture locking, reverse navigation, keyboard controls and boundary exits remain in place; prior interaction evidence is in `../slide-upgrade/`.
+- The About landing image is the supplied `van-about.png`, with original bytes and alpha channel preserved. Its original transparent top padding is framed using CSS; no background box, border, rounded corners or added shadow surrounds it. The detail About page retains its existing image/content.
+- `npm run lint`, `npm test` and `npm run build` pass: 71 tests pass; one private-evidence test is intentionally skipped. Build outputs are approximately 804 kB main and 1,016 kB deferred stage before gzip. Existing large-chunk and Vite `__dirname` warnings remain.
+
+One initial software-rendered capture timed out before the opening event; the serialized rerun and mobile pass completed. Physical devices, hardware GPU performance, Safari/Firefox and audible playback quality have not been validated. No production deployment or main-branch update is performed by this handoff. The repository owner creates/reviews/merges the PR.

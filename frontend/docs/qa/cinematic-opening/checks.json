@@ -1,0 +1,254 @@
+[
+  {
+    "opening": [
+      {
+        "at": 768.6999999992549,
+        "beat": "search",
+        "name": "0",
+        "support": "0"
+      },
+      {
+        "at": 1195.5,
+        "beat": "search",
+        "name": "0",
+        "support": "0"
+      },
+      {
+        "at": 1755.8999999985099,
+        "beat": "search",
+        "name": "0",
+        "support": "0"
+      },
+      {
+        "at": 2302.699999999255,
+        "beat": "search",
+        "name": "0",
+        "support": "0"
+      },
+      {
+        "at": 2847.5,
+        "beat": "name",
+        "name": "0.212237",
+        "support": "0"
+      },
+      {
+        "at": 3378.2999999970198,
+        "beat": "name",
+        "name": "0.999677",
+        "support": "0"
+      },
+      {
+        "at": 3893.7999999970198,
+        "beat": "lights",
+        "name": "1",
+        "support": "0"
+      },
+      {
+        "at": 4414.89999999851,
+        "beat": "lights",
+        "name": "1",
+        "support": "0.5332594048473529"
+      },
+      {
+        "at": 4872.79999999702,
+        "beat": "lights",
+        "name": "1",
+        "support": "1"
+      },
+      {
+        "at": 5377.89999999851,
+        "name": "1",
+        "support": "1"
+      }
+    ],
+    "errors": [],
+    "shaderErrors": []
+  },
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "early": [
+      {
+        "opacity": "0.670906",
+        "transform": "matrix(0.999934, 0.0114873, -0.0114873, 0.999934, 13.822, 7.89826)"
+      },
+      {
+        "opacity": "0.120585",
+        "transform": "matrix(0.999529, 0.0306925, -0.0306925, 0.999529, 36.9354, 21.1059)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      }
+    ],
+    "final": [
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "overflow": false,
+    "copyBottom": 702.6875,
+    "navTop": 834.40625,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "early": [
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      }
+    ],
+    "final": [
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "overflow": false,
+    "copyBottom": 643.171875,
+    "navTop": 733.8125,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "early": [
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      }
+    ],
+    "final": [
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "overflow": false,
+    "copyBottom": 590.328125,
+    "navTop": 702.28125,
+    "untranslated": []
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "early": [
+      {
+        "opacity": "0.582052",
+        "transform": "matrix(0.999894, 0.0145886, -0.0145886, 0.999894, 17.5538, 10.0307)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      },
+      {
+        "opacity": "0",
+        "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 42, 24)"
+      }
+    ],
+    "final": [
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      {
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)"
+      }
+    ],
+    "overflow": false,
+    "copyBottom": 651.171875,
+    "navTop": 785.734375,
+    "untranslated": []
+  },
+  {
+    "reducedStatic": true
+  }
+]

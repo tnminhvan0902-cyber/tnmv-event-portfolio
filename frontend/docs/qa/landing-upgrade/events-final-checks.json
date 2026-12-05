@@ -1,0 +1,32 @@
+[
+  {
+    "burnEnabled": true,
+    "errors": [],
+    "title": "TBA Communication",
+    "opacity": "1",
+    "canvasReady": "true",
+    "imageLoaded": true
+  },
+  {
+    "reverseTitle": "Nơi Bắt Đầu"
+  },
+  {
+    "shortStatic": "true",
+    "events": 4
+  },
+  {
+    "burnEnabled": false,
+    "errors": [],
+    "title": "TBA Communication",
+    "opacity": "1",
+    "canvasReady": "false",
+    "imageLoaded": true
+  },
+  {
+    "reverseTitle": "Nơi Bắt Đầu"
+  },
+  {
+    "shortStatic": "true",
+    "events": 4
+  }
+]

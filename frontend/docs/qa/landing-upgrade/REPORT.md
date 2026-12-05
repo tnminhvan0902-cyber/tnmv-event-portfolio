@@ -1,0 +1,14 @@
+﻿# Landing upgrade QA
+
+Checked locally on 5 December 2026 against Vite at localhost5173 using Chromium on Windows. Browser software rendering was used. Runs were serialized after concurrent SwiftShader sessions caused screenshot and loading timeouts. Final normal-stage captures were taken after loading completed and ambient motion was paused.
+
+- Main was fast-forwarded to `463fbc9`. The prior local landing is retained in a named Git stash. Merge conflicts are resolved. Existing detailed pages, bilingual content, official CV assets and velvet/chandelier interactions were retained.
+- Typecheck and production build pass. All 66 available tests pass, with one private-evidence test skipped. The test command includes language, loading, stage, route and case checks.
+- Home and Contact were checked at 1440×900,1280×800,1024×768 and390×844 in English and Vietnamese. `root-checks.json` records zero uncaught page errors, zero missing translation entries, no horizontal overflow, both CV links and hero text inside the measured panel bounds. Contact clipboard copy was checked against the actual email value.
+- The normal stage reached all actual readiness milestones and released the loading gate. Headless software rendering uses static follow-spots and discrete chapter colors. Hardware rendering retains ambient movement. Normal screenshots show the current stage with ambient motion paused for capture.
+- Album checks cover desktop mouse dragging from the image/handle, bounds, reset, next, keyboard movement, case navigation, native touch scrolling and390×844 EN/VI plus390×667 VI. `album-body-qa.json` records no drag-triggered navigation. Album screenshots show the stack within the stage region.
+- The event shader was captured at holds and a burn midpoint. `events-final-checks.json` records the Vietnamese midpoint with visible text at opacity1, a ready shader and loaded image. Reverse scroll returns to Nơi Bắt Đầu. At390×667 all four projects render in regular flow.
+- With WebGL blocked, the event section retains a loaded image, visible text, project switching and all four static projects at short heights. Reduced motion creates zero canvases and releases root focus. With JavaScript disabled, the loading overlay is hidden and both CVs remain accessible.
+- Latest final evidence is in `root-checks.json`, `album-body-qa.json`, `events-final-checks.json`, the viewport-prefixed Home/Contact captures, album captures and `events-final-vi-burn.png`. Earlier `events-report.json` and reverse screenshots document intermediate tests before text-transition refinement.
+
+Physical devices, Safari, Firefox and hardware GPU performance require further validation. FPS, Core Web Vitals and Lighthouse were not measured. Vite continues to flag large chunks and the existing `__dirname` configuration usage. Public deployment remains a separate task.

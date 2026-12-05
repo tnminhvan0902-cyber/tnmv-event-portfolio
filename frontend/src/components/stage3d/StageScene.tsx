@@ -87,7 +87,7 @@ export function StageScene({ isSoftwareGl = false,cue="home" }: StageSceneProps)
     <fog attach="fog" args={[THEATRE.black, 29, 66]} />
     <StudioEnvironment onReady={setEnvironment} />
     <CameraController />
-    <StageRenderer />
+    <StageRenderer animateAtmosphere={!isSoftwareGl} />
     <RouteCueController cue={cue} />
     <StageInteraction />
     <StageLighting layout={layout} lowPower={isSoftwareGl} />

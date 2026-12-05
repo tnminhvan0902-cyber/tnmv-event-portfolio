@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { readiness } from './readiness.ts';
 import { milestoneProgress, interpolateProgress } from './loadingState.ts';
-import { living, finishOpening } from './livingStage.ts';
+import { living, finishOpening, OPENING_MS } from './livingStage.ts';
 import { translateText } from '../../i18n/translate.ts';
 
 /** Controls the first-paint HTML curtain. The R3F stage reports actual readiness. */
@@ -22,27 +22,47 @@ export function LoadingGate({ home }: { home: boolean }) {
     if(root)root.inert=true;
     document.documentElement.dataset.stageLoading = 'true';
     living.open = 0;
+    living.light = 0;
+    living.opening = 0;
+    document.documentElement.style.setProperty('--opening-name','0');
+    document.documentElement.style.setProperty('--opening-support','0');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    let displayed = 0, frame = 0, hold = 0, openingTimer = 0;
+    const compact = matchMedia('(max-height: 600px)');
+    let displayed = 0, frame = 0, hold = 0, openingTimer = 0, deadline = 0;
     let last = performance.now();
     const counter = overlay.querySelector<HTMLElement>('[data-stage-percent]')!;
     const label = overlay.querySelector<HTMLElement>('[data-stage-label]')!;
     const error = overlay.querySelector<HTMLElement>('[data-stage-error]')!;
     const continueButton = overlay.querySelector<HTMLButtonElement>('[data-stage-continue]')!;
     const retryButton = overlay.querySelector<HTMLButtonElement>('[data-stage-retry]')!;
+    const skipButton = overlay.querySelector<HTMLButtonElement>('[data-stage-skip]')!;
     const finish = () => {
+      clearTimeout(deadline); clearTimeout(hold); clearTimeout(openingTimer); cancelAnimationFrame(frame);
       if(readiness.read().phase==='opening' && !reduced.matches && living.revealAt<0) living.revealAt=performance.now();
+      // Static continuation completes the presentation without inventing GPU milestones.
+      if (readiness.read().phase === 'loading' || readiness.read().phase === 'ready') readiness.phase('error');
       readiness.phase('complete');
       finishOpening();
       if (root) root.inert = false;
       overlay.hidden = true;
       delete document.documentElement.dataset.stageLoading;
+      delete document.documentElement.dataset.openingBeat;
     };
     const fallback = () => { overlay.dataset.reduced = 'true'; window.dispatchEvent(new Event('stage-effects-reduced')); finish(); };
+    const preference = () => { if (reduced.matches || compact.matches) finish(); };
+    reduced.addEventListener('change', preference);
+    compact.addEventListener('change', preference);
+    if (reduced.matches || compact.matches) {
+      finish();
+      reduced.removeEventListener('change', preference);
+      compact.removeEventListener('change', preference);
+      return;
+    }
     const retry = () => location.reload();
     retryButton.onclick=null; continueButton.onclick=null;
     retryButton.addEventListener('click', retry);
     continueButton.addEventListener('click', fallback);
+    skipButton.addEventListener('click', finish);
     const update = () => {
       const { phase } = readiness.read();
       overlay.dataset.phase = phase;
@@ -67,28 +87,31 @@ export function LoadingGate({ home }: { home: boolean }) {
       if (percent === 100 && !hold) {
         hold = window.setTimeout(() => {
           if (readiness.read().phase !== 'ready') return;
+          clearTimeout(deadline);
           readiness.phase('opening');
           overlay.dataset.reduced = String(reduced.matches);
           living.pending = !reduced.matches; living.start = reduced.matches ? -1 : performance.now(); living.open = reduced.matches ? 1 : 0;
           window.dispatchEvent(new Event('stage-opening-start'));
-          openingTimer = window.setTimeout(finish, reduced.matches ? 180 : 1850);
+          openingTimer = window.setTimeout(finish, reduced.matches ? 180 : OPENING_MS + 80);
         }, 300);
       }
       frame = requestAnimationFrame(tick);
     };
     const unsubscribe = readiness.subscribe(update);
-    const timeout = window.setTimeout(() => readiness.fail(), 30000);
+    deadline = window.setTimeout(() => readiness.fail(), 30000);
     readiness.mark('app');
     Promise.all([document.fonts.load('16px "Be Vietnam Pro"'), document.fonts.load('32px Newsreader')]).then(fonts => {
       if (fonts.every(family => family.length > 0)) readiness.mark('fonts'); else readiness.fail();
     }).catch(() => readiness.fail());
     update(); frame = requestAnimationFrame(tick);
     return () => {
-      unsubscribe(); cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); clearTimeout(timeout);
-      retryButton.removeEventListener('click', retry); continueButton.removeEventListener('click', fallback);
+      unsubscribe(); cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); clearTimeout(deadline);
+      retryButton.removeEventListener('click', retry); continueButton.removeEventListener('click', fallback); skipButton.removeEventListener('click', finish);
+      reduced.removeEventListener('change', preference); compact.removeEventListener('change', preference);
       if (readiness.read().phase !== 'complete') { readiness.phase('error'); readiness.phase('complete'); finishOpening(); }
       if(root)root.inert=false;
       overlay.hidden = true; delete document.documentElement.dataset.stageLoading;
+      delete document.documentElement.dataset.openingBeat;
     };
   }, [home]);
   return null;

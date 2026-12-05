@@ -1,0 +1,311 @@
+﻿.contact-invitation {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #120e0b;
+  color: #f2e7d6;
+  padding: 105px max(7vw, 24px) 0;
+}
+.contact-invitation--page {
+  min-height: calc(100svh - 64px);
+  padding-top: 65px;
+}
+.contact-invitation-art {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, #160e0cf5 10%, #160e0ccc 65%, #160e0ca8),
+    url("/media/tba2026/kim-oanh/kim-oanh-01.webp") center/cover;
+}
+.contact-invitation-art::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, #120e0b 2%, transparent 50%);
+}
+.contact-light-orbit {
+  position: absolute;
+  width: 1200px;
+  height: 640px;
+  left: calc(50% - 600px);
+  top: -280px;
+  border: 1px solid #e3be7d33;
+  border-radius: 50%;
+  transform: rotate(-17deg);
+  box-shadow:
+    0 0 70px #d8b17808,
+    inset 0 0 55px #d8b17808;
+}
+.contact-light-orbit--inner {
+  width: 1050px;
+  height: 560px;
+  left: calc(50% - 525px);
+  top: -240px;
+  border-color: #e3be7d20;
+}
+.contact-invitation-art > span {
+  position: absolute;
+  left: 50%;
+  top: -30%;
+  width: 2px;
+  height: 140%;
+  background: #e4c18a1c;
+  transform: rotate(35deg);
+  box-shadow: 0 0 60px 45px #d0a65d0b;
+}
+.contact-invitation-content {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+.contact-invitation :is(h1, h2) {
+  font-family: var(--font-serif);
+  font-size: clamp(52px, 6.8vw, 100px);
+  font-weight: 350;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  margin: 28px 0;
+}
+.contact-invitation :is(h1, h2) em {
+  font-style: normal;
+  color: #e4bd88;
+}
+.contact-invitation-intro {
+  max-width: 510px;
+  margin: 0 auto;
+  color: #c4b5a3;
+  font-size: 12px;
+  line-height: 1.9;
+}
+.contact-ticket {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  justify-content: space-between;
+  align-items: center;
+  gap: 35px;
+  width: min(100%, 420px);
+  padding: 23px 24px 23px 30px;
+  margin: 40px auto 20px;
+  color: #2c1b10;
+  background: #e8cfa8;
+  border-radius: 6px;
+  box-shadow: 0 5px 35px #0004;
+  text-align: left;
+  transition:
+    translate 0.35s,
+    box-shadow 0.35s;
+}
+.contact-ticket::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #fff4db;
+  transform: translateY(102%);
+  transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.contact-ticket::after {
+  content: "";
+  position: absolute;
+  right: 83px;
+  top: 10px;
+  bottom: 10px;
+  border-left: 1px dashed #75522f70;
+}
+.contact-ticket-copy > span {
+  display: block;
+  font-size: 15px;
+}
+.contact-ticket-copy small {
+  display: block;
+  font-size: 10px;
+  margin-top: 9px;
+  opacity: 0.75;
+}
+.contact-ticket-arrow {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 40px;
+  overflow: hidden;
+}
+.contact-ticket-arrow svg {
+  width: 21px;
+  transition: transform 0.4s;
+}
+.contact-ticket:hover,
+.contact-ticket:focus-visible {
+  translate: 0 -4px;
+  box-shadow: 0 12px 45px #bd8c3626;
+}
+.contact-ticket:hover::before,
+.contact-ticket:focus-visible::before {
+  transform: translateY(0);
+}
+.contact-ticket:hover svg {
+  animation: contactArrow 0.5s both;
+}
+@keyframes contactArrow {
+  45% {
+    transform: translate(25px, -25px);
+  }
+  46% {
+    transform: translate(-25px, 25px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+.contact-invitation-tools {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+}
+.contact-invitation-tools :is(a, button) {
+  min-height: 44px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #c8b697;
+  font-size: 10px;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.2s,
+    border-color 0.2s;
+}
+.contact-invitation-tools :is(a, button):hover {
+  color: #fff2dc;
+  border-color: #c8b697;
+}
+.contact-copy-status {
+  height: 36px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #e4bd88;
+}
+.contact-invitation-bottom {
+  max-width: 1280px;
+  margin: 50px auto 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  border-top: 1px solid #cfb9942a;
+  padding: 30px 0 38px;
+}
+.contact-cv-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.contact-cv-label p {
+  font-family: var(--font-serif);
+  font-size: 22px;
+}
+.contact-cv-label span {
+  display: block;
+  color: #9e8d78;
+  font-size: 10px;
+  margin-top: 5px;
+}
+.contact-invitation .about-cv-access {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.contact-invitation .about-cv-access a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  border: 1px solid #b89b6c66;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: #e3c9a5;
+  transition:
+    background 0.25s,
+    border-color 0.25s;
+}
+.contact-invitation .about-cv-access a:hover {
+  background: #e3c9a515;
+  border-color: #e3c9a5;
+}
+.contact-invitation .about-cv-filetype {
+  font-size: 9px;
+}
+.contact-thankyou {
+  font-size: 10px;
+  line-height: 1.8;
+  color: #9e8d78;
+}
+.contact-thankyou span {
+  display: block;
+  color: #d6c1a3;
+}
+.contact-invitation :is(a, button):focus-visible {
+  outline: 2px solid #eccb96;
+  outline-offset: 5px;
+}
+@media (max-width: 700px) {
+  .contact-invitation {
+    padding: 75px 24px 0;
+  }
+  .contact-invitation--page {
+    padding-top: 50px;
+  }
+  .contact-invitation :is(h1, h2) {
+    font-size: clamp(48px, 12vw, 72px);
+  }
+  .contact-invitation-intro {
+    font-size: 11px;
+  }
+  .contact-ticket {
+    padding: 20px;
+    gap: 24px;
+    margin-top: 30px;
+  }
+  .contact-ticket::after {
+    right: 70px;
+  }
+  .contact-ticket-copy > span {
+    font-size: 13px;
+  }
+  .contact-ticket-copy small {
+    font-size: 9px;
+  }
+  .contact-invitation-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    margin-top: 28px;
+  }
+  .contact-light-orbit {
+    width: 700px;
+    height: 480px;
+    left: calc(50% - 350px);
+    top: -220px;
+  }
+  .contact-light-orbit--inner {
+    width: 600px;
+    left: calc(50% - 300px);
+    height: 400px;
+    top: -180px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-invitation * {
+    animation: none !important;
+    transition: none !important;
+  }
+  .contact-ticket:hover {
+    translate: none;
+  }
+}

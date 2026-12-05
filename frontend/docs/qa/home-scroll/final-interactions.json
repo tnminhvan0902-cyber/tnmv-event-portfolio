@@ -1,0 +1,28 @@
+﻿{
+    "errors":  [
+
+               ],
+    "failed":  [
+
+               ],
+    "pause":  "true",
+    "keyboardChapter":  "step",
+    "ctaFocus":  "home-projects",
+    "caseHref":  "http://127.0.0.1:5173/#/experience/uehg/nbd-2026",
+    "reducedLive":  {
+                        "matches":  true,
+                        "canvas":  0,
+                        "static":  "true"
+                    },
+    "motionReturn":  "false",
+    "short":  {
+                  "canvas":  0,
+                  "static":  "true"
+              },
+    "mobileAlbum":  "Part of the moment.",
+    "mobileMenu":  true,
+    "menuEscapeFocus":  true,
+    "nojsContent":  "Event Planning \u0026 Project Coordination\n\nTráº§n NhÆ° Minh VĂ¢n\nThoughtful planning. Meaningful moments.\n\nAn Event \u0026 Leisure Management student at UEH, with hands-on experience in event planning, project coordination and on-site operations.\n\nMaster timelines and event rundowns\nTeam and on-site coordination\nProject documentation and stakeholder follow-up\nEvent hosting and guest interaction\nSelected experience\n\nNÆ¡i Báº¯t Äáº§u 2026 Â· TBA Communication Â· CHOO Ă— PEPSI Â· Má»™ng Ráº¡p KĂ½\n\nEnable JavaScript to explore the interactive portfolio and detailed case studies.\n\nContact Minh VĂ¢n by email",
+    "reducedLiveWait":  "Awaited matching media query, static layout and zero canvases after the change event.",
+    "homeIntroVisibleOnReturn":  true
+}

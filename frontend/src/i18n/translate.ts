@@ -1,3 +1,4 @@
+import homeLanding from "./locales/homeLanding.ts";
 import interfaceCopy from './locales/interface.ts';
 ﻿import common from './locales/common.ts';
 import tba from './locales/tba.ts';
@@ -8,7 +9,7 @@ import nbd from './locales/nbd.ts';
 import shared from './locales/shared.ts';
 import dynamic from './locales/dynamic.ts';
 import supplement from './locales/supplement.ts';
-export const vi = { ...common, ...tba, ...choo, ...more, ...uehg, ...nbd, ...shared, ...dynamic, ...supplement, ...interfaceCopy } as const;
+export const vi = { ...common, ...tba, ...choo, ...more, ...uehg, ...nbd, ...shared, ...dynamic, ...supplement, ...interfaceCopy, ...homeLanding } as const;
 export type TranslationKey = keyof typeof vi;
 export type Language = 'en' | 'vi';
 export const LANGUAGE_KEY = 'portfolio-language';

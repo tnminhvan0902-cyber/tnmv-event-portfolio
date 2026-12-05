@@ -138,35 +138,29 @@ export function CrystalLightField({ strands, compact, lowPower }: {
     return () => { reduced.removeEventListener('change', update); document.removeEventListener('visibilitychange', update); };
   }, [lowPower, material, invalidate]);
   useEffect(() => {
-    const content = document.querySelector('.home-theatre__content');
     const update = () => {
-      const text = document.querySelector('.home-theatre__content')?.getBoundingClientRect();
       const canvas = gl.domElement.getBoundingClientRect();
-      if (text?.width && canvas.width && canvas.height) {
-        const pad = 16;
-        material.uniforms.quietRect.value.set((text.left - canvas.left - pad) / canvas.width, 1 - (text.bottom - canvas.top + pad) / canvas.height, (text.right - canvas.left + pad) / canvas.width, 1 - (text.top - canvas.top - pad) / canvas.height);
-        const bounds = (nodes: Element[], glyphs = false) => {
-          const rects = nodes.map(node => {
-            if (!glyphs) return node.getBoundingClientRect();
-            const range = document.createRange();range.selectNodeContents(node);
-            return range.getBoundingClientRect();
-          });
-          return {left:Math.min(...rects.map(r=>r.left)),right:Math.max(...rects.map(r=>r.right)),top:Math.min(...rects.map(r=>r.top)),bottom:Math.max(...rects.map(r=>r.bottom))};
-        };
-        // Mask real text/controls, leaving safe lateral air for descending light.
-        // A single full-width content box used to hide every falling side light.
-        const name = [...document.querySelectorAll('.home-theatre__name > *')];
-        const role = [...document.querySelectorAll('.home-theatre__role > span:nth-child(2)')];
-        const intro = [...document.querySelectorAll('.home-theatre__intro')];
-        const buttons = [...document.querySelectorAll('.home-theatre__actions button')];
-        [bounds(name,true),bounds(role,true),bounds(intro),bounds(buttons)].forEach((rect,i)=>{
-          material.uniforms.quietRects.value[i].set((rect.left-canvas.left-pad)/canvas.width,1-(rect.bottom-canvas.top+pad)/canvas.height,(rect.right-canvas.left+pad)/canvas.width,1-(rect.top-canvas.top-pad)/canvas.height);
-        });
-      }
+      if (!canvas.width || !canvas.height) return;
+      const panel = document.querySelector('.home-story-panel:not([aria-hidden="true"])');
+      const selectors = panel
+        ? ['h1,h2', '.home-eyebrow', '.home-intro-line,.home-skill-list,.home-album-copy', '.home-hero-link']
+        : ['.home-theatre__name', '.home-theatre__role', '.home-theatre__intro', '.home-theatre__actions'];
+      selectors.forEach((selector, index) => {
+        const element = (panel ?? document).querySelector(selector);
+        const box = material.uniforms.quietRects.value[index];
+        if (!element) { box.set(-2, -2, -1, -1); return; }
+        const rect = element.getBoundingClientRect();
+        const pad = 12;
+        box.set((rect.left - canvas.left - pad) / canvas.width,
+          1 - (rect.bottom - canvas.top + pad) / canvas.height,
+          (rect.right - canvas.left + pad) / canvas.width,
+          1 - (rect.top - canvas.top - pad) / canvas.height);
+      });
       material.uniforms.pixelRatio.value = gl.getPixelRatio();
       invalidate();
     };
     const observer = new ResizeObserver(update);
+    const content = document.getElementById('hero-3d-stage');
     if (content) observer.observe(content);
     window.addEventListener('stage-content-change', update);
     document.fonts.ready.then(update);
@@ -176,7 +170,7 @@ export function CrystalLightField({ strands, compact, lowPower }: {
   useFrame((_, delta) => {
     material.uniforms.introAge.value=living.revealAt<0?10:(performance.now()-living.revealAt)/1000;
     material.uniforms.burstAge.value=living.reduced?10:(performance.now()-living.burstAt)/1000;
-    material.uniforms.openingLight.value=living.open;
+    material.uniforms.openingLight.value=living.light;
     material.uniforms.ringResponse.value=living.ring;
     material.uniforms.interactionPoint.value.lerp(pointerTarget.set(living.pointer.x,living.pointer.y),1-Math.exp(-8*Math.min(delta,.05)));
     if (!running) return;

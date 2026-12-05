@@ -1,0 +1,27 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "heroTrack": 2790,
+    "canvas": 1,
+    "overflow": false
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "heroTrack": 2363,
+    "canvas": 1,
+    "overflow": false
+  },
+  {
+    "contactSubtitleRemoved": true,
+    "errors": []
+  },
+  {
+    "blockedWebGL": "image and timed navigation work"
+  }
+]

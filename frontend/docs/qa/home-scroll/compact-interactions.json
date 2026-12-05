@@ -1,0 +1,25 @@
+{
+  "errors": [],
+  "footerHome": 1,
+  "brandHome": 0,
+  "reducedLive": {
+    "matches": true,
+    "canvas": 0,
+    "static": "true"
+  },
+  "tab": {
+    "text": "Skip to content",
+    "outline": "solid",
+    "rect": {
+      "x": 16,
+      "y": 12,
+      "width": 154.59375,
+      "height": 48,
+      "top": 12,
+      "right": 170.59375,
+      "bottom": 60,
+      "left": 16
+    }
+  },
+  "overflow": false
+}

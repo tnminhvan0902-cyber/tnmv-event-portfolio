@@ -9,7 +9,7 @@ import { pageIdToHash, hashToPageId, isExperienceDetailPage, getActiveNavSection
 import { CASE_STUDIES, CANDIDATE_PROFILE } from './data/portfolioData.ts';
 import {routeCue,LIGHTING_PRESETS} from './components/stage3d/lightingPresets.ts';
 import {beginNavigationCue,cancelNavigationCue,readNavigationCue} from './components/stage3d/navigationTransition.ts';
-import {openingProgress,OPENING_MS,living,finishOpening} from './components/stage3d/livingStage.ts';
+import {openingProgress,openingCue,OPENING_MS,living,finishOpening} from './components/stage3d/livingStage.ts';
 
 test('interrupted opening clears pending state and notifies HTML to reveal',()=>{
  const previous=Object.getOwnPropertyDescriptor(globalThis,'window');
@@ -20,8 +20,15 @@ test('interrupted opening clears pending state and notifies HTML to reveal',()=>
  finally{if(previous)Object.defineProperty(globalThis,'window',previous);else Reflect.deleteProperty(globalThis,'window');}
 });
 
-test('opening clock clamps before start and completes within 1.8 seconds',()=>{
- assert.equal(OPENING_MS,1800);assert.equal(openingProgress(0,100),0);assert.equal(openingProgress(1000,100),.5);assert.equal(openingProgress(1900,100),1);assert.equal(openingProgress(9000,100),1);
+test('opening clock clamps before start and completes in 4.8 seconds',()=>{
+ assert.equal(OPENING_MS,4800);assert.equal(openingProgress(0,100),0);assert.equal(openingProgress(2500,100),.5);assert.equal(openingProgress(4900,100),1);assert.equal(openingProgress(9000,100),1);
+});
+test('follow spots search in darkness, reveal the name before the house lights, then settle',()=>{
+ assert.equal(openingCue(0).light,0);assert.equal(openingCue(0).beam,0);
+ assert.equal(openingCue(.3).name,0);assert.equal(openingCue(.3).light,0);
+ assert.ok(openingCue(.15).spotX>.5);assert.ok(openingCue(.3).spotX<.5);
+ assert.equal(openingCue(.67).name,1);assert.equal(openingCue(.67).light,0);assert.equal(openingCue(.67).support,0);
+ assert.equal(openingCue(1).light,1);assert.equal(openingCue(1).support,1);assert.equal(openingCue(1).beam,0);
 });
 test('navigation cues replace stale transitions and preserve reverse direction',()=>{
  const old=beginNavigationCue(1,100);assert.equal(readNavigationCue(490).progress,.5);
