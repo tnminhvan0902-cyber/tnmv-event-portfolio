@@ -1,0 +1,5059 @@
+{
+  "base": "http://127.0.0.1:4177",
+  "reports": [
+    {
+      "label": "1440-en-motion tba",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-motion uehg",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-motion choo",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-motion main content",
+      "summary": [
+        "As a freelance Project Admin, I coordinated contracts, vendor communication and administrative follow-through across 22 service/vendor workstreams for two corporate events. My work included preparing records for review, following approval and signing processes, and tracking acceptance, invoices and payment-related documentation.",
+        "I progressed from Event Department Member to Head of Event Department, leading 26 members during my headship. My work across two featured productions in 2026 included planning, task allocation, staff coordination and collaboration with the Executive Board and other departments.",
+        "For PEPSI’s three-day activation, I supervised two PGs and two helpers at the Gift Redemption Zone under the overall activation lead. I coordinated giveaway inventory, guest support and operational updates, supporting the planned distribution of 2,800 gifts."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "restrained image hover",
+      "lift": 3
+    },
+    {
+      "label": "1440-en-motion Main to More",
+      "samples": [
+        {
+          "time": 5045.200000047684,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5079.100000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5105.400000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5127,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.0138022,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5152.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.113322,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5176.600000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.192694,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5196.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.287642,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5220.700000047684,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.511352,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5249.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.753342,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5273.900000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.865113,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5297.800000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.957265,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5320.100000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5347.800000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 5567.200000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5615.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5629.200000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5645.700000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.831562,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5670.700000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.502036,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5695.400000035763,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.387401,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5727.600000023842,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.231369,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5752.700000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.139341,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5777.200000047684,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.108043,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5801.100000023842,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0644552,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5826.300000011921,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0494728,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5830.200000047684,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.0494728,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "1440-en-motion More",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "1440-en-motion beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 100.1875,
+      "header": 65
+    },
+    {
+      "label": "1440-en-motion beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.59375,
+      "header": 65
+    },
+    {
+      "label": "1440-en-motion beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 99.984375,
+      "header": 65
+    },
+    {
+      "label": "1440-en-motion More to Main",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-motion tba",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-motion uehg",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-motion choo",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-motion main content",
+      "summary": [
+        "Trong vai trò Project Admin freelance, tôi phối hợp xử lý hợp đồng, trao đổi với nhà cung cấp và theo dõi hành chính cho 22 đầu việc dịch vụ/nhà cung cấp thuộc hai sự kiện doanh nghiệp. Công việc bao gồm chuẩn bị hồ sơ trình duyệt, theo dõi quy trình phê duyệt và ký kết, cùng hồ sơ nghiệm thu, hóa đơn và thanh toán.",
+        "Từ thành viên Ban Sự kiện, tôi trở thành Trưởng ban và dẫn dắt 26 thành viên trong nhiệm kỳ. Qua hai chương trình tiêu biểu năm 2026, tôi tham gia lập kế hoạch, phân công công việc, điều phối nhân sự và phối hợp cùng Ban Chủ nhiệm và các ban khác.",
+        "Trong hoạt động PEPSI kéo dài ba ngày, tôi giám sát hai PG và hai helper tại khu đổi quà, dưới sự điều hành của phụ trách activation tổng thể. Tôi phối hợp quản lý lượng quà, hỗ trợ khách và cập nhật tình hình vận hành, góp phần thực hiện kế hoạch phân phối 2.800 phần quà."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "1440-vi-motion Main to More",
+      "samples": [
+        {
+          "time": 4330,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4348,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4363,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4381.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4408.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.052835,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4440.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.192931,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4457.299999952316,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.287514,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4484.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.395776,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4507.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.63243,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4534,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.752739,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4557.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.957164,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4584.099999964237,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.999999,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4609.299999952316,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4772.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4791.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4809.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4831.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.789034,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4855.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.475697,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4881.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.366301,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4905.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.21951,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4936.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.131969,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4955.799999952316,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.102346,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4985.599999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0609235,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5010.299999952316,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0466477,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5030.399999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0354383,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5055.299999952316,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0198419,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5084.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0144718,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5089.399999976158,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.0103779,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 5105.599999964237,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.00726498,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "1440-vi-motion More",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-motion beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 100.1875,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-motion beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.625,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-motion beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 100.078125,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-motion More to Main",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-reduced tba",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-reduced uehg",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-reduced choo",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-en-reduced main content",
+      "summary": [
+        "As a freelance Project Admin, I coordinated contracts, vendor communication and administrative follow-through across 22 service/vendor workstreams for two corporate events. My work included preparing records for review, following approval and signing processes, and tracking acceptance, invoices and payment-related documentation.",
+        "I progressed from Event Department Member to Head of Event Department, leading 26 members during my headship. My work across two featured productions in 2026 included planning, task allocation, staff coordination and collaboration with the Executive Board and other departments.",
+        "For PEPSI’s three-day activation, I supervised two PGs and two helpers at the Gift Redemption Zone under the overall activation lead. I coordinated giveaway inventory, guest support and operational updates, supporting the planned distribution of 2,800 gifts."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "1440-en-reduced Main to More",
+      "samples": [
+        {
+          "time": 2178.400000035763,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2258.199999988079,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2271.100000023842,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2281.100000023842,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "1440-en-reduced More",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "1440-en-reduced beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 100.1875,
+      "header": 65
+    },
+    {
+      "label": "1440-en-reduced beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.59375,
+      "header": 65
+    },
+    {
+      "label": "1440-en-reduced beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 99.984375,
+      "header": 65
+    },
+    {
+      "label": "1440-en-reduced More to Main",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-reduced tba",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-reduced uehg",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-reduced choo",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-reduced main content",
+      "summary": [
+        "Trong vai trò Project Admin freelance, tôi phối hợp xử lý hợp đồng, trao đổi với nhà cung cấp và theo dõi hành chính cho 22 đầu việc dịch vụ/nhà cung cấp thuộc hai sự kiện doanh nghiệp. Công việc bao gồm chuẩn bị hồ sơ trình duyệt, theo dõi quy trình phê duyệt và ký kết, cùng hồ sơ nghiệm thu, hóa đơn và thanh toán.",
+        "Từ thành viên Ban Sự kiện, tôi trở thành Trưởng ban và dẫn dắt 26 thành viên trong nhiệm kỳ. Qua hai chương trình tiêu biểu năm 2026, tôi tham gia lập kế hoạch, phân công công việc, điều phối nhân sự và phối hợp cùng Ban Chủ nhiệm và các ban khác.",
+        "Trong hoạt động PEPSI kéo dài ba ngày, tôi giám sát hai PG và hai helper tại khu đổi quà, dưới sự điều hành của phụ trách activation tổng thể. Tôi phối hợp quản lý lượng quà, hỗ trợ khách và cập nhật tình hình vận hành, góp phần thực hiện kế hoạch phân phối 2.800 phần quà."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "1440-vi-reduced Main to More",
+      "samples": [
+        {
+          "time": 2050.7999999523163,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2129.399999976158,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2144,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2154.199999988079,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "1440-vi-reduced More",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "1440-vi-reduced beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 100.1875,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-reduced beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.625,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-reduced beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 100.078125,
+      "header": 65
+    },
+    {
+      "label": "1440-vi-reduced More to Main",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Trang chủ",
+          "left": 536.421875,
+          "right": 614.625
+        },
+        {
+          "text": "Kinh nghiệm",
+          "left": 654.625,
+          "right": 741.453125
+        },
+        {
+          "text": "Giới thiệu",
+          "left": 781.453125,
+          "right": 853.25
+        },
+        {
+          "text": "Liên hệ",
+          "left": 893.25,
+          "right": 944.4375
+        },
+        {
+          "text": "EN",
+          "left": 1221.359375,
+          "right": 1257.359375
+        },
+        {
+          "text": "VI",
+          "left": 1259.359375,
+          "right": 1295.359375
+        },
+        {
+          "text": "Liên hệ",
+          "left": 1315.359375,
+          "right": 1386
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-motion tba",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-motion uehg",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-motion choo",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-motion main content",
+      "summary": [
+        "As a freelance Project Admin, I coordinated contracts, vendor communication and administrative follow-through across 22 service/vendor workstreams for two corporate events. My work included preparing records for review, following approval and signing processes, and tracking acceptance, invoices and payment-related documentation.",
+        "I progressed from Event Department Member to Head of Event Department, leading 26 members during my headship. My work across two featured productions in 2026 included planning, task allocation, staff coordination and collaboration with the Executive Board and other departments.",
+        "For PEPSI’s three-day activation, I supervised two PGs and two helpers at the Gift Redemption Zone under the overall activation lead. I coordinated giveaway inventory, guest support and operational updates, supporting the planned distribution of 2,800 gifts."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "390-en-motion Main to More",
+      "samples": [
+        {
+          "time": 3795.199999988079,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 3820.699999988079,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 3837.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3852.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3878.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.0529774,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3896.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.113992,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3927.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.288411,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3945.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.395418,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3974.600000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.633258,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3995.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.754491,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4023.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.865894,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4046.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.999997,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4073.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4097.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4232.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4248.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4278.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.789648,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4299.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.614374,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4323.600000023842,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.47535,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4347.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.283072,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4374.800000011921,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.169817,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4398.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.131806,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4423.399999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.102272,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4448.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.060911,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4472.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0466379,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4497.300000011921,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0266472,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4521.600000023842,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0197887,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4547.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0103892,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4571,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.00727355,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4576.600000023842,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.00494077,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "390-en-motion More",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "390-en-motion beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 99.578125,
+      "header": 65
+    },
+    {
+      "label": "390-en-motion beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.984375,
+      "header": 65
+    },
+    {
+      "label": "390-en-motion beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 99.9375,
+      "header": 65
+    },
+    {
+      "label": "390-en-motion More to Main",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-motion tba",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-motion uehg",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-motion choo",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-motion main content",
+      "summary": [
+        "Trong vai trò Project Admin freelance, tôi phối hợp xử lý hợp đồng, trao đổi với nhà cung cấp và theo dõi hành chính cho 22 đầu việc dịch vụ/nhà cung cấp thuộc hai sự kiện doanh nghiệp. Công việc bao gồm chuẩn bị hồ sơ trình duyệt, theo dõi quy trình phê duyệt và ký kết, cùng hồ sơ nghiệm thu, hóa đơn và thanh toán.",
+        "Từ thành viên Ban Sự kiện, tôi trở thành Trưởng ban và dẫn dắt 26 thành viên trong nhiệm kỳ. Qua hai chương trình tiêu biểu năm 2026, tôi tham gia lập kế hoạch, phân công công việc, điều phối nhân sự và phối hợp cùng Ban Chủ nhiệm và các ban khác.",
+        "Trong hoạt động PEPSI kéo dài ba ngày, tôi giám sát hai PG và hai helper tại khu đổi quà, dưới sự điều hành của phụ trách activation tổng thể. Tôi phối hợp quản lý lượng quà, hỗ trợ khách và cập nhật tình hình vận hành, góp phần thực hiện kế hoạch phân phối 2.800 phần quà."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "390-vi-motion Main to More",
+      "samples": [
+        {
+          "time": 3913.399999976158,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 3946.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3960.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3968.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 3988.399999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.0539238,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4016.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.113615,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4039.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.287868,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4065.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.395492,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4088.399999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.632855,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4116.5,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.75386,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4139.399999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.956978,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4165.399999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.999998,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4190.099999964237,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4220.599999964237,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 4307.800000011921,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4322.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4338.399999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4368.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4395.300000011921,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.615014,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4422.699999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.36699,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4450.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.283369,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4470.599999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.170164,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4488.599999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.132144,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4514.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.102379,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4538.5,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0610075,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4564.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0467637,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4590.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0267245,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4618.899999976158,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0145152,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4646.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.0103824,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4664.099999964237,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.00726838,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4694.199999988079,
+          "page": "experience/more",
+          "phase": "enter",
+          "opacity": 0.00323218,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4698.699999988079,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.00323218,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4717.699999988079,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.00201343,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 4740,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0.000620302,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "390-vi-motion More",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "390-vi-motion beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 99.703125,
+      "header": 65
+    },
+    {
+      "label": "390-vi-motion beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.765625,
+      "header": 65
+    },
+    {
+      "label": "390-vi-motion beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 100.34375,
+      "header": 65
+    },
+    {
+      "label": "390-vi-motion More to Main",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-reduced tba",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-reduced uehg",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-reduced choo",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-en-reduced main content",
+      "summary": [
+        "As a freelance Project Admin, I coordinated contracts, vendor communication and administrative follow-through across 22 service/vendor workstreams for two corporate events. My work included preparing records for review, following approval and signing processes, and tracking acceptance, invoices and payment-related documentation.",
+        "I progressed from Event Department Member to Head of Event Department, leading 26 members during my headship. My work across two featured productions in 2026 included planning, task allocation, staff coordination and collaboration with the Executive Board and other departments.",
+        "For PEPSI’s three-day activation, I supervised two PGs and two helpers at the Gift Redemption Zone under the overall activation lead. I coordinated giveaway inventory, guest support and operational updates, supporting the planned distribution of 2,800 gifts."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "390-en-reduced Main to More",
+      "samples": [
+        {
+          "time": 1927,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 1999.1000000238419,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2010,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2033,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "390-en-reduced More",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "390-en-reduced beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 99.578125,
+      "header": 65
+    },
+    {
+      "label": "390-en-reduced beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.984375,
+      "header": 65
+    },
+    {
+      "label": "390-en-reduced beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 99.9375,
+      "header": 65
+    },
+    {
+      "label": "390-en-reduced More to Main",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-reduced tba",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-reduced uehg",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-reduced choo",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "390-vi-reduced main content",
+      "summary": [
+        "Trong vai trò Project Admin freelance, tôi phối hợp xử lý hợp đồng, trao đổi với nhà cung cấp và theo dõi hành chính cho 22 đầu việc dịch vụ/nhà cung cấp thuộc hai sự kiện doanh nghiệp. Công việc bao gồm chuẩn bị hồ sơ trình duyệt, theo dõi quy trình phê duyệt và ký kết, cùng hồ sơ nghiệm thu, hóa đơn và thanh toán.",
+        "Từ thành viên Ban Sự kiện, tôi trở thành Trưởng ban và dẫn dắt 26 thành viên trong nhiệm kỳ. Qua hai chương trình tiêu biểu năm 2026, tôi tham gia lập kế hoạch, phân công công việc, điều phối nhân sự và phối hợp cùng Ban Chủ nhiệm và các ban khác.",
+        "Trong hoạt động PEPSI kéo dài ba ngày, tôi giám sát hai PG và hai helper tại khu đổi quà, dưới sự điều hành của phụ trách activation tổng thể. Tôi phối hợp quản lý lượng quà, hỗ trợ khách và cập nhật tình hình vận hành, góp phần thực hiện kế hoạch phân phối 2.800 phần quà."
+      ],
+      "links": [
+        "#/experience/tba",
+        "#/experience/uehg",
+        "#/experience/choo"
+      ],
+      "productions": [
+        "#/experience/uehg/nbd-2026",
+        "#/experience/uehg/httyt-2026"
+      ],
+      "background": "rgb(21, 23, 25)",
+      "counts": [
+        "03",
+        "03"
+      ],
+      "active": "#/experience/main"
+    },
+    {
+      "label": "390-vi-reduced Main to More",
+      "samples": [
+        {
+          "time": 1877.699999988079,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 1967.1000000238419,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 1982.9000000357628,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 2003.699999988079,
+          "page": "experience/more",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "390-vi-reduced More",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "390-vi-reduced beyond-boats",
+      "hash": "#/experience/more?project=beyond-boats",
+      "focus": "beyond-boats",
+      "top": 99.703125,
+      "header": 65
+    },
+    {
+      "label": "390-vi-reduced beyond-tsmt",
+      "hash": "#/experience/more?project=beyond-tsmt",
+      "focus": "beyond-tsmt",
+      "top": 99.765625,
+      "header": 65
+    },
+    {
+      "label": "390-vi-reduced beyond-xdv",
+      "hash": "#/experience/more?project=beyond-xdv",
+      "focus": "beyond-xdv",
+      "top": 100.34375,
+      "header": 65
+    },
+    {
+      "label": "390-vi-reduced More to Main",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Mở menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "compact main 768",
+      "requestedWidth": 768,
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 762,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 32,
+          "right": 247.5
+        },
+        {
+          "text": "EN",
+          "left": 600,
+          "right": 636
+        },
+        {
+          "text": "VI",
+          "left": 638,
+          "right": 674
+        },
+        {
+          "text": "Mở menu",
+          "left": 694,
+          "right": 730
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "compact More 768",
+      "requestedWidth": 768,
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 762,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 32,
+          "right": 247.5
+        },
+        {
+          "text": "EN",
+          "left": 600,
+          "right": 636
+        },
+        {
+          "text": "VI",
+          "left": 638,
+          "right": 674
+        },
+        {
+          "text": "Mở menu",
+          "left": 694,
+          "right": 730
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "compact main 320",
+      "requestedWidth": 320,
+      "width": 320,
+      "height": 812,
+      "scrollWidth": 320,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 197,
+          "right": 227
+        },
+        {
+          "text": "VI",
+          "left": 229,
+          "right": 259
+        },
+        {
+          "text": "Mở menu",
+          "left": 270,
+          "right": 306
+        }
+      ],
+      "page": "experience/main",
+      "inert": false
+    },
+    {
+      "label": "compact More 320",
+      "requestedWidth": 320,
+      "width": 320,
+      "height": 812,
+      "scrollWidth": 320,
+      "lang": "vi",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Trang chủ",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 197,
+          "right": 227
+        },
+        {
+          "text": "VI",
+          "left": 229,
+          "right": 259
+        },
+        {
+          "text": "Mở menu",
+          "left": 270,
+          "right": 306
+        }
+      ],
+      "page": "experience/more",
+      "inert": false
+    },
+    {
+      "label": "Home to Main 1440",
+      "samples": [
+        {
+          "time": 29453.30000001192,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 30283.399999976158,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 30335.399999976158,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30376,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30380.80000001192,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30407.5,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.0140168,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30434.5,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.115302,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30468.69999998808,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.309482,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30483.30000001192,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.397498,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30517.100000023842,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.632833,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30533.19999998808,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.753839,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30563.69999998808,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.957407,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30581.30000001192,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30605,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30629.19999998808,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 30697,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30723.69999998808,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30730.899999976158,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30753.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30778.69999998808,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.790297,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30807.600000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.476252,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30833.600000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.367298,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30858.399999976158,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.219426,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30882.80000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.170045,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30908.30000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.102307,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30935.30000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0790727,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30959.30000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0468047,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 30978.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0354817,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31005.600000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0198452,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31034.30000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0145208,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31057.80000001192,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00729848,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31083.399999976158,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00495517,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31106.899999976158,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00201672,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31110.30000001192,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.00201672,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31132.30000001192,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.00117113,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31157,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.000283756,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31181.69999998808,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.000102558,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31204.600000023842,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.00000121457,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "Main to Home 1440",
+      "samples": [
+        {
+          "time": 31216.100000023842,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.00000121457,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31242.19999998808,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 31251.399999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31276.69999998808,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31293.30000001192,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31324.100000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.0526112,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31347.100000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.113056,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31370.80000001192,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.210197,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31391.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.394601,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31419.30000001192,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.511159,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31444,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.752923,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31468.69999998808,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.865762,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31492.899999976158,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.999996,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31516.600000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31541.80000001192,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 31581.600000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31634.30000001192,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31652.399999976158,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.475394,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31687.5,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.283098,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31716.19999998808,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.170004,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31769,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0779553,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31800,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0466409,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31821.899999976158,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0348818,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31846.600000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0197547,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31870.69999998808,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0142657,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31906.600000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00724739,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31925.100000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00453508,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31946.899999976158,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00189626,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31973.19999998808,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.001142,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 31994.5,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.000610076,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 32027.899999976158,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0000995212,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 32064.5,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0.000021409,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 32091.5,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 9.84308e-7,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 32118.5,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 32158.399999976158,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        }
+      ]
+    },
+    {
+      "label": "Home return 1440",
+      "intro": 1,
+      "initialIntro": 1,
+      "sameCanvas": true,
+      "stage": "true",
+      "loaderHidden": true,
+      "interactive": true,
+      "contextLost": false
+    },
+    {
+      "label": "Home return 1440",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "home",
+      "inert": false
+    },
+    {
+      "label": "history restores reading 1440",
+      "saved": 805,
+      "restored": 805
+    },
+    {
+      "label": "latest intent and Escape 1440",
+      "passed": true
+    },
+    {
+      "label": "Home to Main 390",
+      "samples": [
+        {
+          "time": 9213.300000011921,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9581.900000035763,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9591.199999988079,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9615.800000011921,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9647.300000011921,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9664,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9696.400000035763,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9717,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 9753.5,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9790.600000023842,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9815.900000035763,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.0546348,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9840.800000011921,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.113326,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9865.199999988079,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.288063,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9889.199999988079,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.395033,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9920.5,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.631625,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9945.400000035763,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.865535,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9964.199999988079,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 0.956676,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 9991.400000035763,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 10016.900000035763,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 10044.699999988079,
+          "page": "home",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "true"
+        },
+        {
+          "time": 10074.600000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10089.100000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10115,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10139.300000011921,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.787738,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10164.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.47487,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10193.400000035763,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.283225,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10221.400000035763,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.219469,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10242.300000011921,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.132014,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10264.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.10217,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10294.699999988079,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0608792,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10319.699999988079,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0466629,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10344.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0266775,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10369.100000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0198014,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10393.800000011921,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.0103967,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10419.699999988079,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00728439,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10443.100000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00323522,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10469.100000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.00201141,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10493.5,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.000608255,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10513.600000023842,
+          "page": "experience/main",
+          "phase": "enter",
+          "opacity": 0.000271195,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10517.699999988079,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.000271195,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10542.199999988079,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.0000231136,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10568.800000011921,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0.00000119418,
+          "inert": false,
+          "active": "false"
+        }
+      ]
+    },
+    {
+      "label": "Main to Home 390",
+      "samples": [
+        {
+          "time": 10583.400000035763,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10609.300000011921,
+          "page": "experience/main",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "false"
+        },
+        {
+          "time": 10619.400000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10639,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10660.400000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.013937,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10691.199999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.113954,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10709.699999988079,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.194016,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10738.800000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.287758,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10760.900000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.510542,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10787.600000023842,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.632723,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10810.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.86522,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10836.800000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 0.956898,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10860.300000011921,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10886.900000035763,
+          "page": "experience/main",
+          "phase": "exit",
+          "opacity": 1,
+          "inert": true,
+          "active": "false"
+        },
+        {
+          "time": 10927.600000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 10968.800000011921,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 1,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 10994.800000011921,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.615268,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11016.699999988079,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.366574,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11033.699999988079,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.283487,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11068.699999988079,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.170234,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11085.5,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.127643,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11115.900000035763,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0791624,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11140.199999988079,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0610335,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11165.199999988079,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0354657,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11184.300000011921,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.026752,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11214.400000035763,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0145132,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11240.800000011921,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.0104237,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11266.100000023842,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00495193,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11297,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00201507,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11316,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.00117002,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11349,
+          "page": "home",
+          "phase": "enter",
+          "opacity": 0.000283831,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11358.800000011921,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0.000283831,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11368,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0.00010308,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11383.600000023842,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0.0000234476,
+          "inert": false,
+          "active": "true"
+        },
+        {
+          "time": 11414.600000023842,
+          "page": "home",
+          "phase": "idle",
+          "opacity": 0,
+          "inert": false,
+          "active": "true"
+        }
+      ]
+    },
+    {
+      "label": "Home return 390",
+      "intro": 1,
+      "initialIntro": 1,
+      "sameCanvas": true,
+      "stage": "true",
+      "loaderHidden": true,
+      "interactive": true,
+      "contextLost": false
+    },
+    {
+      "label": "Home return 390",
+      "requestedWidth": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 14,
+          "right": 145.53125
+        },
+        {
+          "text": "EN",
+          "left": 267,
+          "right": 297
+        },
+        {
+          "text": "VI",
+          "left": 299,
+          "right": 329
+        },
+        {
+          "text": "Open menu",
+          "left": 340,
+          "right": 376
+        }
+      ],
+      "page": "home",
+      "inert": false
+    },
+    {
+      "label": "history restores reading 390",
+      "saved": 1478,
+      "restored": 1478
+    },
+    {
+      "label": "latest intent and Escape 390",
+      "passed": true
+    },
+    {
+      "label": "preserved route experience/tba",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/tba",
+      "inert": false
+    },
+    {
+      "label": "preserved route experience/uehg",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/uehg",
+      "inert": false
+    },
+    {
+      "label": "preserved route experience/choo",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/choo",
+      "inert": false
+    },
+    {
+      "label": "preserved route experience/uehg/httyt-2026",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "experience/uehg/httyt-2026",
+      "inert": false
+    },
+    {
+      "label": "preserved route about",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "about",
+      "inert": false
+    },
+    {
+      "label": "preserved route contact",
+      "requestedWidth": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1434,
+      "lang": "en",
+      "missing": [],
+      "broken": [],
+      "header": [
+        {
+          "text": "Trần Như Minh Vân - Home",
+          "left": 48,
+          "right": 263.5
+        },
+        {
+          "text": "Home",
+          "left": 544.875,
+          "right": 583.25
+        },
+        {
+          "text": "Experience",
+          "left": 623.25,
+          "right": 705.5
+        },
+        {
+          "text": "About",
+          "left": 745.5,
+          "right": 791.71875
+        },
+        {
+          "text": "Contact",
+          "left": 831.71875,
+          "right": 895.453125
+        },
+        {
+          "text": "EN",
+          "left": 1180.8125,
+          "right": 1216.8125
+        },
+        {
+          "text": "VI",
+          "left": 1218.8125,
+          "right": 1254.8125
+        },
+        {
+          "text": "Get in Touch",
+          "left": 1274.8125,
+          "right": 1386
+        }
+      ],
+      "page": "contact",
+      "inert": false
+    },
+    {
+      "documents": [
+        {
+          "lang": "en",
+          "status": 200,
+          "signature": "%PDF-",
+          "bytes": 206985,
+          "hash": "0332825a965f38a5736b157461e96aafd8477c56e676ce48bf23b2f8b290978e"
+        },
+        {
+          "lang": "vi",
+          "status": 200,
+          "signature": "%PDF-",
+          "bytes": 239883,
+          "hash": "4f0438097fac17a0c28a8293c0a3d1dd3029fd5341a886c01acdaf4ead21578f"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "failed": []
+}
