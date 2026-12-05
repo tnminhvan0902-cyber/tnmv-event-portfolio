@@ -1,0 +1,146 @@
+{
+  "initial": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0,
+    "target": 0,
+    "drag": {
+      "side": 0,
+      "x": 0,
+      "y": 0,
+      "amount": 0,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 16.064
+  },
+  "hover": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0.993081110506165,
+    "target": 1,
+    "drag": {
+      "side": 0,
+      "x": 0,
+      "y": 0,
+      "amount": 0,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 0.6965999999642372
+  },
+  "cloth": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0.003639229635840221,
+    "target": 0,
+    "drag": {
+      "side": -1,
+      "x": -9.937583158125861,
+      "y": 4.534649155913835,
+      "amount": 0.4085961078805765,
+      "target": 0.42
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 1.5156999999880791
+  },
+  "right": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0.000021997466764128592,
+    "target": 0,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 0.41957264716220144,
+      "target": 0.42
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 2.252199999988079
+  },
+  "settled": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 4.071260939824506e-11,
+    "target": 0,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 0.00009723232301688493,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 4.128399999976158
+  },
+  "reduced": {
+    "home": true,
+    "reduced": true,
+    "open": 1,
+    "ring": 2.7995334119244423e-11,
+    "target": 0,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 0.0000764283115468068,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 4.691399999976158
+  },
+  "returned": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 3.426873795668106e-18,
+    "target": 0,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 2.752359314880853e-9,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 8.196599999964237
+  },
+  "touch": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0.9730965298813256,
+    "target": 1,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 9.291163206443954e-12,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 0.5163999999761582
+  },
+  "released": {
+    "home": true,
+    "reduced": false,
+    "open": 1,
+    "ring": 0.0000026361416667361184,
+    "target": 0,
+    "drag": {
+      "side": 1,
+      "x": 9.863422089781638,
+      "y": 4.534649155913835,
+      "amount": 2.0983871684272593e-15,
+      "target": 0
+    },
+    "revealAt": 5938.200000047684,
+    "burstAge": 2.3806000000238416
+  }
+}

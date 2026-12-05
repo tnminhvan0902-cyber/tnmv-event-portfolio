@@ -1,4 +1,5 @@
-﻿import React from 'react';
+import { translateText as t } from "../i18n/translate.ts";
+import React from 'react';
 
 /** Scope labels corrected under the approved M3 brief. */
 export const HOME_PROOF_POINTS=[
@@ -9,12 +10,12 @@ export const HOME_PROOF_POINTS=[
 ] as const;
 
 export function ExperienceHighlights(){
-  return <section className="mx-auto max-w-7xl px-6 pb-20 lg:px-12" aria-label="Experience at a glance">
+  return <section className="mx-auto max-w-7xl px-6 pb-20 lg:px-12" aria-label={t("Experience at a glance")}>
     <dl className="grid grid-cols-1 gap-8 border-t border-[#B69B78]/20 pt-8 sm:grid-cols-2 lg:grid-cols-4">
       {HOME_PROOF_POINTS.map(point=><div key={point.label}>
-        <dt className="text-xs uppercase tracking-wider text-[#F5F1EA]">{point.label}</dt>
-        <dd className="mt-2 font-serif text-4xl text-[#B69B78]"><a href={point.href}>{point.value}</a></dd>
-        <dd className="mt-2 text-xs text-[#8E8A82]">{point.context}</dd>
+        <dt className="text-xs uppercase tracking-wider text-[#F5F1EA]">{t(point.label)}</dt>
+        <dd className="mt-2 font-serif text-4xl text-[#B69B78]"><a href={point.href}>{t(point.value)}</a></dd>
+        <dd className="mt-2 text-xs text-[#8E8A82]">{t(point.context)}</dd>
       </div>)}
     </dl>
   </section>;

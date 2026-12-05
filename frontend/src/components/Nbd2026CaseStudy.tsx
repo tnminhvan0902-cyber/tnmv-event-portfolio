@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import React, {useEffect, useRef, useState} from 'react';
 import {motion, useReducedMotion} from 'motion/react';
 import type {PhotoSlotItem} from '../types.ts';
@@ -72,18 +73,18 @@ function ChapterNavigation({onNavigate, onActiveChapter}: {onNavigate: (id: stri
   }, [open]);
 
   return (
-    <nav ref={nav} className="nbd-chapter-nav" data-open={open} aria-label="Nơi Bắt Đầu 2026 chapters" onKeyDown={event => {
+    <nav ref={nav} className="nbd-chapter-nav" data-open={open} aria-label={t("Nơi Bắt Đầu 2026 chapters")} onKeyDown={event => {
       if (event.key === 'Escape') {setOpen(false); toggle.current?.focus();}
     }}>
       <button ref={toggle} className="nbd-chapter-toggle" type="button" aria-expanded={open} aria-controls="nbd-chapter-list" onClick={() => setOpen(!open)}>
-        {String(active + 1).padStart(2, '0')} / 06 — {chapters[active][1]} <span aria-hidden="true">{open ? '−' : '+'}</span>
+        {t(String(active + 1).padStart(2, '0'))}{t(" / 06 — ")}{t(chapters[active][1])} <span aria-hidden="true">{t(open ? '−' : '+')}</span>
       </button>
       <ol id="nbd-chapter-list">
         {chapters.map(([id, label], index) => (
           <li key={id}><button type="button" aria-current={active === index ? 'location' : undefined} aria-controls={id} onClick={() => {
             setOpen(false);
             onNavigate(id);
-          }}>{String(index + 1).padStart(2, '0')} / {label}</button></li>
+          }}>{t(String(index + 1).padStart(2, '0'))}{t(" / ")}{t(label)}</button></li>
         ))}
       </ol>
     </nav>
@@ -147,13 +148,13 @@ function EditorialCopy({text}: {text: string}) {
     if (index % 2 === 0) result.push(sentence);
     else result[result.length - 1] += ` ${sentence}`;
     return result;
-  }, []).map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div>;
+  }, []).map(paragraph => <p key={paragraph}>{t(paragraph)}</p>)}</div>;
 }
 function BoothContribution() {
   const sentences = NBD_COPY.booth.split(/(?<=[.!?])\s+/);
-  return <div className="nbd-body-copy nbd-booth-responsibilities"><p>{sentences[0]}</p><h4>Planning &amp; Operational Responsibilities</h4>
-    <ul>{sentences[1].split(/(?<=;)\s+/).map(clause => <li key={clause}>{clause}</li>)}</ul>
-    <p className="nbd-team-result">{sentences.slice(2).join(' ')}</p></div>;
+  return <div className="nbd-body-copy nbd-booth-responsibilities"><p>{t(sentences[0])}</p><h4>{t("Planning & Operational Responsibilities")}</h4>
+    <ul>{sentences[1].split(/(?<=;)\s+/).map(clause => <li key={clause}>{t(clause)}</li>)}</ul>
+    <p className="nbd-team-result">{t(sentences.slice(2).join(' '))}</p></div>;
 }
 
 const chapterBackgrounds = ['hero-live', 'nbd-campaign-timeline', 'booth-engagement', 'behind-rehearsal', 'showtime-staff', 'uehg-team'];
@@ -178,40 +179,40 @@ export function Nbd2026CaseStudy() {
     <article id="nbd-2026" className="portfolio-editorial nbd-case-study" aria-labelledby="nbd-title" tabIndex={-1}>
       <NbdAtmosphere fixed src={`/media/nbd2026/${chapterBackgrounds[activeChapter]}.webp`}/>
       <ChapterNavigation onNavigate={goToChapter} onActiveChapter={setActiveChapter}/>
-      <div className="nbd-page-entry nbd-inner"><a href={pageIdToHash('experience/uehg')}>Back to UEHG</a></div>
+      <div className="nbd-page-entry nbd-inner"><a href={pageIdToHash('experience/uehg')}>{t("Back to UEHG")}</a></div>
 
-      <section id="nbd-stage" className="nbd-stage" aria-label="The Stage" data-nbd-chapter tabIndex={-1}>
+      <section id="nbd-stage" className="nbd-stage" aria-label={t("The Stage")} data-nbd-chapter tabIndex={-1}>
         <div className="nbd-hero">
-          <div className="nbd-hero-visual"><img className="nbd-hero-image" src="/media/nbd2026/hero-live.webp" alt="Live performance under red and magenta lighting at Nơi Bắt Đầu 2026" width={1920} height={1279} loading="eager" fetchPriority="high"/></div>
+          <div className="nbd-hero-visual"><img className="nbd-hero-image" src="/media/nbd2026/hero-live.webp" alt={t("Live performance under red and magenta lighting at Nơi Bắt Đầu 2026")} width={1920} height={1279} loading="eager" fetchPriority="high"/></div>
           <div className="nbd-hero-content">
-            <p className="nbd-eyebrow">01 / The Stage · UEH Guitar Club</p>
-            <h1 id="nbd-title">Nơi Bắt Đầu <span>2026 — <em>Ngược Dòng</em></span></h1>
-            <p className="nbd-featured-statement">{NBD_COPY.statement}</p>
+            <p className="nbd-eyebrow">{t("01 / The Stage · UEH Guitar Club")}</p>
+            <h1 id="nbd-title">{t("Nơi Bắt Đầu ")}<span>{t("2026 — ")}<em>{t("Ngược Dòng")}</em></span></h1>
+            <p className="nbd-featured-statement">{t(NBD_COPY.statement)}</p>
             <dl className="nbd-metadata">
-              <div><dt>Organizer</dt><dd>UEH Guitar Club</dd></div>
-              <div><dt>Date</dt><dd><time dateTime="2026-01-25">25 January 2026</time></dd></div>
-              <div><dt>My role</dt><dd>Head of Event Department</dd></div>
+              <div><dt>{t("Organizer")}</dt><dd>{t("UEH Guitar Club")}</dd></div>
+              <div><dt>{t("Date")}</dt><dd><time dateTime="2026-01-25">{t("25 January 2026")}</time></dd></div>
+              <div><dt>{t("My role")}</dt><dd>{t("Head of Event Department")}</dd></div>
             </dl>
           </div>
         </div>
         <div className="nbd-stage-summary nbd-inner">
           <ProfessionalSnapshot content={NBD_SNAPSHOT}/>
-          <div className="nbd-project-overview case-reading"><h2>Project Overview</h2><EditorialCopy text={NBD_COPY.overview}/></div>
+          <div className="nbd-project-overview case-reading"><h2>{t("Project Overview")}</h2><EditorialCopy text={NBD_COPY.overview}/></div>
         </div>
       </section>
 
       <section id="nbd-vision" className="nbd-chapter nbd-vision" aria-labelledby="nbd-vision-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
-          <p className="nbd-eyebrow">02 / The Vision</p>
+          <p className="nbd-eyebrow">{t("02 / The Vision")}</p>
           <div className="nbd-vision-grid">
             <div>
-              <h2 id="nbd-vision-title">One idea.<br/><em>One direction.</em></h2>
-              <h3 className="nbd-vision-subtitle">Concept Development</h3>
+              <h2 id="nbd-vision-title">{t("One idea.")}<br/><em>{t("One direction.")}</em></h2>
+              <h3 className="nbd-vision-subtitle">{t("Concept Development")}</h3>
               <EditorialCopy text={NBD_COPY.vision}/>
               <ol className="nbd-vision-steps">
-                <li>Collaborative Ideation</li>
-                <li>Executive Review</li>
-                <li>Creative Finalization</li>
+                <li>{t("Collaborative Ideation")}</li>
+                <li>{t("Executive Review")}</li>
+                <li>{t("Creative Finalization")}</li>
               </ol>
             </div>
             <motion.div {...reveal} className="nbd-vision-artifact"><EditorialMedia slot={posterPhoto}/></motion.div>
@@ -221,23 +222,23 @@ export function Nbd2026CaseStudy() {
 
       <section id="nbd-booth" className="nbd-chapter nbd-booth" aria-labelledby="nbd-booth-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
-          <p className="nbd-eyebrow">03 / Beyond the Stage</p>
+          <p className="nbd-eyebrow">{t("03 / Beyond the Stage")}</p>
           <div className="nbd-chapter-heading">
-            <h2 id="nbd-booth-title">Bringing the<br/><em>idea closer.</em></h2>
+            <h2 id="nbd-booth-title">{t("Bringing the")}<br/><em>{t("idea closer.")}</em></h2>
 
           </div>
           <div className="nbd-booth-layout">
-            <motion.div {...reveal}><NbdProjectGallery id="nbd-booth-photo" label="Promotional booth photographs" photos={boothPhotos}/><aside className="nbd-booth-result" aria-label="Collective booth campaign outcomes"><p>Collective booth campaign outcome</p><dl><div><dt>700+</dt><dd>Promotional engagements</dd></div><div><dt>Approximately 100</dt><dd>Additional ticket sales through booth activity</dd></div></dl></aside></motion.div>
-            <div className="case-reading"><h3>Leading the Promotional Experience</h3><BoothContribution/></div>
+            <motion.div {...reveal}><NbdProjectGallery id="nbd-booth-photo" label={t("Promotional booth photographs")} photos={boothPhotos}/><aside className="nbd-booth-result" aria-label={t("Collective booth campaign outcomes")}><p>{t("Collective booth campaign outcome")}</p><dl><div><dt>{t("700+")}</dt><dd>{t("Promotional engagements")}</dd></div><div><dt>{t("Approximately 100")}</dt><dd>{t("Additional ticket sales through booth activity")}</dd></div></dl></aside></motion.div>
+            <div className="case-reading"><h3>{t("Leading the Promotional Experience")}</h3><BoothContribution/></div>
           </div>
         </div>
       </section>
 
       <section id="nbd-planning" className="nbd-chapter nbd-planning" aria-labelledby="nbd-planning-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
-          <p className="nbd-eyebrow">04 / Behind the Scenes</p>
-          <h2 id="nbd-planning-title">The Work<br/><em>Behind the Show.</em></h2>
-          <p className="nbd-evidence-label">Production Planning / Coordination / Evidence</p>
+          <p className="nbd-eyebrow">{t("04 / Behind the Scenes")}</p>
+          <h2 id="nbd-planning-title">{t("The Work")}<br/><em>{t("Behind the Show.")}</em></h2>
+          <p className="nbd-evidence-label">{t("Production Planning / Coordination / Evidence")}</p>
           <NbdProductionJourney photos={[
             eventPhoto('behind-rehearsal', 'Rehearsal & Production Preparation', 'The auditorium and stage during production rehearsal'),
             eventPhoto('behind-team', 'Team Preparation', 'Team members preparing materials and discussing work in the auditorium'),
@@ -248,42 +249,42 @@ export function Nbd2026CaseStudy() {
 
       <section id="nbd-showtime" className="nbd-chapter nbd-showtime" aria-labelledby="nbd-showtime-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
-          <p className="nbd-eyebrow">05 / Showtime</p>
-          <h2 id="nbd-showtime-title">When preparation<br/><em>becomes real.</em></h2>
+          <p className="nbd-eyebrow">{t("05 / Showtime")}</p>
+          <h2 id="nbd-showtime-title">{t("When preparation")}<br/><em>{t("becomes real.")}</em></h2>
         </div>
-        <motion.div {...reveal} className="nbd-showtime-gallery"><NbdProjectGallery id="nbd-showtime-photo" label="Showtime photographs" photos={showPhotos}/><aside className="nbd-attendance-context"><strong>900+</strong><span>Attendees at the live music event<small>Collective event outcome · Concert atmosphere</small></span></aside></motion.div>
+        <motion.div {...reveal} className="nbd-showtime-gallery"><NbdProjectGallery id="nbd-showtime-photo" label={t("Showtime photographs")} photos={showPhotos}/><aside className="nbd-attendance-context"><strong>{t("900+")}</strong><span>{t("Attendees at the live music event")}<small>{t("Collective event outcome · Concert atmosphere")}</small></span></aside></motion.div>
         <div className="nbd-inner nbd-showtime-copy">
-          <h3>Lead Show-day<br/>Staff Coordinator</h3>
+          <h3>{t("Lead Show-day")}<br/>{t("Staff Coordinator")}</h3>
           <EditorialCopy text={NBD_COPY.showtime}/>
         </div>
         <div className="nbd-inner nbd-guests" aria-labelledby="nbd-guests-title">
-          <header><p className="nbd-eyebrow">Sharing the stage</p><h3 id="nbd-guests-title">Guest Performers &amp; Collaborators</h3></header>
+          <header><p className="nbd-eyebrow">{t("Sharing the stage")}</p><h3 id="nbd-guests-title">{t("Guest Performers & Collaborators")}</h3></header>
           <div className="nbd-guest-layout">
             <article className="nbd-guest-group nbd-guest-architecture" aria-labelledby="nbd-guest-architecture-title">
-              <p className="nbd-guest-number">Guest 01</p><h4 id="nbd-guest-architecture-title">{NBD_GUESTS[0].name}</h4>
+              <p className="nbd-guest-number">{t("Guest 01")}</p><h4 id="nbd-guest-architecture-title">{t(NBD_GUESTS[0].name)}</h4>
               <div className="nbd-guest-appreciation"><EditorialMedia slot={{...eventPhoto('guests/nbd-architecture-arts-team-appreciation', 'Stage Appreciation', 'The visiting arts team receiving flowers and an appreciation letter on the NBD stage'), metadata: {source: 'Owner-supplied 26 November 2026 delta handoff', publicationPermission: 'confirmed', alt: 'Stage appreciation for the visiting University of Architecture arts team'}}}/></div>
             </article>
             <article className="nbd-guest-group nbd-guest-tri" aria-labelledby="nbd-guest-tri-title">
-              <p className="nbd-guest-number">Guest 02</p><h4 id="nbd-guest-tri-title">{NBD_GUESTS[1].name}</h4>
+              <p className="nbd-guest-number">{t("Guest 02")}</p><h4 id="nbd-guest-tri-title">{t(NBD_GUESTS[1].name)}</h4>
               <div className="nbd-guest-primary-poster"><EditorialMedia slot={{...nbdGuestPoster(NBD_GUESTS[1]), caption: 'Official Guest Poster'}}/></div>
             </article>
-          </div><p className="case-reading nbd-guest-attribution">{NBD_GUEST_ATTRIBUTION}</p>
+          </div><p className="case-reading nbd-guest-attribution">{t(NBD_GUEST_ATTRIBUTION)}</p>
         </div>
       </section>
 
       <section id="nbd-lessons" className="nbd-chapter nbd-lessons" aria-labelledby="nbd-lessons-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
-          <p className="nbd-eyebrow">06 / Lessons to Action</p>
-          <h2 id="nbd-lessons-title">Lessons we<br/><em>carried forward.</em></h2>
+          <p className="nbd-eyebrow">{t("06 / Lessons to Action")}</p>
+          <h2 id="nbd-lessons-title">{t("Lessons we")}<br/><em>{t("carried forward.")}</em></h2>
           <div className="nbd-reflection-summary">
             {reflectionGroups.map(group => <div key={group.title}>
-              <h3>{group.title}</h3>
-              <div className="nbd-reflection-copy">{group.excerpts.map(excerpt => <p key={excerpt}>{excerpt}</p>)}</div>
+              <h3>{t(group.title)}</h3>
+              <div className="nbd-reflection-copy">{group.excerpts.map(excerpt => <p key={excerpt}>{t(excerpt)}</p>)}</div>
             </div>)}
           </div>
           <div className="nbd-closing-photo"><EditorialMedia slot={eventPhoto('uehg-team', 'Nơi Bắt Đầu 2026 · A collective production moment', 'Club members gathered in front of the Nơi Bắt Đầu 2026 stage')}/></div><div className="case-ending">
-            <a className="nbd-footer-back" href={pageIdToHash('experience/uehg')}>Back to UEHG</a>
-            <NextProjectPanel page="experience/uehg/httyt-2026" title="Hành Trình Trao Yêu Thương 2026 — Mộng Rạp Ký" image="/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp"/>
+            <a className="nbd-footer-back" href={pageIdToHash('experience/uehg')}>{t("Back to UEHG")}</a>
+            <NextProjectPanel page="experience/uehg/httyt-2026" title={t("Hành Trình Trao Yêu Thương 2026 — Mộng Rạp Ký")} image="/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp"/>
           </div>
         </div>
       </section>

@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import React, {useEffect, useRef, useState} from 'react';
 import {motion, useReducedMotion} from 'motion/react';
 import {HttytArchiveButton, HttytGallery, HttytPhoto} from './HttytGallery.tsx';
@@ -32,30 +33,30 @@ export function HttytKyJourney() {
     return () => {observer.disconnect(); cancelAnimationFrame(frame);};
   }, []);
   const reveal = {initial: reduced ? false as const : {opacity: .7, y: 12}, whileInView: {opacity: 1, y: 0}, viewport: {once: true, amount: .15}, transition: {duration: reduced ? 0 : .45}};
-  return <HttytGallery photos={HTTYT_KY_PHOTOS} label="Ký community photographs">
+  return <HttytGallery photos={HTTYT_KY_PHOTOS} label={t("Ký community photographs")}>
     <div ref={route} className="httyt-thread-journey">
       <svg className="httyt-thread-line" viewBox={thread.viewBox} preserveAspectRatio="none" fill="none" aria-hidden="true">
         <motion.path d={thread.path} stroke="currentColor" strokeWidth="2" vectorEffect="non-scaling-stroke"
           initial={reduced ? false : {pathLength: 0}} whileInView={{pathLength: 1}} viewport={{once: true, amount: .1}} transition={{duration: reduced ? 0 : 1.4, ease: 'easeOut'}}/>
       </svg>
-      <header className="httyt-documentary-heading"><p className="httyt-eyebrow">The journey of Ký</p><h3>From Preparation to Purpose</h3></header>
+      <header className="httyt-documentary-heading"><p className="httyt-eyebrow">{t("The journey of Ký")}</p><h3>{t("From Preparation to Purpose")}</h3></header>
       <motion.div {...reveal} className="httyt-thread-stop httyt-thread-preparation">
-        <div className="case-reading"><p className="httyt-eyebrow">01 · Preparation</p><h3>{KY_PREPARATION.duration}</h3>
-          <h4>Pre-event Planning &amp; Task Delegation</h4><ul>{KY_RESPONSIBILITIES.map(item => <li key={item}>{item}</li>)}</ul><p>{HTTYT_KY_INVOLVEMENT}</p>
+        <div className="case-reading"><p className="httyt-eyebrow">{t("01 · Preparation")}</p><h3>{t(KY_PREPARATION.duration)}</h3>
+          <h4>{t("Pre-event Planning & Task Delegation")}</h4><ul>{KY_RESPONSIBILITIES.map(item => <li key={item}>{t(item)}</li>)}</ul><p>{t(HTTYT_KY_INVOLVEMENT)}</p>
         </div>
-        <div className="httyt-site-preparation"><p className="httyt-eyebrow">At the outreach site · Organizing Team</p><HttytPhoto {...HTTYT_KY_ESSAY.preparation}/></div>
+        <div className="httyt-site-preparation"><p className="httyt-eyebrow">{t("At the outreach site · Organizing Team")}</p><HttytPhoto {...HTTYT_KY_ESSAY.preparation}/></div>
       </motion.div>
       <motion.div {...reveal} className="httyt-thread-stop httyt-thread-community">
-        <header className="httyt-community-day"><p className="httyt-eyebrow">02 · Community Day</p><h3><time dateTime="2026-06-12">12 June 2026</time></h3><p>Onsite program delivered by the Organizing Team.</p></header>
+        <header className="httyt-community-day"><p className="httyt-eyebrow">{t("02 · Community Day")}</p><h3><time dateTime="2026-06-12">{t("12 June 2026")}</time></h3><p>{t("Onsite program delivered by the Organizing Team.")}</p></header>
         <HttytPhoto {...HTTYT_KY_ESSAY.supporting[1]} className="httyt-community-activity"/>
-        <div className="httyt-community-music"><p className="httyt-eyebrow">Music &amp; community</p><HttytPhoto {...HTTYT_KY_ESSAY.activities[0]}/></div>
+        <div className="httyt-community-music"><p className="httyt-eyebrow">{t("Music & community")}</p><HttytPhoto {...HTTYT_KY_ESSAY.activities[0]}/></div>
       </motion.div>
       <motion.div {...reveal} className="httyt-thread-stop httyt-thread-collective">
-        <div className="httyt-community-anchor"><p className="httyt-eyebrow">03 · Collective Moment</p><HttytPhoto {...HTTYT_KY_ESSAY.closing}/></div>
+        <div className="httyt-community-anchor"><p className="httyt-eyebrow">{t("03 · Collective Moment")}</p><HttytPhoto {...HTTYT_KY_ESSAY.closing}/></div>
         <div className="httyt-community-impact"><HttytPhoto {...HTTYT_KY_ESSAY.giving}/></div>
-          <div className="httyt-gifts case-reading"><p className="httyt-eyebrow">Collective support outcome</p><h3><strong>{HTTYT_OUTCOMES.supportPackages + HTTYT_OUTCOMES.encouragementPackages}</strong></h3>
-            <p>Recorded educational support gift packages · Collective outcome</p>
-            <dl><div><dt>{HTTYT_OUTCOMES.supportPackages}</dt><dd>Educational support gift packages for students facing difficulties</dd></div><div><dt>{HTTYT_OUTCOMES.encouragementPackages}</dt><dd>Educational encouragement gift packages</dd></div></dl>
+          <div className="httyt-gifts case-reading"><p className="httyt-eyebrow">{t("Collective support outcome")}</p><h3><strong>{t(HTTYT_OUTCOMES.supportPackages + HTTYT_OUTCOMES.encouragementPackages)}</strong></h3>
+            <p>{t("Recorded educational support gift packages · Collective outcome")}</p>
+            <dl><div><dt>{t(HTTYT_OUTCOMES.supportPackages)}</dt><dd>{t("Educational support gift packages for students facing difficulties")}</dd></div><div><dt>{t(HTTYT_OUTCOMES.encouragementPackages)}</dt><dd>{t("Educational encouragement gift packages")}</dd></div></dl>
           </div>
       </motion.div>
       <div className="httyt-community-archive"><HttytArchiveButton id={HTTYT_KY_ESSAY.recap.id}/></div>

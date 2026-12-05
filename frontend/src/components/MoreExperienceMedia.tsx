@@ -1,3 +1,4 @@
+import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
 import {useEffect, useId, useRef, useState} from 'react';
 import {cyclicSelection} from '../httyt2026Interactions.ts';
 import media from '../data/moreExperiencesMedia.json';
@@ -73,7 +74,7 @@ const evidence: readonly {label: string; title: string; description: string; att
 
 function SourceImage({image, priority, inspect}: {image: MoreImage; priority?: boolean; inspect?: boolean}) {
   const {src, width, height} = media.assets[image.id];
-  return <img src={src} width={width} height={height} alt={image.caption}
+  return <img src={src} width={width} height={height} alt={t(image.caption)}
     loading={priority || inspect ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} decoding="async" />;
 }
 
@@ -82,11 +83,11 @@ export function MoreMediaFrame({image, caption, className = '', priority, onOpen
 }) {
   return (
     <figure className={`more-media-frame ${className}`}>
-      <button type="button" aria-haspopup="dialog" aria-label={`Inspect image: ${image.caption}`} onClick={event => onOpen(event.currentTarget)}>
+      <button type="button" aria-haspopup="dialog" aria-label={tf("Inspect image: {0}", [image.caption])} onClick={event => onOpen(event.currentTarget)}>
         <SourceImage key={image.id} image={image} priority={priority} />
-        <span className="more-media-expand" aria-hidden="true">↗</span>
+        <span className="more-media-expand" aria-hidden="true">{t("↗")}</span>
       </button>
-      {caption && <figcaption>{caption}</figcaption>}
+      {caption && <figcaption>{t(caption)}</figcaption>}
     </figure>
   );
 }
@@ -122,7 +123,7 @@ function MoreLightbox({gallery, initial, onClose}: {gallery: Gallery; initial: n
   const move = (key: string) => setIndex(current => cyclicSelection(current, key, images.length) ?? current);
 
   return (
-    <dialog className="more-lightbox" ref={dialog} aria-label={label} aria-describedby={captionId} onClose={onClose}
+    <dialog className="more-lightbox" ref={dialog} aria-label={t(label)} aria-describedby={captionId} onClose={onClose}
       onClick={event => { if (event.target === event.currentTarget) event.currentTarget.close(); }}
       onKeyDown={event => {
         if (images.length > 1 && cyclicSelection(index, event.key, images.length) !== null) {
@@ -131,13 +132,13 @@ function MoreLightbox({gallery, initial, onClose}: {gallery: Gallery; initial: n
         }
       }}>
       <div className="more-lightbox-body">
-        <header><span>{label}</span><button type="button" className="more-pill" autoFocus onClick={() => dialog.current?.close()}>Close</button></header>
+        <header><span>{t(label)}</span><button type="button" className="more-pill" autoFocus onClick={() => dialog.current?.close()}>{t("Close")}</button></header>
         <SourceImage key={image.id} image={image} inspect />
-        <p id={captionId} aria-live="polite">{image.caption}</p>
+        <p id={captionId} aria-live="polite">{t(image.caption)}</p>
         {images.length > 1 && <footer>
-          <button type="button" className="more-pill" onClick={() => move('ArrowLeft')}>Previous</button>
-          <span aria-live="polite">{index + 1} / {images.length}</span>
-          <button type="button" className="more-pill" onClick={() => move('ArrowRight')}>Next</button>
+          <button type="button" className="more-pill" onClick={() => move('ArrowLeft')}>{t("Previous")}</button>
+          <span aria-live="polite">{t(index + 1)}{t(" / ")}{t(images.length)}</span>
+          <button type="button" className="more-pill" onClick={() => move('ArrowRight')}>{t("Next")}</button>
         </footer>}
       </div>
     </dialog>
@@ -160,9 +161,9 @@ export function ProposalHighlights({open}: {open: OpenGallery}) {
 
   return (
     <section className="more-evidence" aria-labelledby="boats-evidence">
-      <h3 id="boats-evidence">The Proposal Journey</h3>
+      <h3 id="boats-evidence">{t("The Proposal Journey")}</h3>
       <div className="more-evidence-shell">
-        <div className="more-evidence-tabs" role="tablist" aria-label="Proposal chapters" onKeyDown={event => {
+        <div className="more-evidence-tabs" role="tablist" aria-label={t("Proposal chapters")} onKeyDown={event => {
           const next = cyclicSelection(tab, event.key, evidence.length);
           if (next === null) return;
           event.preventDefault();
@@ -171,22 +172,22 @@ export function ProposalHighlights({open}: {open: OpenGallery}) {
         }}>
           {evidence.map(({title, label}, index) => <button key={title} type="button" role="tab" id={`${id}-${index}`}
             aria-controls={`${id}-panel`} aria-selected={index === tab} tabIndex={index === tab ? 0 : -1}
-            onClick={() => select(index)}><span aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>{label}</button>)}
+            onClick={() => select(index)}><span aria-hidden="true">{t(String(index + 1).padStart(2, '0'))}</span>{t(label)}</button>)}
         </div>
         <div className="more-evidence-panel" id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-${tab}`}>
           <MoreMediaFrame className="more-document more-evidence-frame" image={image}
-            caption={`Proposal page ${pageNumber} · ${image.caption}`}
+            caption={tf("Proposal page {0} · {1}", [pageNumber, image.caption])}
             onOpen={opener => open({label: category.title, images: category.images}, image, opener)} />
           <div className="more-evidence-notes">
             {evidence.map(({title, description, attribution, images}, categoryIndex) => (
               <div key={title} className="more-evidence-copy" inert={categoryIndex !== tab} aria-hidden={categoryIndex !== tab}>
-                <p className="more-kicker">Chapter {String(categoryIndex + 1).padStart(2, '0')} / 06</p><h4>{title}</h4>
-                <p>{description}</p>
-                <p className="more-attribution">{attribution}</p>
-                {images.length > 1 && <div className="more-source-buttons" role="group" aria-label="Proposal pages in this category">
+                <p className="more-kicker">{t("Chapter ")}{t(String(categoryIndex + 1).padStart(2, '0'))}{t(" / 06")}</p><h4>{t(title)}</h4>
+                <p>{t(description)}</p>
+                <p className="more-attribution">{t(attribution)}</p>
+                {images.length > 1 && <div className="more-source-buttons" role="group" aria-label={t("Proposal pages in this category")}>
                   {images.map((item, index) => <button key={item.id} className="more-pill" type="button"
                     aria-pressed={page === index} onClick={() => setPage(index)}>
-                    {item.controlLabel ?? item.caption}
+                    {t(item.controlLabel ?? item.caption)}
                   </button>)}
                 </div>}
               </div>
@@ -194,15 +195,14 @@ export function ProposalHighlights({open}: {open: OpenGallery}) {
           </div>
         </div>
       </div>
-      <div className="more-journey-controls" aria-label="Move between proposal chapters">
-        <button type="button" className="more-pill" disabled={tab === 0} onClick={() => select(tab - 1)}>← Previous chapter</button>
-        <button type="button" className="more-pill" disabled={tab === evidence.length - 1} onClick={() => select(tab + 1)}>Next chapter →</button>
+      <div className="more-journey-controls" aria-label={t("Move between proposal chapters")}>
+        <button type="button" className="more-pill" disabled={tab === 0} onClick={() => select(tab - 1)}>{t("← Previous chapter")}</button>
+        <button type="button" className="more-pill" disabled={tab === evidence.length - 1} onClick={() => select(tab + 1)}>{t("Next chapter →")}</button>
       </div>
       <div className="more-pdf">
-        <a href={media.pdf.src} target="_blank" rel="noopener noreferrer">
-          View Selected Proposal Pages <span aria-hidden="true">↗</span><span className="editorial-sr-only"> (opens in a new tab)</span>
+        <a href={media.pdf.src} target="_blank" rel="noopener noreferrer">{t("View Selected Proposal Pages")}<span aria-hidden="true">{t("↗")}</span><span className="editorial-sr-only">{t(" (opens in a new tab)")}</span>
         </a>
-        <p>{media.pdf.proposalPages.length} selected pages · Academic Event Proposal · PDF</p>
+        <p>{t(media.pdf.proposalPages.length)}{t(" selected pages · Academic Event Proposal · PDF")}</p>
       </div>
     </section>
   );

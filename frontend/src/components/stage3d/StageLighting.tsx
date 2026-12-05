@@ -23,7 +23,7 @@ export function StageLighting({ layout, lowPower }: { layout: StageLayout; lowPo
     {targets.map((target, i) => <primitive key={i} object={target} />)}
     {lights.map((light, i) => <spotLight key={light.name} name={light.name} position={light.position} target={targets[i]} color={light.color} intensity={light.intensity} angle={light.angle} penumbra={0.9} distance={32} decay={2} castShadow={!lowPower && (i === 0 || i === 3)} shadow-mapSize-width={i === 0 ? 1024 : 768} shadow-mapSize-height={i === 0 ? 1024 : 768} shadow-bias={-0.00025} shadow-normalBias={0.04} shadow-radius={4} shadow-camera-near={0.5} shadow-camera-far={32} />)}
     <pointLight name="chandelier-metal-highlight" position={[0, layout.outerY + 0.7, 4.8]} color="#ffd69a" intensity={1.7} distance={15} decay={2} />
-    <pointLight name="crystal-facet-accent" position={[-2.8 * layout.ringScale, layout.outerY - 0.4, 0.4]} color="#ffe4b8" intensity={8} distance={7} decay={2} />
+    <pointLight name="crystal-facet-accent" position={[-2.8 * layout.ringScale, layout.outerY - 0.4, 0.4]} color="#ffe4b8" intensity={10} distance={7} decay={2} />
     <pointLight name="left-velvet-graze" position={[-8.3 * layout.curtainScale, 3.2, 2.4]} color="#ffd0a1" intensity={65} distance={11} decay={2} />
     <pointLight name="right-velvet-graze" position={[8.3 * layout.curtainScale, 3.2, 2.4]} color="#ffd0a1" intensity={65} distance={11} decay={2} />
     <pointLight name="oxblood-deck-rim" position={[0, layout.floorY + 0.85, -2.8 * layout.stageScale]} color="#d34d31" intensity={1.2} distance={7} decay={2} />

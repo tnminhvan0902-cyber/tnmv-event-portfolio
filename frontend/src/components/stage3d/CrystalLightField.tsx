@@ -12,12 +12,13 @@ export function CrystalLightField({ strands, compact, lowPower }: {
   const { gl, size, invalidate } = useThree();
   const dpr = useThree(state => state.viewport.dpr);
   const elapsed = useRef(0);
+  const pointerTarget = useMemo(() => new THREE.Vector2(), []);
   const [running, setRunning] = useState(false);
   const geometry = useMemo(() => createCrystalLightGeometry(strands, compact), [strands, compact]);
   const layer = useMemo(() => { const value = new THREE.Layers(); value.set(1); return value; }, []);
   const material = useMemo(() => new THREE.ShaderMaterial({
     uniforms: {
-      lightTime: { value: 0 }, motion: { value: 0 }, animate: { value: 0 }, pixelRatio: { value: 1 },
+      introAge: {value: 10}, cascadeDuration: {value: compact ? 2.8 : 4.2}, burstAge: {value: 10}, lightTime: { value: 0 }, motion: { value: 0 }, animate: { value: 0 }, pixelRatio: { value: 1 },
       quietRect: { value: new THREE.Vector4(0, 0, 0, 0) },
       openingLight:{value:1},ringResponse:{value:0},interactionPoint:{value:new THREE.Vector2(2,2)},
       quietRects: { value: Array.from({length:4},()=>new THREE.Vector4(0,0,0,0)) },
@@ -26,7 +27,7 @@ export function CrystalLightField({ strands, compact, lowPower }: {
       attribute vec4 lightPath;
       attribute vec3 lightStyle;
       attribute float travelWindow;
-      uniform float lightTime, motion, animate, pixelRatio;
+      uniform float lightTime, motion, animate, pixelRatio, burstAge, introAge, cascadeDuration;
       uniform float openingLight,ringResponse;uniform vec2 interactionPoint;
       varying float opacity, facet, rank;
       varying vec2 screenPoint;
@@ -61,7 +62,25 @@ export function CrystalLightField({ strands, compact, lowPower }: {
         vec4 screen=projectionMatrix*view;vec2 uv=screen.xy/screen.w*.5+.5;
         float nearPointer=exp(-dot(uv-interactionPoint,uv-interactionPoint)*110.);
         view.x+=sin(seed*37.+lightTime)*nearPointer*.08*motion;
+        brightness+=nearPointer*1.1*animate;
+        brightness+=facet*ringResponse*(.65+nearPointer*1.2);
         brightness+=ringResponse*pow(max(0.,cos(atan(p.z,p.x)-lightTime*2.1)),32.)*1.5;
+        if(lightPath.y > 2.5) {
+          float intensity=max(ringResponse,1.-smoothstep(.7,cascadeDuration,burstAge));
+          float fall=fract(lightTime*(.18+seed*.08)+seed);
+          p=position;
+          p.x+=sin(seed*52.+fall*3.8)*(.06+fall*.28);
+          p.y-=lightPath.x*fall+.28*fall*fall;
+          p.z+=sin(seed*39.+fall*2.)*.13;
+          view=modelViewMatrix*vec4(p,1.);
+          brightness=smoothstep(0.,.06,fall)*(1.-smoothstep(.72,1.,fall));
+          brightness*=intensity*motion*(1.2+pow(.5+.5*sin(lightTime*5.+seed*80.),7.)*1.7);
+        }
+        float angle=mod(atan(position.z,position.x)+6.283185,6.283185);
+        float sweepAngle=clamp(introAge/2.6,0.,1.)*6.283185;
+        float angularDistance=abs(mod(angle-sweepAngle+3.141593,6.283185)-3.141593);
+        float sweep=exp(-angularDistance*angularDistance*9.)*step(0.,introAge)*(1.-step(2.6,introAge))*animate;
+        brightness+=facet*sweep*3.4;
         brightness*=smoothstep(.15,.85,openingLight);
         // A different grazing response per crystal, without moving the camera.
         float grazing = .55 + .45 * abs(sin(seed * 35. + normalize(-view.xyz).x * 2.));
@@ -69,7 +88,7 @@ export function CrystalLightField({ strands, compact, lowPower }: {
         vec4 clip = projectionMatrix * view;
         screenPoint = clip.xy / clip.w * .5 + .5;
         gl_Position = clip;
-        gl_PointSize = clamp(lightStyle.x * (27. / -view.z) * pixelRatio, 3. * pixelRatio, 14. * pixelRatio);
+        gl_PointSize = clamp((1.+facet*(ringResponse*.32+sweep*.45))*lightStyle.x * (27. / -view.z) * pixelRatio, 3. * pixelRatio, 14. * pixelRatio);
       }
     `,
     fragmentShader: `
@@ -91,7 +110,7 @@ export function CrystalLightField({ strands, compact, lowPower }: {
           float edge = max(max(box.x - screenPoint.x, screenPoint.x - box.z), max(box.y - screenPoint.y, screenPoint.y - box.w));
           quiet *= smoothstep(0., .012, edge);
         }
-        float star = ray * facet * mix(.08, 1., smoothstep(.68, .98, rank));
+        float star = ray * max(facet,step(.90,rank)*.45) * mix(.08, 1., smoothstep(.68, .98, rank));
         float a = min(1., core + shoulder + halo + star) * opacity * quiet;
         if (a < .008) discard;
         // HDR champagne: a warm-white core and a restrained local halo.
@@ -101,7 +120,7 @@ export function CrystalLightField({ strands, compact, lowPower }: {
       }
     `,
     transparent: true, depthTest: true, depthWrite: false, blending: THREE.AdditiveBlending,
-  }), []);
+  }), [compact]);
   useEffect(() => () => geometry.dispose(), [geometry]);
   useEffect(() => () => material.dispose(), [material]);
   useEffect(() => {
@@ -121,9 +140,9 @@ export function CrystalLightField({ strands, compact, lowPower }: {
   useEffect(() => {
     const content = document.querySelector('.home-theatre__content');
     const update = () => {
-      const text = content?.getBoundingClientRect();
+      const text = document.querySelector('.home-theatre__content')?.getBoundingClientRect();
       const canvas = gl.domElement.getBoundingClientRect();
-      if (text && canvas.width && canvas.height) {
+      if (text?.width && canvas.width && canvas.height) {
         const pad = 16;
         material.uniforms.quietRect.value.set((text.left - canvas.left - pad) / canvas.width, 1 - (text.bottom - canvas.top + pad) / canvas.height, (text.right - canvas.left + pad) / canvas.width, 1 - (text.top - canvas.top - pad) / canvas.height);
         const bounds = (nodes: Element[], glyphs = false) => {
@@ -149,14 +168,17 @@ export function CrystalLightField({ strands, compact, lowPower }: {
     };
     const observer = new ResizeObserver(update);
     if (content) observer.observe(content);
+    window.addEventListener('stage-content-change', update);
     document.fonts.ready.then(update);
     update();
-    return () => observer.disconnect();
+    return () => { observer.disconnect(); window.removeEventListener('stage-content-change', update); };
   }, [gl, size, dpr, material, invalidate]);
   useFrame((_, delta) => {
+    material.uniforms.introAge.value=living.revealAt<0?10:(performance.now()-living.revealAt)/1000;
+    material.uniforms.burstAge.value=living.reduced?10:(performance.now()-living.burstAt)/1000;
     material.uniforms.openingLight.value=living.open;
     material.uniforms.ringResponse.value=living.ring;
-    material.uniforms.interactionPoint.value.lerp(new THREE.Vector2(living.pointer.x,living.pointer.y),1-Math.exp(-8*Math.min(delta,.05)));
+    material.uniforms.interactionPoint.value.lerp(pointerTarget.set(living.pointer.x,living.pointer.y),1-Math.exp(-8*Math.min(delta,.05)));
     if (!running) return;
     elapsed.current += Math.min(delta, .05);
     material.uniforms.lightTime.value = elapsed.current;

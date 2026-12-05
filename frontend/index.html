@@ -11,10 +11,53 @@
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preload" href="/fonts/option-a/newsreader-font.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="/fonts/option-a/bevietnampro-font.ttf" as="font" type="font/ttf" crossorigin />
+      <link rel="stylesheet" href="/stage-loading.css" />
   </head>
   <body class="bg-[#111317] text-[#F5F1EA] antialiased selection:bg-[#B69B78] selection:text-[#111317]">
+    <div id="stage-loader" data-phase="loading" role="region" aria-label="Stage loading">
+      <div class="stage-load-curtain" aria-hidden="true"></div><div class="stage-load-curtain right" aria-hidden="true"></div><div class="stage-load-spot" aria-hidden="true"></div>
+      <div class="stage-load-reading"><p data-stage-label id="stage-loading-label" data-vi="CHUẨN BỊ SÂN KHẤU">PREPARING THE STAGE</p><p class="stage-load-count" data-stage-percent aria-live="off" role="progressbar" aria-labelledby="stage-loading-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</p>
+        <div class="stage-load-error" data-stage-error hidden role="alert"><p data-stage-failure data-vi="Chưa thể hoàn tất tải sân khấu.">The stage could not finish loading.</p><button data-stage-retry data-vi="Thử tải lại" type="button">Retry loading</button><button data-stage-continue data-vi="Tiếp tục với hiệu ứng giản lược" type="button">Continue with reduced effects</button></div>
+      </div>
+    </div>
+    <template id="stage-static-content">
+      <section class="stage-static-fallback" aria-labelledby="static-stage-title">
+        <div><h1 id="static-stage-title">Trần Như Minh Vân</h1>
+          <p data-vi="Lập kế hoạch sự kiện & Điều phối dự án">Event Planning &amp; Project Coordination</p>
+          <p data-vi="Chưa thể tải portfolio tương tác. Bạn vẫn có thể xem CV hoặc liên hệ qua email.">The interactive portfolio could not load. You can still view my CV or contact me by email.</p>
+          <nav aria-label="CV and contact"><a href="/documents/minh-van-cv-en.pdf" target="_blank" rel="noopener noreferrer" data-vi="Xem CV (tiếng Anh)">View CV (English)</a><a href="/documents/minh-van-cv-vi.pdf" target="_blank" rel="noopener noreferrer" data-vi="CV tiếng Việt">Vietnamese CV</a><a href="mailto:tnminhvan.0902@gmail.com">tnminhvan.0902@gmail.com</a></nav>
+          <button type="button" data-stage-static-retry data-vi="Thử tải lại">Retry loading</button>
+        </div>
+      </section>
+    </template>
+    <script>
+      (() => {
+        const overlay = document.getElementById('stage-loader');
+        const home = !location.hash || location.hash === '#/' || location.hash === '#';
+        overlay.hidden = !home;
+        try { if(localStorage.getItem('portfolio-language')==='vi'){document.documentElement.lang='vi';overlay.setAttribute('aria-label','Đang tải sân khấu');overlay.querySelectorAll('[data-vi]').forEach(node=>{node.textContent=node.dataset.vi;});} } catch {}
+
+        if (home) {
+          document.documentElement.dataset.stageLoading = 'true';
+          const showError = () => { overlay.dataset.phase='error'; overlay.querySelector('[data-stage-error]').hidden=false; };
+          window.addEventListener('error', event => { if(event.target instanceof HTMLScriptElement && !document.getElementById('root')?.hasChildNodes()) showError(); }, true);
+          window.stageBootTimeout = setTimeout(showError,30000);
+          overlay.querySelector('[data-stage-retry]').onclick=()=>location.reload();
+          overlay.querySelector('[data-stage-continue]').onclick=()=>{
+            clearTimeout(window.stageBootTimeout);
+            const root=document.getElementById('root');
+            if(root&&!root.hasChildNodes()){
+              const content=document.getElementById('stage-static-content').content.cloneNode(true);
+              if(document.documentElement.lang==='vi'){content.querySelectorAll('[data-vi]').forEach(node=>{node.textContent=node.dataset.vi;});content.querySelector('nav').setAttribute('aria-label','CV và liên hệ');}
+              content.querySelector('[data-stage-static-retry]').onclick=()=>location.reload();
+              root.appendChild(content);root.inert=false;
+            }
+            overlay.hidden=true;delete document.documentElement.dataset.stageLoading;
+          };
+        }
+      })();
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-

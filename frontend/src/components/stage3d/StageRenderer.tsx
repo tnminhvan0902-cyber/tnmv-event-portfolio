@@ -1,3 +1,4 @@
+import {readiness} from './readiness.ts';
 import { useEffect, useMemo } from 'react';
 import * as THREE from 'three';
 import { useFrame, useThree } from '@react-three/fiber';
@@ -100,6 +101,7 @@ export function StageRenderer() {
     scene.background = background;
     camera.layers.mask = layers;
     gl.autoClear = autoClear;
+    if(cache.builds>0 && readiness.read().reached.includes('environment')) readiness.mark('frame');
     scene.userData.stageCache = { builds: cache.builds, width, height, colorAndDepth: true,transition:cue.active };
   }, 1);
   return null;

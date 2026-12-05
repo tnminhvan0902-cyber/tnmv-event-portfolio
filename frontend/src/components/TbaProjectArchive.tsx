@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import {useId, useRef, useState, type KeyboardEvent} from 'react';
 import './tbaProjectArchive.css';
 
@@ -69,8 +70,8 @@ export function TbaProjectArchive() {
         aria-controls={sheetId}
         onClick={() => setOpen(value => !value)}
       >
-        <span aria-hidden="true">⌁</span>
-        {open ? 'Close the Project Archive' : 'Open the Project Archive'}
+        <span aria-hidden="true">{t("⌁")}</span>
+        {t(open ? 'Close the Project Archive' : 'Open the Project Archive')}
       </button>
 
       <div className="tba-archive__folder">
@@ -82,14 +83,14 @@ export function TbaProjectArchive() {
           <div className="tba-archive__pocket">
             <div className="tba-archive__record" id={sheetId} inert={!open}>
               <div className="tba-archive__record-head">
-                <span>Archive / 2026</span>
-                <h3>Inside the Record.</h3>
+                <span>{t("Archive / 2026")}</span>
+                <h3>{t("Inside the Record.")}</h3>
               </div>
               <div className="tba-archive__record-body">
                 <div
                   className="tba-archive__tabs"
                   role="tablist"
-                  aria-label="Project workstreams"
+                  aria-label={t("Project workstreams")}
                   onKeyDown={handleTabKeys}
                 >
                   {projects.map(({name, workstreams}, index) => (
@@ -104,7 +105,7 @@ export function TbaProjectArchive() {
                       tabIndex={project === index ? 0 : -1}
                       onClick={() => setProject(index)}
                     >
-                      {name} · {workstreams.length}
+                      {t(name)}{t(" · ")}{t(workstreams.length)}
                     </button>
                   ))}
                 </div>
@@ -121,28 +122,26 @@ export function TbaProjectArchive() {
                       <ol className="tba-archive__ledger" role="list">
                         {workstreams.map((item, number) => (
                           <li key={item}>
-                            <span aria-hidden="true">{String(number + 1).padStart(2, '0')}</span>
-                            {item}
+                            <span aria-hidden="true">{t(String(number + 1).padStart(2, '0'))}</span>
+                            {t(item)}
                           </li>
                         ))}
                       </ol>
                     </div>
                   ))}
                 </div>
-                <p className="tba-archive__record-foot">
-                  Service-category register. No vendor contact details, contract amounts or approval statuses are published.
-                </p>
+                <p className="tba-archive__record-foot">{t("Service-category register. No vendor contact details, contract amounts or approval statuses are published.")}</p>
               </div>
             </div>
           </div>
         </div>
 
         <div className="tba-archive__flap" aria-hidden={open}>
-          <p className="tba-archive__cover-label">TBA / Administrative Records / 2026</p>
-          <p className="tba-archive__cover-title">Project<br />Records.</p>
+          <p className="tba-archive__cover-label">{t("TBA / Administrative Records / 2026")}</p>
+          <p className="tba-archive__cover-title">{t("Project")}<br />{t("Records.")}</p>
           <div className="tba-archive__cover-footer">
-            <span>Kim Oanh · Gemadept</span>
-            <span>22 Workstreams</span>
+            <span>{t("Kim Oanh · Gemadept")}</span>
+            <span>{t("22 Workstreams")}</span>
           </div>
         </div>
         <div className="tba-archive__edge" aria-hidden="true" />

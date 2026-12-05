@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import React, {useEffect, useRef, useState} from 'react';
 import type {PhotoSlotItem} from '../types.ts';
 import {EditorialMedia} from './Editorial.tsx';
@@ -33,13 +34,13 @@ export function NbdProjectGallery({id, label, photos}: {id: string; label: strin
         const current = photo.id === frames.current.id;
         return <div key={photo.id} className={`nbd-gallery-frame ${current ? 'nbd-gallery-current' : 'nbd-gallery-previous'}`} aria-hidden={!current} inert={!current}
           onAnimationEnd={event => {if (current && event.target === event.currentTarget) setFrames(old => ({...old, previous: null}));}}>
-          <img className="nbd-gallery-fill" src={photo.src} alt="" aria-hidden="true" loading="lazy"/>
+          <img className="nbd-gallery-fill" src={photo.src} alt={t("")} aria-hidden="true" loading="lazy"/>
           <EditorialMedia slot={photo}/>
         </div>;
       })}
     </div>
-    <p id={`${id}-caption`} className="nbd-gallery-caption" aria-live="polite" aria-atomic="true">{frames.current.caption || frames.current.label}</p>
-    <div className="nbd-selectors" role="group" aria-label={label} onKeyDown={event => {
+    <p id={`${id}-caption`} className="nbd-gallery-caption" aria-live="polite" aria-atomic="true">{t(frames.current.caption || frames.current.label)}</p>
+    <div className="nbd-selectors" role="group" aria-label={t(label)} onKeyDown={event => {
       const current = buttons.current.indexOf(event.target as HTMLButtonElement);
       const next = cyclicSelection(current, event.key === 'ArrowDown' ? 'ArrowRight' : event.key === 'ArrowUp' ? 'ArrowLeft' : event.key, photos.length);
       if (current < 0 || next === null) return;
@@ -47,7 +48,7 @@ export function NbdProjectGallery({id, label, photos}: {id: string; label: strin
     }}>
       {photos.map((photo, index) => <button ref={node => {buttons.current[index] = node;}} type="button" key={photo.id}
         aria-pressed={selected === index} aria-controls={id} onClick={() => setSelected(index)} onFocus={() => setSelected(index)}
-        onPointerEnter={event => {if (event.pointerType === 'mouse') setSelected(index);}}>{photo.label}</button>)}
+        onPointerEnter={event => {if (event.pointerType === 'mouse') setSelected(index);}}>{t(photo.label)}</button>)}
     </div>
   </div>;
 }

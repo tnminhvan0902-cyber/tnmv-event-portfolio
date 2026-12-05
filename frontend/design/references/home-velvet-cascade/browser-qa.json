@@ -1,0 +1,27 @@
+{
+  "reports": [
+    {
+      "width": 1440,
+      "performance": {
+        "frames": 119,
+        "median": 16.69999999999891,
+        "p95": 17
+      }
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "height": 1024,
+      "scrollHeight": 1024,
+      "canvas": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 844,
+      "scrollHeight": 844,
+      "canvas": true
+    }
+  ],
+  "errors": []
+}

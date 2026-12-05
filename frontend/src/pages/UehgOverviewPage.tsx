@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import React, {useEffect, useState} from 'react';
 import {CASE_STUDIES} from '../data/portfolioData.ts';
 import type {PhotoSlotItem} from '../types.ts';
@@ -62,13 +63,13 @@ export function UehgOverviewPage() {
       <NbdAtmosphere fixed src={`/media/uehg-overview/${sceneBackgrounds[background]}.webp`}/>
       <section id="uehg-stage" className="uehg-scene uehg-stage" aria-labelledby="uehg-title">
         <div className="uehg-scene-inner">
-          <a className="editorial-link" href={pageIdToHash('experience/main')}>← Back to Main Experience</a>
+          <a className="editorial-link" href={pageIdToHash('experience/main')}>{t("← Back to Main Experience")}</a>
           <div className="uehg-introduction">
             <header>
-              <p className="editorial-kicker">Main Experience · {study.period}</p>
-              <h1 id="uehg-title">UEH Guitar Club</h1>
-              <p className="uehg-role">{study.role}</p>
-              <p>Event planning, concerts and club productions.</p>
+              <p className="editorial-kicker">{t("Main Experience · ")}{t(study.period)}</p>
+              <h1 id="uehg-title">{t("UEH Guitar Club")}</h1>
+              <p className="uehg-role">{t(study.role)}</p>
+              <p>{t("Event planning, concerts and club productions.")}</p>
             </header>
             <div className="uehg-group-photo"><EditorialMedia slot={groupPhoto} priority/></div>
           </div>
@@ -77,12 +78,12 @@ export function UehgOverviewPage() {
 
       <section id="uehg-journey" className="uehg-scene uehg-journey" aria-labelledby="uehg-journey-title">
         <div className="uehg-scene-inner uehg-leadership-grid">
-          <div><h2 id="uehg-journey-title">My Leadership Journey</h2><p className="uehg-progression">{study.role}</p></div>
+          <div><h2 id="uehg-journey-title">{t("My Leadership Journey")}</h2><p className="uehg-progression">{t(study.role)}</p></div>
           <div className="uehg-leadership-copy">
-            <strong className="uehg-team-size">26 <small>Members Led</small></strong>
-            <p>{study.oneLineSummary}</p>
-            <ul aria-label="Leadership responsibilities">
-              <li>Planning</li><li>Task delegation</li><li>Progress monitoring</li><li>Coordination</li>
+            <strong className="uehg-team-size">{t("26 ")}<small>{t("Members Led")}</small></strong>
+            <p>{t(study.oneLineSummary)}</p>
+            <ul aria-label={t("Leadership responsibilities")}>
+              <li>{t("Planning")}</li><li>{t("Task delegation")}</li><li>{t("Progress monitoring")}</li><li>{t("Coordination")}</li>
             </ul>
           </div>
         </div>
@@ -90,22 +91,22 @@ export function UehgOverviewPage() {
 
       <section id="uehg-featured" className="uehg-scene uehg-featured" aria-labelledby="uehg-featured-title">
         <div className="uehg-scene-inner">
-          <h2 id="uehg-featured-title">Featured Projects</h2>
+          <h2 id="uehg-featured-title">{t("Featured Projects")}</h2>
           <div className="uehg-projects">
             <a className="uehg-project uehg-project-open uehg-project-nbd" href={pageIdToHash('experience/uehg/nbd-2026')}>
-              <img src="/media/nbd2026/stage-title.webp" alt="Ngược Dòng identity on the Nơi Bắt Đầu stage" width={1920} height={1279} loading="lazy" decoding="async"/>
+              <img src="/media/nbd2026/stage-title.webp" alt={t("Ngược Dòng identity on the Nơi Bắt Đầu stage")} width={1920} height={1279} loading="lazy" decoding="async"/>
               <div className="uehg-project-copy">
-                <h3>Nơi Bắt Đầu 2026</h3>
-                <p>Ngược Dòng</p>
-                <span className="uehg-project-link">Explore Case Study <span aria-hidden="true">↗</span></span>
+                <h3>{t("Nơi Bắt Đầu 2026")}</h3>
+                <p>{t("Ngược Dòng")}</p>
+                <span className="uehg-project-link">{t("Explore Case Study ")}<span aria-hidden="true">{t("↗")}</span></span>
               </div>
             </a>
             <a className="uehg-project uehg-project-open uehg-project-httyt" href={pageIdToHash('experience/uehg/httyt-2026')}>
-              <img src="/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp" alt="HTTYT stage with Mộng Rạp Ký artwork" width={1200} height={800} loading="lazy" decoding="async"/>
+              <img src="/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp" alt={t("HTTYT stage with Mộng Rạp Ký artwork")} width={1200} height={800} loading="lazy" decoding="async"/>
               <div className="uehg-project-copy">
-                <h3>Hành Trình Trao Yêu Thương 2026</h3>
-                <p>Mộng Rạp Ký</p>
-                <span className="uehg-project-link">Explore Case Study <span aria-hidden="true">↗</span></span>
+                <h3>{t("Hành Trình Trao Yêu Thương 2026")}</h3>
+                <p>{t("Mộng Rạp Ký")}</p>
+                <span className="uehg-project-link">{t("Explore Case Study ")}<span aria-hidden="true">{t("↗")}</span></span>
               </div>
             </a>
           </div>

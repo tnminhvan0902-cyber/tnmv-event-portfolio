@@ -1,0 +1,69 @@
+.language-switch {
+  display:inline-flex;
+  padding:3px;
+  gap:2px;
+  border:1px solid #c6a57455;
+  border-radius:999px;
+  background:#151115ba;
+  box-shadow:0 3px 12px #0003;
+  flex-shrink:0
+}
+.language-switch button {
+  min-width:36px;
+  min-height:34px;
+  padding:5px 8px;
+  border:1px solid transparent;
+  border-radius:999px;
+  color:#e9dfd0;
+  font:500 11px 'Be Vietnam Pro',sans-serif;
+  background:transparent;
+  cursor:pointer;
+  transition:background-color 200ms,color 200ms
+}
+.language-switch button[aria-pressed=true] {
+  background:#eee1cc;
+  color:#292320;
+  box-shadow:0 2px 5px #0003
+}
+.language-switch button:hover {
+  border-color:#c6a57499
+}
+.language-switch button:focus-visible {
+  outline:2px solid #e1c7a2;
+  outline-offset:3px
+}
+html[lang=vi] .home-theatre__role {
+  letter-spacing:.06em
+}
+html[lang=vi] .home-theatre__intro {
+  max-width:58ch
+}
+html[lang=vi] .experience-collection-nav a {
+  white-space:normal;
+  text-wrap:balance
+}
+@media(max-width:480px) {
+  .theatre-header>.mx-auto {
+    gap:8px;
+    padding-inline:14px
+  }
+  .theatre-header>.mx-auto>a span {
+    font-size:10px;
+    letter-spacing:.07em
+  }
+  .theatre-header>.mx-auto>div:last-child {
+    gap:8px
+  }
+  .language-switch button {
+    min-width:30px;
+    padding-inline:5px
+  }
+  .language-switch {
+    padding:2px
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .language-switch button {
+    transition:none
+  }
+}

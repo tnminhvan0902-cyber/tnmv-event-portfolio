@@ -1,3 +1,4 @@
+import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
 import React, {useEffect, useRef, useState} from 'react';
 import {NBD_EVIDENCE} from '../data/nbd2026Evidence.ts';
 import {cyclicSelection} from '../httyt2026Interactions.ts';
@@ -42,7 +43,7 @@ export function EvidenceViewer() {
   }, [inspect]);
 
   return <div className="nbd-evidence nbd-production-evidence">
-    <div className="nbd-evidence-head"><div className="nbd-selectors" role="tablist" aria-label="Production planning evidence" onKeyDown={event => {
+    <div className="nbd-evidence-head"><div className="nbd-selectors" role="tablist" aria-label={t("Production planning evidence")} onKeyDown={event => {
       const current = tabs.current.indexOf(event.target as HTMLButtonElement);
       if (current < 0) return;
       const next = cyclicSelection(current, event.key === 'ArrowDown' ? 'ArrowRight' : event.key === 'ArrowUp' ? 'ArrowLeft' : event.key, NBD_EVIDENCE.length);
@@ -50,17 +51,17 @@ export function EvidenceViewer() {
       event.preventDefault(); setSelected(next); tabs.current[next]?.focus({preventScroll: true});
     }}>{NBD_EVIDENCE.map((evidence, index) => <button ref={node => {tabs.current[index] = node;}} type="button" key={evidence.id}
       id={`nbd-evidence-tab-${evidence.id}`} role="tab" aria-selected={selected === index} tabIndex={selected === index ? 0 : -1}
-      aria-controls="nbd-evidence-panel" onFocus={() => setSelected(index)} onClick={() => setSelected(index)}>{evidence.tab}</button>)}</div></div>
+      aria-controls="nbd-evidence-panel" onFocus={() => setSelected(index)} onClick={() => setSelected(index)}>{t(evidence.tab)}</button>)}</div></div>
     <div id="nbd-evidence-panel" role="tabpanel" tabIndex={0} aria-labelledby={`nbd-evidence-tab-${item.id}`} className="nbd-evidence-panel nbd-document-panel">
-      <figure className="nbd-document-preview"><button type="button" aria-label={`Inspect Full Document: ${item.title}`} onClick={event => open(event.currentTarget)}>
-        <img src={item.preview.src} alt={item.preview.alt} width={item.preview.width} height={item.preview.height} loading="lazy" decoding="async"/>
-      </button><figcaption>Full supplied screenshot · {item.pages.length === 1 ? item.context : `${item.pages.length} segments in one document`}</figcaption></figure>
-      <div className="nbd-document-explanation"><p className="nbd-document-attribution">{item.attribution}</p><h3>{item.title}</h3>
-        <dl><div><dt>What It Shows</dt><dd>{item.description}</dd></div>
-          <div><dt>What It Demonstrates</dt><dd><ul>{item.demonstrates.map(skill => <li key={skill}>{skill}</li>)}</ul></dd></div>
-          <div><dt>My Involvement</dt><dd>{item.involvement}</dd></div></dl>
-        <button className="nbd-explore" type="button" onClick={event => open(event.currentTarget)}>Inspect Full Document <span aria-hidden="true">↗</span></button>
-      </div><p className="nbd-document-caveat">{item.caveat}</p>
+      <figure className="nbd-document-preview"><button type="button" aria-label={tf("Inspect Full Document: {0}", [item.title])} onClick={event => open(event.currentTarget)}>
+        <img src={item.preview.src} alt={t(item.preview.alt)} width={item.preview.width} height={item.preview.height} loading="lazy" decoding="async"/>
+      </button><figcaption>{t("Full supplied screenshot · ")}{t(item.pages.length === 1 ? item.context : `${item.pages.length} segments in one document`)}</figcaption></figure>
+      <div className="nbd-document-explanation"><p className="nbd-document-attribution">{t(item.attribution)}</p><h3>{t(item.title)}</h3>
+        <dl><div><dt>{t("What It Shows")}</dt><dd>{t(item.description)}</dd></div>
+          <div><dt>{t("What It Demonstrates")}</dt><dd><ul>{item.demonstrates.map(skill => <li key={skill}>{t(skill)}</li>)}</ul></dd></div>
+          <div><dt>{t("My Involvement")}</dt><dd>{t(item.involvement)}</dd></div></dl>
+        <button className="nbd-explore" type="button" onClick={event => open(event.currentTarget)}>{t("Inspect Full Document ")}<span aria-hidden="true">{t("↗")}</span></button>
+      </div><p className="nbd-document-caveat">{t(item.caveat)}</p>
     </div>
     {inspect && <dialog ref={dialog} className="nbd-evidence-dialog" aria-labelledby="nbd-inspect-title" aria-describedby="nbd-inspect-note"
       onClose={() => setInspect(false)} onCancel={event => {event.preventDefault(); dialog.current?.close();}}
@@ -75,22 +76,22 @@ export function EvidenceViewer() {
           if (next !== null) {event.preventDefault(); changePage(next);}
         }
       }}>
-      <header><div><p className="nbd-eyebrow">Full available document · {page.label}</p><h3 id="nbd-inspect-title">{item.title}</h3></div>
-        <button ref={close} type="button" onClick={() => dialog.current?.close()}>Close document</button></header>
+      <header><div><p className="nbd-eyebrow">{t("Full available document · ")}{t(page.label)}</p><h3 id="nbd-inspect-title">{t(item.title)}</h3></div>
+        <button ref={close} type="button" onClick={() => dialog.current?.close()}>{t("Close document")}</button></header>
       <div className="nbd-inspect-toolbar">
-        {item.pages.length > 1 && <nav className="nbd-document-pages" aria-label="Document segments">
-          <button type="button" onClick={() => changePage((segment + item.pages.length - 1) % item.pages.length)}>Previous segment</button>
-          <span aria-live="polite">{segment + 1} / {item.pages.length}</span>
-          <button type="button" onClick={() => changePage((segment + 1) % item.pages.length)}>Next segment</button>
+        {item.pages.length > 1 && <nav className="nbd-document-pages" aria-label={t("Document segments")}>
+          <button type="button" onClick={() => changePage((segment + item.pages.length - 1) % item.pages.length)}>{t("Previous segment")}</button>
+          <span aria-live="polite">{t(segment + 1)}{t(" / ")}{t(item.pages.length)}</span>
+          <button type="button" onClick={() => changePage((segment + 1) % item.pages.length)}>{t("Next segment")}</button>
         </nav>}
-        <div className="nbd-inspect-controls" role="group" aria-label="Document zoom">
-          <button type="button" disabled={zoom <= 1} onClick={() => scale(zoom - .5)}>Zoom out</button>
-          <output aria-live="polite">{Math.round(zoom * 100)}% of fit</output>
-          <button type="button" disabled={zoom >= 8} onClick={() => scale(zoom + .5)}>Zoom in</button>
-          <button type="button" onClick={reset}>Reset / Fit</button>
+        <div className="nbd-inspect-controls" role="group" aria-label={t("Document zoom")}>
+          <button type="button" disabled={zoom <= 1} onClick={() => scale(zoom - .5)}>{t("Zoom out")}</button>
+          <output aria-live="polite">{t(Math.round(zoom * 100))}{t("% of fit")}</output>
+          <button type="button" disabled={zoom >= 8} onClick={() => scale(zoom + .5)}>{t("Zoom in")}</button>
+          <button type="button" onClick={reset}>{t("Reset / Fit")}</button>
         </div>
       </div>
-      <div ref={viewport} className="nbd-inspect-viewport" tabIndex={0} role="region" aria-label="Document image; drag to pan, pinch or use zoom controls"
+      <div ref={viewport} className="nbd-inspect-viewport" tabIndex={0} role="region" aria-label={t("Document image; drag to pan, pinch or use zoom controls")}
         onPointerDown={event => {
           if (event.button !== 0) return;
           event.currentTarget.setPointerCapture(event.pointerId);
@@ -107,9 +108,9 @@ export function EvidenceViewer() {
         }} onPointerUp={event => {pointers.current.delete(event.pointerId); drag.current = null; pinch.current = null;}}
         onPointerCancel={() => {pointers.current.clear(); drag.current = null; pinch.current = null;}}>
         <div className="nbd-inspect-surface" style={{width: Math.max(size.width, width), height: Math.max(size.height, height)}}>
-          <img src={page.src} alt={page.alt} width={page.width} height={page.height} draggable={false} style={{width, height}}/>
+          <img src={page.src} alt={t(page.alt)} width={page.width} height={page.height} draggable={false} style={{width, height}}/>
         </div>
-      </div><p id="nbd-inspect-note">{item.caveat}</p>
+      </div><p id="nbd-inspect-note">{t(item.caveat)}</p>
     </dialog>}
   </div>;
 }

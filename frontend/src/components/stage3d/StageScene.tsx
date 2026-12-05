@@ -1,3 +1,4 @@
+import {readiness} from './readiness.ts';
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import React, { useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import * as THREE from 'three';
@@ -44,6 +45,7 @@ function StudioEnvironment({ onReady }: { onReady: (texture: THREE.Texture) => v
     scene.environment = environment.texture;
     scene.environmentIntensity = 0.1;
     onReady(environment.texture);
+    readiness.mark('environment');
     cards.forEach(mesh => { mesh.geometry.dispose(); (mesh.material as THREE.Material).dispose(); });
     generator.dispose();
     invalidate();

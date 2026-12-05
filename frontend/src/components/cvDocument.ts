@@ -1,6 +1,6 @@
-/** Owner-approved PDF must be placed at frontend/public/documents/minh-van-cv.pdf. */
-export const CV_DOCUMENT_URL='/documents/minh-van-cv.pdf';
-export const CV_DOWNLOAD_NAME='minh-van-cv.pdf';
+/** Official owner-supplied bilingual CV PDFs; original bytes are preserved. */
+export const CV_DOCUMENT_URL='/documents/minh-van-cv-en.pdf';
+export const CV_DOWNLOAD_NAME='minh-van-cv-en.pdf';
 export async function probeCvDocument(fetcher:typeof fetch=fetch,signal?:AbortSignal):Promise<boolean>{
  try{
   const head=await fetcher(CV_DOCUMENT_URL,{method:'HEAD',cache:'no-store',signal});
@@ -12,3 +12,8 @@ export async function probeCvDocument(fetcher:typeof fetch=fetch,signal?:AbortSi
   return prefix==='%PDF-';
  }catch{return false;}
 }
+
+export const CV_DOCUMENTS = [
+ {language:'en',url:CV_DOCUMENT_URL,label:'View CV (English)',accessibleLabel:'Open English CV PDF in a new tab'},
+ {language:'vi',url:'/documents/minh-van-cv-vi.pdf',label:'Vietnamese CV',accessibleLabel:'Open Vietnamese CV PDF in a new tab'},
+] as const;

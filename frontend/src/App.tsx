@@ -1,3 +1,4 @@
+import { translateText as t } from "./i18n/translate.ts";
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -20,7 +21,10 @@ import { Httyt2026Page } from './pages/Httyt2026Page.tsx';
 import { Choo2026Page } from './pages/Choo2026Page.tsx';
 import { TbaCaseStudyPage } from './pages/TbaCaseStudyPage.tsx';
 
+import {useLanguage} from './i18n/LanguageProvider.tsx';
+import {LoadingGate} from './components/stage3d/LoadingGate.tsx';
 export default function App() {
+  const {language}=useLanguage();
   const [route,setRoute]=useState(()=>resolveHashRoute(typeof window==='undefined'?'':window.location.hash));
   const currentPage=route.pageId;
   const mainRef=useRef<HTMLElement>(null);
@@ -40,16 +44,18 @@ export default function App() {
   }, []);
 
   useEffect(()=>{
+    const routeChanged=previousRoute.current!==route.hash;
     const changed=previousRoute.current!==null&&previousRoute.current!==route.hash;
     previousRoute.current=route.hash;
-    document.title=`${currentPage==='experience/choo'?'CHOO × PEPSI 2026 — Behind the Experience':currentPage==='experience/uehg/httyt-2026'?'HTTYT 2026 — Mộng Rạp Ký':currentPage==='experience/uehg/nbd-2026'?'Nơi Bắt Đầu 2026 — Ngược Dòng':currentPage==='home'?'Home':currentPage.startsWith('experience')?'Experience':currentPage==='about'?'About':'Contact'} — Trần Như Minh Vân`;
+    document.title=`${currentPage==='experience/choo'?'CHOO × PEPSI 2026 — '+t('Behind the Experience'):currentPage==='experience/uehg/httyt-2026'?'HTTYT 2026 — Mộng Rạp Ký':currentPage==='experience/uehg/nbd-2026'?'Nơi Bắt Đầu 2026 — Ngược Dòng':currentPage==='home'?t('Home'):currentPage.startsWith('experience')?t('Experience'):currentPage==='about'?t('About'):t('Contact')} — Trần Như Minh Vân`;
     const frame=requestAnimationFrame(()=>{
       const target=route.projectId?document.getElementById(route.projectId):null;
-      if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:'instant'});}
+      if(target&&routeChanged){target.focus({preventScroll:true});target.scrollIntoView({block:'start',behavior:'instant'});}
       else if(changed){mainRef.current?.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'});}
+      window.dispatchEvent(new Event('stage-content-change'));
     });
     return ()=>cancelAnimationFrame(frame);
-  },[route.hash,currentPage,route.projectId]);
+  },[route.hash,currentPage,route.projectId,language]);
 
   // Programmatic navigation handler
   const handleNavigate = (pageId: PageId) => {
@@ -61,11 +67,11 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen flex flex-col bg-[#111317] text-[#F5F1EA]">
-      <a className="skip-link" href="#main-content" onClick={event=>{event.preventDefault();mainRef.current?.focus();}}>Skip to content</a>
+      <a className="skip-link" href="#main-content" onClick={event=>{event.preventDefault();mainRef.current?.focus();}}>{t("Skip to content")}</a>
       {/* Shared Background Layer (Prepared for 3D stage in Phase 2) */}
       <BackgroundLayer currentPage={currentPage} />
 
-      <SharedStage page={currentPage} />
+      <LoadingGate home={currentPage==='home'} /><SharedStage page={currentPage} />
 
       {/* Persistent Top Navigation Bar */}
       <Navbar currentPage={currentPage} onNavigate={handleNavigate} />

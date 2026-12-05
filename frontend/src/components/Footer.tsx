@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -18,14 +19,12 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-[#B69B78]/10">
           <div>
             <span className="font-serif text-xl tracking-[0.15em] text-[#F5F1EA] uppercase block">
-              {CANDIDATE_PROFILE.name}
+              {t(CANDIDATE_PROFILE.name)}
             </span>
             <span className="mt-1 block text-xs tracking-wider text-[#B69B78] uppercase">
-              {CANDIDATE_PROFILE.roleTitle}
+              {t(CANDIDATE_PROFILE.roleTitle)}
             </span>
-            <p className="mt-2 text-xs text-[#8E8A82] max-w-md leading-relaxed">
-              Third-year Event &amp; Leisure Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.
-            </p>
+            <p className="mt-2 text-xs text-[#8E8A82] max-w-md leading-relaxed">{t("Third-year Event & Leisure Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.")}</p>
           </div>
 
           <div className="flex flex-wrap gap-6 text-xs uppercase tracking-widest text-[#F5F1EA]/80">
@@ -33,38 +32,28 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               type="button"
               onClick={() => onNavigate('home')}
               className="hover:text-[#B69B78] transition-colors"
-            >
-              Home
-            </button>
+            >{t("Home")}</button>
             <button
               type="button"
               onClick={() => onNavigate('experience')}
               className="hover:text-[#B69B78] transition-colors"
-            >
-              Experience
-            </button>
+            >{t("Experience")}</button>
             <button
               type="button"
               onClick={() => onNavigate('about')}
               className="hover:text-[#B69B78] transition-colors"
-            >
-              About
-            </button>
+            >{t("About")}</button>
             <button
               type="button"
               onClick={() => onNavigate('contact')}
               className="hover:text-[#B69B78] transition-colors"
-            >
-              Contact
-            </button>
+            >{t("Contact")}</button>
           </div>
         </div>
 
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8E8A82]">
-          <p>© {new Date().getFullYear()} {CANDIDATE_PROFILE.name}. All Rights Reserved.</p>
-          <p className="text-center sm:text-right">
-            Designed for Event Planning &amp; Project Coordination Internships · Phase 1 Foundation
-          </p>
+          <p>{t("© ")}{t(new Date().getFullYear())} {t(CANDIDATE_PROFILE.name)}{t(". All Rights Reserved.")}</p>
+          <p className="text-center sm:text-right">{t("Designed for Event Planning & Project Coordination Internships · Phase 1 Foundation")}</p>
         </div>
       </div>
     </footer>

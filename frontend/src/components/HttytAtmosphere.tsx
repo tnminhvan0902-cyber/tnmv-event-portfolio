@@ -1,3 +1,4 @@
+import { translateText as t } from "../i18n/translate.ts";
 import React, {useEffect, useState} from 'react';
 
 type Scene = {src: string; tone: 'stage' | 'amber' | 'community'; focal: string; mobileFocal: string};
@@ -22,7 +23,7 @@ export function HttytAtmosphere({scene}: {scene: Scene}) {
     {[layers.previous, layers.current].filter((item): item is Scene => !!item).map(item => <div key={item.src}
       className={`httyt-environment-layer${item === layers.current ? ' httyt-environment-current' : ''}`} data-tone={item.tone}
       style={{'--scene-focal': item.focal, '--scene-mobile-focal': item.mobileFocal} as React.CSSProperties}>
-      <img src={item.src} alt=""/>
+      <img src={item.src} alt={t("")}/>
     </div>)}
   </div>;
 }

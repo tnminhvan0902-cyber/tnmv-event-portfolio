@@ -85,14 +85,14 @@ export function OuterChandelier({ layout, environment, lowPower = false }: { lay
       </instancedMesh>
       <instancedMesh name="static-crystal-rods" ref={crystals} args={[undefined, undefined, strands.length * 3]}>
         <cylinderGeometry args={[0.012, 0.018, 1, 5]} />
-        <meshPhysicalMaterial color="#fff8ea" metalness={0} roughness={0.075} transmission={layout.compact ? 0 : 0.5} thickness={0.085} clearcoat={1} clearcoatRoughness={0.06} ior={1.52} reflectivity={1} envMap={environment} envMapIntensity={2.1} />
+        <meshPhysicalMaterial color="#fff8ea" metalness={0} roughness={0.075} transmission={layout.compact ? 0 : 0.5} thickness={0.085} clearcoat={1} clearcoatRoughness={0.06} ior={1.52} reflectivity={1} envMap={environment} envMapIntensity={2.5} />
       </instancedMesh>
       <instancedMesh name="crystal-drops" ref={drops} args={[undefined, undefined, strands.length]}>
         <icosahedronGeometry args={[0.027, 0]} />
-        <meshPhysicalMaterial color="#fff4df" metalness={0.04} roughness={0.075} clearcoat={1} envMap={environment} envMapIntensity={2.3} emissive="#b67a30" emissiveIntensity={0.02} />
+        <meshPhysicalMaterial color="#fff4df" metalness={0.04} roughness={0.075} clearcoat={1} envMap={environment} envMapIntensity={2.65} emissive="#b67a30" emissiveIntensity={0.055} />
       </instancedMesh>
       <instancedMesh name="static-crystal-highlights" ref={glints} args={[glintGeometry, undefined, highlights.length]}>
-        <meshStandardMaterial color="#fff2d2" emissive="#ffdc9d" emissiveIntensity={0.75} />
+        <meshStandardMaterial color="#fff2d2" emissive="#ffdc9d" emissiveIntensity={0.95} />
       </instancedMesh>
       <CrystalLightField strands={strands} compact={layout.compact} lowPower={lowPower} />
     </group>

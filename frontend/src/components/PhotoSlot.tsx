@@ -1,3 +1,4 @@
+import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -47,7 +48,7 @@ export const PhotoSlot: React.FC<PhotoSlotProps> = ({ slot, className = '' }) =>
           <>
             <img
               src={imageSrc}
-              alt={slot.label}
+              alt={t(slot.label)}
               className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               referrerPolicy="no-referrer"
             />
@@ -57,10 +58,10 @@ export const PhotoSlot: React.FC<PhotoSlotProps> = ({ slot, className = '' }) =>
                 type="button"
                 onClick={() => setIsLightboxOpen(true)}
                 className="flex items-center gap-2 rounded-lg border border-[#B69B78]/40 bg-[#111317]/90 px-3.5 py-2 text-xs font-medium text-[#F5F1EA] shadow-lg backdrop-blur-md transition-colors hover:border-[#B69B78] hover:text-[#B69B78]"
-                aria-label={`View larger photo of ${slot.label}`}
+                aria-label={tf("View larger photo of {0}", [slot.label])}
               >
                 <Maximize2 className="h-3.5 w-3.5" />
-                <span>View Full Size</span>
+                <span>{t("View Full Size")}</span>
               </button>
             </div>
           </>
@@ -79,33 +80,33 @@ export const PhotoSlot: React.FC<PhotoSlotProps> = ({ slot, className = '' }) =>
               </div>
 
               <span className="font-serif text-sm tracking-wide text-[#F5F1EA] font-medium">
-                {slot.label}
+                {t(slot.label)}
               </span>
 
               <div className="mt-1.5 flex items-center gap-2 text-[11px] text-[#B69B78]/80 font-mono">
-                <span>{slot.aspectRatio} format</span>
+                <span>{t(slot.aspectRatio)}{t(" format")}</span>
                 {slot.dimensionsHint && (
                   <>
-                    <span aria-hidden="true">·</span>
-                    <span>{slot.dimensionsHint}</span>
+                    <span aria-hidden="true">{t("·")}</span>
+                    <span>{t(slot.dimensionsHint)}</span>
                   </>
                 )}
               </div>
 
               <p className="mt-2 text-xs text-[#8E8A82] leading-relaxed line-clamp-2 px-2">
-                {slot.caption || 'Photo slot reserved for candidate archival imagery.'}
+                {t(slot.caption || 'Photo slot reserved for candidate archival imagery.')}
               </p>
 
               {/* Upload tester affordance */}
               <label className="mt-3.5 inline-flex cursor-pointer items-center gap-1.5 rounded border border-[#B69B78]/25 bg-[#111317]/60 px-2.5 py-1 text-[11px] text-[#B69B78] transition-colors hover:border-[#B69B78] hover:bg-[#B69B78]/10">
                 <UploadCloud className="h-3 w-3" />
-                <span>Select image to preview</span>
+                <span>{t("Select image to preview")}</span>
                 <input
                   type="file"
                   accept="image/*"
                   onChange={handleFileChange}
                   className="sr-only"
-                  aria-label={`Upload image for ${slot.label}`}
+                  aria-label={tf("Upload image for {0}", [slot.label])}
                 />
               </label>
             </div>
@@ -116,9 +117,9 @@ export const PhotoSlot: React.FC<PhotoSlotProps> = ({ slot, className = '' }) =>
       {/* Caption strip below */}
       {slot.caption && (
         <div className="mt-2.5 flex items-start justify-between gap-2 px-1 text-xs text-[#8E8A82]">
-          <span className="leading-snug">{slot.caption}</span>
+          <span className="leading-snug">{t(slot.caption)}</span>
           <span className="shrink-0 font-mono text-[10px] text-[#B69B78]/70 uppercase tracking-widest">
-            {slot.aspectRatio}
+            {t(slot.aspectRatio)}
           </span>
         </div>
       )}
@@ -129,26 +130,26 @@ export const PhotoSlot: React.FC<PhotoSlotProps> = ({ slot, className = '' }) =>
           className="fixed inset-0 z-50 flex items-center justify-center bg-[#111317]/95 p-4 backdrop-blur-md"
           role="dialog"
           aria-modal="true"
-          aria-label={slot.label}
+          aria-label={t(slot.label)}
         >
           <div className="relative max-h-[90vh] max-w-5xl overflow-hidden rounded-xl border border-[#B69B78]/30 bg-[#161920] shadow-2xl">
             <button
               type="button"
               onClick={() => setIsLightboxOpen(false)}
               className="absolute top-4 right-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-[#111317]/80 text-[#F5F1EA] transition-colors hover:text-[#B69B78]"
-              aria-label="Close photo preview"
+              aria-label={t("Close photo preview")}
             >
               <X className="h-5 w-5" />
             </button>
             <img
               src={imageSrc}
-              alt={slot.label}
+              alt={t(slot.label)}
               className="max-h-[80vh] w-auto object-contain"
             />
             <div className="border-t border-[#B69B78]/20 bg-[#111317] p-4 text-left">
-              <h4 className="font-serif text-lg text-[#F5F1EA]">{slot.label}</h4>
+              <h4 className="font-serif text-lg text-[#F5F1EA]">{t(slot.label)}</h4>
               {slot.caption && (
-                <p className="mt-1 text-xs text-[#8E8A82]">{slot.caption}</p>
+                <p className="mt-1 text-xs text-[#8E8A82]">{t(slot.caption)}</p>
               )}
             </div>
           </div>

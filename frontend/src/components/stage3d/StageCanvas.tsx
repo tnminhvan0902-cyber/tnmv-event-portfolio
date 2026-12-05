@@ -1,3 +1,4 @@
+import {readiness} from './readiness.ts';
 /** @license SPDX-License-Identifier: Apache-2.0 */
 import React, { useEffect, useState } from 'react';
 import { Canvas, useThree } from '@react-three/fiber';
@@ -12,6 +13,7 @@ function StageFallback() {
 class StageErrorBoundary extends React.Component<{ children: React.ReactNode }, { failed: boolean }> {
   state = { failed: false };
   static getDerivedStateFromError() { return { failed: true }; }
+  componentDidCatch() { readiness.fail(); }
   render() { return this.state.failed ? <StageFallback /> : this.props.children; }
 }
 
@@ -22,7 +24,7 @@ function CanvasLifecycle({ onContextChange }: { onContextChange: (lost: boolean)
     const lost = (event: Event) => {
       event.preventDefault();
       // An interrupted intro must never keep the independent HTML hidden.
-      finishOpening();
+      readiness.fail();finishOpening();
       // Release renderer registrations while the old context is lost. Otherwise
       // Three's old dispose listeners survive restoration and try to delete
       // obsolete GPU handles when the user later leaves Home. CPU data stays
@@ -57,13 +59,15 @@ function CanvasLifecycle({ onContextChange }: { onContextChange: (lost: boolean)
 
 export function StageCanvas({ heroElementId = 'hero-3d-stage', className = '', active=true, cue='home' }: { heroElementId?: string; className?: string; active?:boolean; cue?:string }) {
   const [capability, setCapability] = useState<{ supported: boolean; software: boolean } | null>(null);
+  const [reducedEffects,setReducedEffects] = useState(false);
+  useEffect(()=>{const reduce=()=>setReducedEffects(true);window.addEventListener('stage-effects-reduced',reduce);return()=>window.removeEventListener('stage-effects-reduced',reduce);},[]);
   const [contextLost, setContextLost] = useState(false);
   const [visible, setVisible] = useState(true);
 
   useEffect(() => {
     const probe = document.createElement('canvas');
     const gl = probe.getContext('webgl2');
-    if (!gl) { setCapability({ supported: false, software: false });finishOpening(); return; }
+    if (!gl) { setCapability({ supported: false, software: false });readiness.fail();finishOpening(); return; }
     const extension = gl.getExtension('WEBGL_debug_renderer_info');
     const renderer = String(gl.getParameter(extension ? extension.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
     setCapability({ supported: true, software: /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(renderer) });
@@ -82,7 +86,7 @@ export function StageCanvas({ heroElementId = 'hero-3d-stage', className = '', a
 
   return (
     <div data-testid="stage-3d-container" data-context-lost={contextLost} className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`} aria-hidden="true">
-      {!capability?.supported ? <StageFallback /> : <StageErrorBoundary>
+      {!capability?.supported || reducedEffects ? <StageFallback /> : <StageErrorBoundary>
         <div className="absolute inset-0" style={{ visibility: contextLost ? 'hidden' : 'visible' }}>
           <Canvas
             frameloop={visible && active ? 'demand' : 'never'}

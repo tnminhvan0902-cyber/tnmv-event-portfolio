@@ -1,34 +1,81 @@
-import {useEffect} from 'react';
-import {useFrame,useThree} from '@react-three/fiber';
+﻿import {useEffect} from 'react';
+import {useFrame, useThree} from '@react-three/fiber';
 import * as THREE from 'three';
-import {living,finishOpening} from './livingStage.ts';
-export function StageInteraction(){
- const {scene,camera,gl,invalidate}=useThree();
- useEffect(()=>{
-  scene.traverse(o=>{if(o instanceof THREE.Light)o.layers.enableAll();});
-  const ray=new THREE.Raycaster();ray.layers.set(2);let dragging=false,lastX=0,pointerId=-1;
-  const allowed=(e:PointerEvent)=>living.home&&!living.reduced&&!living.pending&&!(e.target as Element)?.closest('button,a,input,nav');
-  const move=(e:PointerEvent)=>{
-   if(!allowed(e)){living.ringTarget=0;living.pointer.x=2;living.pointer.y=2;return;}const r=gl.domElement.getBoundingClientRect();const x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
-   living.pointer.x=x;living.pointer.y=1-y;
-   living.ringTarget=y>.08&&y<.29&&x>.12&&x<.88?1:0;
-   if(dragging){living.drag.target=THREE.MathUtils.clamp((e.clientX-lastX)/r.width*8,-.8,.8);invalidate();}
-  };
-  const down=(e:PointerEvent)=>{
-   move(e);if(!allowed(e))return;
-   const r=gl.domElement.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-r.left)/r.width*2-1,1-(e.clientY-r.top)/r.height*2),camera);
-   const curtains=scene.getObjectByName('oxblood-side-curtains');if(!curtains)return;
-   const hit=ray.intersectObjects(curtains.children,false)[0];if(!hit)return;
-   const point=hit.object.worldToLocal(hit.point.clone());living.drag.x=point.x;living.drag.y=point.y;living.drag.side=hit.object.userData.side==='left'?-1:1;
-   dragging=true;lastX=e.clientX;pointerId=e.pointerId;invalidate();
-  };
-  const end=()=>{dragging=false;pointerId=-1;living.drag.target=0;living.ringTarget=0;living.pointer.x=2;living.pointer.y=2;invalidate();};
-  const cancel=()=>{end();if(document.hidden)finishOpening();};
-  const up=(e:PointerEvent)=>{if(pointerId===e.pointerId||e.pointerType==='touch')end();};
-  const touchMove=(e:TouchEvent)=>{if(dragging&&e.cancelable)e.preventDefault();};
-  window.addEventListener('touchmove',touchMove,{passive:false});window.addEventListener('pointermove',move);window.addEventListener('pointerdown',down);window.addEventListener('pointerup',up);window.addEventListener('pointercancel',end);window.addEventListener('blur',end);document.addEventListener('visibilitychange',cancel);
-  return()=>{end();window.removeEventListener('touchmove',touchMove);window.removeEventListener('pointermove',move);window.removeEventListener('pointerdown',down);window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',end);window.removeEventListener('blur',end);document.removeEventListener('visibilitychange',cancel);};
- },[scene,camera,gl,invalidate]);
- useFrame((_,dt)=>{living.drag.amount=THREE.MathUtils.damp(living.drag.amount,living.home&&!living.reduced?living.drag.target:0,9,Math.min(dt,.05));living.ring=THREE.MathUtils.damp(living.ring,living.home&&!living.reduced?living.ringTarget:0,5,Math.min(dt,.05));if(Math.abs(living.drag.amount)>.001||living.ring>.001)invalidate();});
- return null;
+import {living, finishOpening} from './livingStage.ts';
+
+export function StageInteraction() {
+  const {scene, camera, gl, invalidate} = useThree();
+  useEffect(() => {
+    scene.traverse(object => { if (object instanceof THREE.Light) object.layers.enableAll(); });
+    const ray = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    const hit = new THREE.Vector3();
+    const curtainPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), .9);
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+    const allowed = (event: PointerEvent) => living.home && !reduced.matches && !living.reduced && !living.pending && living.open === 1 && !(event.target as Element)?.closest('button,a,input,nav');
+    const clear = () => {
+      living.drag.target = 0;
+      living.ringTarget = 0;
+      living.pointer.x = 2;
+      living.pointer.y = 2;
+      invalidate();
+    };
+    const move = (event: PointerEvent) => {
+      if (!allowed(event)) { clear(); return; }
+      const rect = gl.domElement.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width;
+      const y = (event.clientY - rect.top) / rect.height;
+      living.pointer.x = x;
+      living.pointer.y = 1 - y;
+      living.ringTarget = y > .07 && y < .34 && x > .13 && x < .87 ? 1 : 0;
+      if (living.ringTarget) living.burstAt = performance.now();
+      const side = x < .20 || (y < .27 && x < .31) ? -1 : x > .80 || (y < .27 && x > .69) ? 1 : 0;
+      living.drag.target = side ? .42 : 0;
+      if (side) {
+        // A plane projection avoids raycasting every triangle of the authored cloth on hover.
+        pointer.set(x * 2 - 1, 1 - y * 2);
+        ray.setFromCamera(pointer, camera);
+        const curtains = scene.getObjectByName('oxblood-side-curtains');
+        if (curtains && ray.ray.intersectPlane(curtainPlane, hit)) {
+          curtains.worldToLocal(hit);
+          const front = curtains.children.find(object => object.userData.side === (side < 0 ? 'left' : 'right') && object.userData.layer === 'front');
+          living.drag.x = hit.x - (front?.position.x ?? 0);
+          living.drag.y = hit.y;
+          living.drag.side = side;
+        }
+      }
+      invalidate();
+    };
+    const down = (event: PointerEvent) => {
+      move(event);
+      if (allowed(event) && living.pointer.y > .48) { living.burstAt = performance.now(); invalidate(); }
+    };
+    const up = (event: PointerEvent) => { if (event.pointerType === 'touch') clear(); };
+    const visibility = () => { if (document.hidden) { clear(); finishOpening(); } };
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerdown', down);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', clear);
+    window.addEventListener('pointerleave', clear);
+    window.addEventListener('blur', clear);
+    document.addEventListener('visibilitychange', visibility);
+    return () => {
+      clear();
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerdown', down);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', clear);
+      window.removeEventListener('pointerleave', clear);
+      window.removeEventListener('blur', clear);
+      document.removeEventListener('visibilitychange', visibility);
+    };
+  }, [scene, camera, gl, invalidate]);
+  useFrame((_, delta) => {
+    const active = living.home && !living.reduced;
+    if (!active) { living.drag.target = 0; living.ringTarget = 0; }
+    living.drag.amount = THREE.MathUtils.damp(living.drag.amount, active ? living.drag.target : 0, 4.5, Math.min(delta, .05));
+    living.ring = THREE.MathUtils.damp(living.ring, active ? living.ringTarget : 0, 7, Math.min(delta, .05));
+    if (living.drag.amount > .001 || living.ring > .001) invalidate();
+  });
+  return null;
 }
