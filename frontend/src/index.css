@@ -254,22 +254,6 @@ main,footer{position:relative;z-index:1}
 button,input,select,textarea,.font-mono{font-family:'Be Vietnam Pro',sans-serif;font-synthesis:none}
 
 .shared-stage{width:100vw}
-.shared-stage[data-transition]{position:fixed!important;inset:0;z-index:30;visibility:visible!important;height:100svh!important}
-.shared-stage[data-transition=out]{animation:stageDeparture 780ms ease both}
-.shared-stage[data-transition=in]{z-index:0;animation:none}
-.stage-echo,.stage-echo *{pointer-events:none!important}
-.stage-echo{position:absolute;inset:0}
-.shared-stage[data-transition=out] .stage-echo{animation:echoDeparture 240ms ease both}
-html[data-navigation-cue] main{animation:contentCue 780ms cubic-bezier(.2,.7,.2,1) both}
-/* Finish the outgoing Hero before revealing the next route. The lit stage
-   stays visible across this handoff; navigation and focus remain immediate. */
-html[data-navigation-cue=out] main,html[data-navigation-cue=out] footer{animation:contentAfterHome 780ms linear both}
-@keyframes stageDeparture{0%,32%{opacity:1}70%{opacity:.32}100%{opacity:0}}
-@keyframes echoDeparture{to{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(-8px)}}
-@keyframes contentCue{0%{opacity:.12;clip-path:inset(5px 0 0)}100%{opacity:1;clip-path:inset(0)}}
-@keyframes contentAfterHome{0%,34%{opacity:0;clip-path:inset(5px 0 0)}100%{opacity:1;clip-path:inset(0)}}
-.shared-stage[data-transition=bridge]{animation:stageBridge 780ms ease both}
-@keyframes stageBridge{0%,100%{opacity:0}30%{opacity:.5}}
 .opening-skip{position:fixed;right:24px;bottom:20px;z-index:50;color:#d3b17d;background:#110d09c9;border:1px solid #b69b7866;border-radius:30px;padding:9px 16px;font-size:12px}
 html[data-opening] .home-theatre__content>*{opacity:0}
 html[data-opening=true] .home-theatre__name{animation:openingText 650ms 650ms both}
@@ -279,5 +263,4 @@ html[data-opening=true] .home-theatre__actions{animation:openingText 500ms 1250m
 main[data-page=experience]::before,main[data-page=about]::before,main[data-page=contact]::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 75% 0%,#be96500b,transparent 65%)}
 main[data-page=about]::before{background:radial-gradient(ellipse at 20% 15%,#b88f6010,transparent 65%)}
 main[data-page=contact]::before{background:radial-gradient(ellipse at 50% 0%,#d7b77a12,transparent 55%)}
-@media(prefers-reduced-motion:reduce){html[data-navigation-cue] main,html[data-navigation-cue] footer,.shared-stage[data-transition],.stage-echo{animation:none!important}}
 

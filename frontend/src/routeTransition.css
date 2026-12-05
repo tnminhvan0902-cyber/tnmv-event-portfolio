@@ -1,0 +1,65 @@
+/* One short lighting cut, shared by real hash links, Back/Forward and buttons. */
+.route-light-cue {
+  position: fixed;
+  inset: 64px 0 0;
+  z-index: 35;
+  pointer-events: none;
+  overflow: hidden;
+  background: #090705;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 460ms cubic-bezier(.16,1,.3,1), visibility 0s 460ms;
+}
+.route-light-cue[data-phase="exit"] {
+  visibility: visible;
+  opacity: 1;
+  /* Reach black before the 240 ms DOM swap, leaving a frame of coverage. */
+  transition: opacity 200ms cubic-bezier(.4,0,.8,1), visibility 0s;
+}
+.route-light-cue[data-phase="enter"] {
+  visibility: visible;
+  opacity: 0;
+  transition: opacity 460ms cubic-bezier(.16,1,.3,1), visibility 0s;
+}
+.route-light-seam {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: min(480px, 64vw);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #e6c58a, transparent);
+  box-shadow: 0 8px 24px #d5a86744;
+  transform: translateX(-50%) scaleX(0);
+  opacity: 0;
+  transition: transform 460ms cubic-bezier(.16,1,.3,1), opacity 300ms;
+}
+.route-light-pool {
+  position: absolute;
+  top: -12vh;
+  left: 50%;
+  width: 74vw;
+  height: 52vh;
+  background: radial-gradient(ellipse at 50% 0, #a87c4026, #6440180a 42%, transparent 70%);
+  transform: translateX(-50%) scaleX(.35);
+  opacity: 0;
+  transition: transform 460ms cubic-bezier(.16,1,.3,1), opacity 300ms;
+}
+.route-light-cue[data-phase="exit"] :is(.route-light-seam,.route-light-pool) {
+  transform: translateX(-50%) scaleX(1);
+  opacity: 1;
+}
+.route-light-cue[data-direction="to-home"] .route-light-pool {
+  transform-origin: 50% 0;
+}
+.portfolio-shell[data-route-phase="exit"] > .shared-stage {
+  filter: brightness(.16);
+  transition: filter 240ms ease;
+}
+.portfolio-shell[data-route-phase="enter"] > .shared-stage {
+  filter: brightness(1);
+  transition: filter 460ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .route-light-cue { display: none; }
+  .portfolio-shell > .shared-stage { filter: none !important; transition: none !important; }
+}

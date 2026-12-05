@@ -1,13 +1,13 @@
 # Owner handoff
 
-Branch: `feat/cinematic-portfolio-landing` → base: `main`.
+Branch: `feat/experience-navigation-refresh` → base: `main` (`9fa0979`).
 
-The branch combines the landing work with main's bilingual content, official CVs and case studies. It adds a dark follow-spot opening, stronger PALM-style word/bullet reveals, a faster three-chapter hero, draggable/inertial event photos, gesture-triggered burn slides, the supplied About portrait and upgraded Contact. The burn now lasts 1.65 seconds.
+Experience now uses a dark, image-led grid inspired by Adham Dannaway's portfolio: three visible event photographs, role/date metadata, two-sentence summaries and direct case-study links. UEHG's two productions remain directly accessible. More Experiences gains a three-project photo directory above its complete existing content. Hover and entry motion are restrained; route changes dim, swap under cover and reveal without replaying the Home opening.
 
-Validation: `cd frontend`, then `npm ci`, `npm run lint`, `npm test`, `npm run build`. Current owner review: lint/build pass and all 80 tests pass with the local private evidence available. Read `docs/qa/owner-review/REPORT.md`, `docs/qa/cinematic-opening/REPORT.md` and `docs/HOME_LANDING.md` for behavior and limitations. Keep the dynamic landing as the default; reduced motion remains an accessibility fallback. The owner will merge the follow-up PR after reviewing the protected Vercel preview.
+The current main's dynamic landing and mobile overflow fix are included. Existing case studies, evidence, official CVs and portrait assets remain unchanged. Validation commands: `cd frontend`, `npm ci`, `npm run lint`, `npm test`, `npm run build`. See `docs/qa/experience-refresh/REPORT.md` for current checks and limitations, and `docs/EXPERIENCE_REFERENCES.md` for the reference observations.
 
 ## Prompt for the repository owner
 
-> Checkout `feat/cinematic-portfolio-landing` trong repo `tnminhvan0902-cyber/tnmv-event-portfolio`. Review landing mới: sân khấu tối → follow light quét → tên sáng → đèn bật; reveal chữ/bullet, album kéo có quán tính, burn slide 1,65 giây, ảnh About và Contact. Chạy lint/test/build trong `frontend`, kiểm tra desktop/mobile, EN/VI và reduced motion. Dùng tài khoản chủ repo tạo PR từ branch này vào `main`, xem diff và preview rồi mới merge khi đạt yêu cầu. Giữ nguyên nội dung/CV/case study trên main; không push trực tiếp main.
+> Review branch `feat/experience-navigation-refresh`: Experience theme tối, grid ảnh theo hướng Adham, nội dung EN/VI vừa đủ và chuyển trang tắt/mở sáng. Chạy lint/test/build trong `frontend`; kiểm tra desktop/mobile, link dự án, Back/Forward, reduced motion và quay về Home. Dùng tài khoản chủ repo tự tạo PR vào `main`, xem diff/preview rồi merge khi đạt yêu cầu. Không push trực tiếp main.
 
 The contributor only pushes the feature branch. PR creation and merging belong to the repository owner as requested.

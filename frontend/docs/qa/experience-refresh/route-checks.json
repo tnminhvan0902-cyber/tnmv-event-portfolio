@@ -1,0 +1,371 @@
+{
+  "errors": [],
+  "transition": [
+    {
+      "t": 24,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0
+    },
+    {
+      "t": 28,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0
+    },
+    {
+      "t": 37,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.0138525
+    },
+    {
+      "t": 54,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.0526958
+    },
+    {
+      "t": 71,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.113598
+    },
+    {
+      "t": 87,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.193215
+    },
+    {
+      "t": 103,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.288454
+    },
+    {
+      "t": 121,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.395465
+    },
+    {
+      "t": 137,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.512077
+    },
+    {
+      "t": 153,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.633558
+    },
+    {
+      "t": 171,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.753832
+    },
+    {
+      "t": 187,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.865938
+    },
+    {
+      "t": 203,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 0.957843
+    },
+    {
+      "t": 220,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 1
+    },
+    {
+      "t": 238,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 1
+    },
+    {
+      "t": 255,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 1
+    },
+    {
+      "t": 271,
+      "phase": "exit",
+      "page": "experience/main",
+      "opacity": 1
+    },
+    {
+      "t": 345,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 1
+    },
+    {
+      "t": 352,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 1
+    },
+    {
+      "t": 387,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 1
+    },
+    {
+      "t": 404,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.78893
+    },
+    {
+      "t": 421,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.614731
+    },
+    {
+      "t": 437,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.474892
+    },
+    {
+      "t": 453,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.36625
+    },
+    {
+      "t": 471,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.283238
+    },
+    {
+      "t": 488,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.219479
+    },
+    {
+      "t": 504,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.170087
+    },
+    {
+      "t": 520,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.131883
+    },
+    {
+      "t": 537,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.102175
+    },
+    {
+      "t": 554,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0790924
+    },
+    {
+      "t": 570,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0608821
+    },
+    {
+      "t": 588,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0466651
+    },
+    {
+      "t": 603,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0353724
+    },
+    {
+      "t": 620,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0266789
+    },
+    {
+      "t": 637,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0198024
+    },
+    {
+      "t": 653,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0144693
+    },
+    {
+      "t": 671,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0103901
+    },
+    {
+      "t": 687,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.00725255
+    },
+    {
+      "t": 704,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0049331
+    },
+    {
+      "t": 721,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0032209
+    },
+    {
+      "t": 738,
+      "phase": "enter",
+      "page": "experience/more",
+      "opacity": 0.0020055
+    },
+    {
+      "t": 753,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.00116359
+    },
+    {
+      "t": 771,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.000616052
+    },
+    {
+      "t": 787,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.000281494
+    },
+    {
+      "t": 804,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.000101199
+    },
+    {
+      "t": 820,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.0000225096
+    },
+    {
+      "t": 837,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0.00000116003
+    },
+    {
+      "t": 853,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 870,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 887,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 904,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 921,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 937,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 954,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 970,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 987,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    },
+    {
+      "t": 1003,
+      "phase": "idle",
+      "page": "experience/more",
+      "opacity": 0
+    }
+  ],
+  "project": {
+    "hash": "#/experience/more?project=beyond-xdv",
+    "focus": "beyond-xdv",
+    "top": 100.421875
+  },
+  "backToIndex": 0,
+  "history": {
+    "savedY": 567,
+    "restoredY": 567
+  },
+  "latestIntent": true,
+  "returnHome": {
+    "page": "home",
+    "inert": false,
+    "loader": true,
+    "opening": null
+  },
+  "skipFocus": true,
+  "reduced": {
+    "phase": "idle",
+    "page": "experience/more",
+    "display": "none"
+  },
+  "mobileDirectLink": true
+}

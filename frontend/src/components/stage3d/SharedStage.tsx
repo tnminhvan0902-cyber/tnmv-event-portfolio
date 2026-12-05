@@ -1,12 +1,7 @@
-﻿import { lazy, Suspense, useLayoutEffect, useRef, useState } from "react";
+import { lazy, Suspense, useLayoutEffect, useState } from "react";
 import { PageId } from "../../types.ts";
 import { StagePoster, StageErrorBoundary } from "./StagePoster.tsx";
 import { routeCue } from "./lightingPresets.ts";
-import {
-  beginNavigationCue,
-  cancelNavigationCue,
-  CUE_DURATION,
-} from "./navigationTransition.ts";
 import { living, finishOpening } from "./livingStage.ts";
 
 const StageCanvas = lazy(() =>
@@ -26,11 +21,7 @@ export function SharedStage({ page }: { page: PageId }) {
       matchMedia("(prefers-reduced-motion: reduce)").matches ||
       matchMedia("(max-height: 600px)").matches,
   );
-  const [transition, setTransition] = useState<"out" | "in" | "bridge" | null>(
-    null,
-  );
   const [height, setHeight] = useState(() => window.innerHeight);
-  const previous = useRef(page);
 
   useLayoutEffect(() => {
     const motion = (event: Event) => {
@@ -87,37 +78,7 @@ export function SharedStage({ page }: { page: PageId }) {
     }
   }, [home, heroVisible, paused, staticStage]);
 
-  useLayoutEffect(() => {
-    const from = previous.current;
-    previous.current = page;
-    cancelNavigationCue();
-    setTransition(null);
-    delete document.documentElement.dataset.navigationCue;
-    if (!home) setPaused(false);
-    if (routeCue(from) === routeCue(page) || staticStage || (!mounted && !home))
-      return;
-    const direction = home ? "in" : from === "home" ? "out" : "bridge";
-    const id = beginNavigationCue(home ? -1 : 1);
-    if (home) setMounted(true);
-    setTransition(direction);
-    document.documentElement.dataset.navigationCue = direction;
-    const stop = () => {
-      cancelNavigationCue(id);
-      setTransition(null);
-      delete document.documentElement.dataset.navigationCue;
-    };
-    const visibility = () => {
-      if (document.hidden) stop();
-    };
-    const timer = setTimeout(stop, CUE_DURATION);
-    document.addEventListener("visibilitychange", visibility);
-    return () => {
-      clearTimeout(timer);
-      cancelNavigationCue(id);
-      document.removeEventListener("visibilitychange", visibility);
-      delete document.documentElement.dataset.navigationCue;
-    };
-  }, [page, home, staticStage]);
+  useLayoutEffect(() => { if (!home) setPaused(false); }, [home]);
 
   useLayoutEffect(() => {
     if (!home) return;
@@ -145,13 +106,13 @@ export function SharedStage({ page }: { page: PageId }) {
     };
   }, [home, staticStage]);
 
-  const active = (home && heroVisible) || !!transition;
+  // Route presentation owns the cut. This world is retained but hidden off Home.
+  const active = home && heroVisible;
   return (
     <div
       className="shared-stage"
       data-active={active}
       data-paused={home && paused}
-      data-transition={transition || undefined}
       data-cue={routeCue(page)}
       style={{ height, position: home ? "fixed" : undefined }}
       aria-hidden="true"
