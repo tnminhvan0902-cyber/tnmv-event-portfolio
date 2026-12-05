@@ -1,0 +1,26 @@
+{
+  "capture": [
+    {
+      "label": "search-left",
+      "at": 780.452880859375
+    },
+    {
+      "label": "search-right",
+      "at": 1763.7470703125
+    },
+    {
+      "label": "name",
+      "at": 2980.364013671875
+    },
+    {
+      "label": "lights",
+      "at": 3996.989990234375
+    }
+  ],
+  "skipWorks": true,
+  "reducedMotion": {
+    "canvas": 0,
+    "events": 4
+  },
+  "errors": []
+}

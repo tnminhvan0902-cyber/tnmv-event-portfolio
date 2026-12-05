@@ -1,0 +1,2621 @@
+{
+  "environment": {
+    "browser": "159.0.8154.6",
+    "headless": true,
+    "renderer": "SwiftShader"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "errors": [],
+      "failedRequests": [
+        {
+          "url": "http://127.0.0.1:5173/node_modules/.vite/deps/lucide-react.js?v=427109ca",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/pages/BeyondPage.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/AboutPortrait.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/AboutCvAccess.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/aboutContent.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/about.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/EvidencePerspectives.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/contentReview.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/pages/UehgOverviewPage.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/node_modules/.vite/deps/motion_react.js?v=a988ce11",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/NbdAtmosphere.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/NbdProductionJourney.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ProfessionalSnapshot.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/uehgCaseSnapshots.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/NbdProjectGallery.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/caseGuests2026.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/caseEditorial.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/NextProjectPanel.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/nbd2026.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/caseSnapshot.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/HttytAtmosphere.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/HttytKyJourney.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/HttytKyVideo.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/HttytGallery.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/httyt2026Interactions.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/httyt2026.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/httyt2026.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ChooCustomerJourney.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ChooMedia.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/choo2026.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/choo2026.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ChooBrand.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ChooPhotoArchive.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/ChooCreditRecognition.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/TbaProjectArchive.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/tba2026.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/editorial.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/mediaPolicy.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/node_modules/.vite/deps/@react-three_fiber.js?v=e3ee74f2",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/node_modules/.vite/deps/three.js?v=e76ba566",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/stage3d/StageScene.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/data/homeContent.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/HomeSections.tsx",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/components/homeMotion.ts",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        },
+        {
+          "url": "http://127.0.0.1:5173/src/home.css",
+          "failure": {
+            "errorText": "net::ERR_ABORTED"
+          }
+        }
+      ],
+      "states": [
+        {
+          "label": "intro",
+          "scrollY": 0,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 55,
+                "width": 1440,
+                "height": 900,
+                "top": 55,
+                "right": 1440,
+                "bottom": 955,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "skills",
+          "scrollY": 1316,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "album",
+          "scrollY": 2264,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-start",
+          "scrollY": 2723,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-middle",
+          "scrollY": 2907,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-end",
+          "scrollY": 3060,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1440,
+                "height": 900,
+                "top": -55,
+                "right": 1440,
+                "bottom": 845,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900,
+                "top": 0,
+                "right": 1440,
+                "bottom": 900,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "about",
+          "scrollY": 3975,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -970,
+                "width": 1440,
+                "height": 900,
+                "top": -970,
+                "right": 1440,
+                "bottom": -70,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -970,
+                "width": 1440,
+                "height": 900,
+                "top": -970,
+                "right": 1440,
+                "bottom": -70,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -915,
+                "width": 1440,
+                "height": 900,
+                "top": -915,
+                "right": 1440,
+                "bottom": -15,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "projects",
+          "scrollY": 5646,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2641,
+                "width": 1440,
+                "height": 900,
+                "top": -2641,
+                "right": 1440,
+                "bottom": -1741,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2641,
+                "width": 1440,
+                "height": 900,
+                "top": -2641,
+                "right": 1440,
+                "bottom": -1741,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -2586,
+                "width": 1440,
+                "height": 900,
+                "top": -2586,
+                "right": 1440,
+                "bottom": -1686,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "contact",
+          "scrollY": 7270,
+          "overflow": false,
+          "docWidth": 1440,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -4265,
+                "width": 1440,
+                "height": 900,
+                "top": -4265,
+                "right": 1440,
+                "bottom": -3365,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -4265,
+                "width": 1440,
+                "height": 900,
+                "top": -4265,
+                "right": 1440,
+                "bottom": -3365,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -4210,
+                "width": 1440,
+                "height": 900,
+                "top": -4210,
+                "right": 1440,
+                "bottom": -3310,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        }
+      ],
+      "pauseWorks": "false",
+      "reverseSkills": "false",
+      "chapterNavigation": "step",
+      "canvasOffscreen": "false",
+      "caseRoute": "experience/tba",
+      "returnHome": "false"
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "errors": [],
+      "failedRequests": [],
+      "states": [
+        {
+          "label": "intro",
+          "scrollY": 0,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 55,
+                "width": 1280,
+                "height": 800,
+                "top": 55,
+                "right": 1280,
+                "bottom": 855,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "skills",
+          "scrollY": 1170,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "album",
+          "scrollY": 2013,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-start",
+          "scrollY": 2421,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-middle",
+          "scrollY": 2584,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-end",
+          "scrollY": 2720,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1280,
+                "height": 800,
+                "top": -55,
+                "right": 1280,
+                "bottom": 745,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1280,
+                "height": 800,
+                "top": 0,
+                "right": 1280,
+                "bottom": 800,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "about",
+          "scrollY": 3548,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -883,
+                "width": 1280,
+                "height": 800,
+                "top": -883,
+                "right": 1280,
+                "bottom": -83,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -883,
+                "width": 1280,
+                "height": 800,
+                "top": -883,
+                "right": 1280,
+                "bottom": -83,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -828,
+                "width": 1280,
+                "height": 800,
+                "top": -828,
+                "right": 1280,
+                "bottom": -28,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "projects",
+          "scrollY": 5109,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2444,
+                "width": 1280,
+                "height": 800,
+                "top": -2444,
+                "right": 1280,
+                "bottom": -1644,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2444,
+                "width": 1280,
+                "height": 800,
+                "top": -2444,
+                "right": 1280,
+                "bottom": -1644,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -2389,
+                "width": 1280,
+                "height": 800,
+                "top": -2389,
+                "right": 1280,
+                "bottom": -1589,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "contact",
+          "scrollY": 6647,
+          "overflow": false,
+          "docWidth": 1280,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -3982,
+                "width": 1280,
+                "height": 800,
+                "top": -3982,
+                "right": 1280,
+                "bottom": -3182,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -3982,
+                "width": 1280,
+                "height": 800,
+                "top": -3982,
+                "right": 1280,
+                "bottom": -3182,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -3927,
+                "width": 1280,
+                "height": 800,
+                "top": -3927,
+                "right": 1280,
+                "bottom": -3127,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        }
+      ],
+      "pauseWorks": "true",
+      "reverseSkills": "false",
+      "chapterNavigation": "step",
+      "canvasOffscreen": "false"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "errors": [],
+      "failedRequests": [],
+      "states": [
+        {
+          "label": "intro",
+          "scrollY": 0,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 55,
+                "width": 1024,
+                "height": 768,
+                "top": 55,
+                "right": 1024,
+                "bottom": 823,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "skills",
+          "scrollY": 1123,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "album",
+          "scrollY": 1932,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-start",
+          "scrollY": 2324,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-middle",
+          "scrollY": 2481,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-end",
+          "scrollY": 2611,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 1024,
+                "height": 768,
+                "top": -55,
+                "right": 1024,
+                "bottom": 713,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 1024,
+                "height": 768,
+                "top": 0,
+                "right": 1024,
+                "bottom": 768,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "about",
+          "scrollY": 3372,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -815.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -815.8125,
+                "right": 1024,
+                "bottom": -47.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -815.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -815.8125,
+                "right": 1024,
+                "bottom": -47.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -760.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -760.8125,
+                "right": 1024,
+                "bottom": 7.1875,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "projects",
+          "scrollY": 4072,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -1515.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -1515.8125,
+                "right": 1024,
+                "bottom": -747.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -1515.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -1515.8125,
+                "right": 1024,
+                "bottom": -747.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -1460.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -1460.8125,
+                "right": 1024,
+                "bottom": -692.8125,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "contact",
+          "scrollY": 6179,
+          "overflow": false,
+          "docWidth": 1024,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -3622.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -3622.8125,
+                "right": 1024,
+                "bottom": -2854.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -3622.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -3622.8125,
+                "right": 1024,
+                "bottom": -2854.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -3567.8125,
+                "width": 1024,
+                "height": 768,
+                "top": -3567.8125,
+                "right": 1024,
+                "bottom": -2799.8125,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        }
+      ],
+      "pauseWorks": "true",
+      "reverseSkills": "false",
+      "chapterNavigation": "step",
+      "canvasOffscreen": "false"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "errors": [],
+      "failedRequests": [],
+      "states": [
+        {
+          "label": "intro",
+          "scrollY": 0,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 55,
+                "width": 390,
+                "height": 844,
+                "top": 55,
+                "right": 390,
+                "bottom": 899,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "skills",
+          "scrollY": 1016,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "album",
+          "scrollY": 1749,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-start",
+          "scrollY": 2103,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-middle",
+          "scrollY": 2245,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "circle-end",
+          "scrollY": 2363,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -55,
+                "width": 390,
+                "height": 844,
+                "top": -55,
+                "right": 390,
+                "bottom": 789,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "top": 0,
+                "right": 390,
+                "bottom": 844,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "about",
+          "scrollY": 3271,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -962.8125,
+                "width": 390,
+                "height": 844,
+                "top": -962.8125,
+                "right": 390,
+                "bottom": -118.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -962.8125,
+                "width": 390,
+                "height": 844,
+                "top": -962.8125,
+                "right": 390,
+                "bottom": -118.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -907.8125,
+                "width": 390,
+                "height": 844,
+                "top": -907.8125,
+                "right": 390,
+                "bottom": -63.8125,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "projects",
+          "scrollY": 4971,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2662.8125,
+                "width": 390,
+                "height": 844,
+                "top": -2662.8125,
+                "right": 390,
+                "bottom": -1818.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -2662.8125,
+                "width": 390,
+                "height": 844,
+                "top": -2662.8125,
+                "right": 390,
+                "bottom": -1818.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -2607.8125,
+                "width": 390,
+                "height": 844,
+                "top": -2607.8125,
+                "right": 390,
+                "bottom": -1763.8125,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "contact",
+          "scrollY": 6504,
+          "overflow": false,
+          "docWidth": 390,
+          "static": "false",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -4195.8125,
+                "width": 390,
+                "height": 844,
+                "top": -4195.8125,
+                "right": 390,
+                "bottom": -3351.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "true",
+              "opacity": "0",
+              "bounds": {
+                "x": 0,
+                "y": -4195.8125,
+                "width": 390,
+                "height": 844,
+                "top": -4195.8125,
+                "right": 390,
+                "bottom": -3351.8125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "true",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -4140.8125,
+                "width": 390,
+                "height": 844,
+                "top": -4140.8125,
+                "right": 390,
+                "bottom": -3296.8125,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        }
+      ],
+      "pauseWorks": "true",
+      "reverseSkills": "false",
+      "chapterNavigation": "step",
+      "canvasOffscreen": "false"
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "errors": [],
+      "failedRequests": [],
+      "states": [
+        {
+          "label": "intro",
+          "scrollY": 0,
+          "overflow": false,
+          "docWidth": 844,
+          "static": "true",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 844,
+                "height": 511.6875,
+                "top": 0,
+                "right": 844,
+                "bottom": 511.6875,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 511.6875,
+                "width": 844,
+                "height": 600.984375,
+                "top": 511.6875,
+                "right": 844,
+                "bottom": 1112.671875,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": 1112.671875,
+                "width": 844,
+                "height": 568.234375,
+                "top": 1112.671875,
+                "right": 844,
+                "bottom": 1680.90625,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "true"
+        },
+        {
+          "label": "about",
+          "scrollY": 1853,
+          "overflow": false,
+          "docWidth": 844,
+          "static": "true",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -1853,
+                "width": 844,
+                "height": 511.6875,
+                "top": -1853,
+                "right": 844,
+                "bottom": -1341.3125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -1341.3125,
+                "width": 844,
+                "height": 600.984375,
+                "top": -1341.3125,
+                "right": 844,
+                "bottom": -740.328125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -740.328125,
+                "width": 844,
+                "height": 568.234375,
+                "top": -740.328125,
+                "right": 844,
+                "bottom": -172.09375,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "projects",
+          "scrollY": 3178,
+          "overflow": false,
+          "docWidth": 844,
+          "static": "true",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -3178,
+                "width": 844,
+                "height": 511.6875,
+                "top": -3178,
+                "right": 844,
+                "bottom": -2666.3125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -2666.3125,
+                "width": 844,
+                "height": 600.984375,
+                "top": -2666.3125,
+                "right": 844,
+                "bottom": -2065.328125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -2065.328125,
+                "width": 844,
+                "height": 568.234375,
+                "top": -2065.328125,
+                "right": 844,
+                "bottom": -1497.09375,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        },
+        {
+          "label": "contact",
+          "scrollY": 4506,
+          "overflow": false,
+          "docWidth": 844,
+          "static": "true",
+          "canvas": 1,
+          "panels": [
+            {
+              "class": "home-story-panel home-story-intro",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -4506,
+                "width": 844,
+                "height": 511.6875,
+                "top": -4506,
+                "right": 844,
+                "bottom": -3994.3125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-skills",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -3994.3125,
+                "width": 844,
+                "height": 600.984375,
+                "top": -3994.3125,
+                "right": 844,
+                "bottom": -3393.328125,
+                "left": 0
+              }
+            },
+            {
+              "class": "home-story-panel home-story-album",
+              "hidden": "false",
+              "opacity": "1",
+              "bounds": {
+                "x": 0,
+                "y": -3393.328125,
+                "width": 844,
+                "height": 568.234375,
+                "top": -3393.328125,
+                "right": 844,
+                "bottom": -2825.09375,
+                "left": 0
+              }
+            }
+          ],
+          "stage": "false"
+        }
+      ],
+      "canvasOffscreen": "false"
+    }
+  ],
+  "reduced": {
+    "canvas": 0,
+    "static": "true",
+    "bodyHeight": 6293,
+    "overflow": false,
+    "panels": [
+      {
+        "hidden": "false",
+        "opacity": "1"
+      },
+      {
+        "hidden": "false",
+        "opacity": "1"
+      },
+      {
+        "hidden": "false",
+        "opacity": "1"
+      }
+    ],
+    "errors": []
+  },
+  "webgl-disabled": {
+    "canvas": 0,
+    "static": "false",
+    "bodyHeight": 7348,
+    "overflow": false,
+    "panels": [
+      {
+        "hidden": "false",
+        "opacity": "1"
+      },
+      {
+        "hidden": "true",
+        "opacity": "0"
+      },
+      {
+        "hidden": "true",
+        "opacity": "0"
+      }
+    ],
+    "errors": []
+  }
+}

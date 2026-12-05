@@ -48,13 +48,20 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
     setMobileMenuOpen(false);
   };
 
+  const returnHome = (event: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!isHome) return;
+    event.preventDefault();
+    setMobileMenuOpen(false);
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+  };
+
   return (
     <header data-home-overlay={isHome && !scrolled} className={`theatre-header top-0 z-40 w-full ${isHome ? 'fixed theatre-header--home' : 'sticky theatre-header--page'} ${isHome && scrolled ? 'theatre-header--scrolled' : ''}`}>
       <div className="mx-auto flex h-16 max-w-[1672px] items-center justify-between gap-4 px-5 sm:px-8 lg:gap-8 lg:px-12">
         {/* Zone 1: Wordmark */}
         <a
           href={pageIdToHash('home')}
-          onClick={() => setMobileMenuOpen(false)}
+          onClick={returnHome}
           className="group flex flex-col text-left transition-opacity hover:opacity-90 shrink-0"
           aria-label={t("Trần Như Minh Vân - Home")}
         >
@@ -72,6 +79,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
               <a
                 key={item.id}
                 href={pageIdToHash(item.id)}
+                onClick={item.id === 'home' ? returnHome : undefined}
                 className={`group relative py-1 text-[11px] uppercase tracking-[0.18em] transition-colors whitespace-nowrap shrink-0 ${
                   isActive
                     ? 'text-[#B69B78] font-semibold'
@@ -127,7 +135,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPage, onNavigate }) => {
                 <a
                   key={item.id}
                   href={pageIdToHash(item.id)}
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={event => { setMobileMenuOpen(false); if (item.id === 'home') returnHome(event); }}
                   aria-current={isActive?'page':undefined}
                   className={`py-3 text-sm tracking-[0.2em] uppercase transition-colors border-b border-[#B69B78]/10 ${
                     isActive

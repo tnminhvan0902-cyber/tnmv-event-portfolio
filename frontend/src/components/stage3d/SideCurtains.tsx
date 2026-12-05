@@ -21,8 +21,8 @@ function velvetContactShader(shader:Parameters<THREE.MeshPhysicalMaterial['onBef
 const velvetContactProgram=()=> 'curtain-baked-contact-v1';
 
 export function SideCurtains({ layout }: { layout: StageLayout }) {
-  const uniforms=useMemo(()=>({clothTime:{value:0},opening:{value:1},dragPoint:{value:new THREE.Vector3()},dragAmount:{value:0}}),[]);
-  useFrame(({clock})=>{uniforms.clothTime.value=clock.elapsedTime;uniforms.opening.value=living.open;uniforms.dragPoint.value.set(living.drag.x,living.drag.y,living.drag.side);uniforms.dragAmount.value=living.drag.amount;});
+  const uniforms=useMemo(()=>({clothTime:{value:0},opening:{value:1},houseLight:{value:1},dragPoint:{value:new THREE.Vector3()},dragAmount:{value:0}}),[]);
+  useFrame(({clock})=>{uniforms.clothTime.value=clock.elapsedTime;uniforms.opening.value=living.open;uniforms.houseLight.value=living.light;uniforms.dragPoint.value.set(living.drag.x,living.drag.y,living.drag.side);uniforms.dragAmount.value=living.drag.amount;});
   const dynamicLayer=useMemo(()=>{const l=new THREE.Layers();l.set(2);return l;},[]);
   const asset = layout.compact ? CURTAIN_ASSETS.compact : CURTAIN_ASSETS.desktop;
   const gltf = useLoader(GLTFLoader, asset.url);
@@ -59,7 +59,8 @@ export function SideCurtains({ layout }: { layout: StageLayout }) {
               objectNormal=normalize(cross(clothPose(position+clothTangent*.01)-clothOrigin,clothPose(position+clothBitangent*.01)-clothOrigin));
             `);
             shader.fragmentShader=shader.fragmentShader.replace('float curtainVisibility = clamp(vCurtainContact, 0.0, 1.0);','float curtainVisibility = mix(1.0,clamp(vCurtainContact, 0.0, 1.0),opening);');
-            shader.fragmentShader='uniform float opening;\n'+shader.fragmentShader;
+            shader.fragmentShader='uniform float opening,houseLight;\n'+shader.fragmentShader;
+            shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>','outgoingLight *= mix(.001,1.,houseLight);\n#include <opaque_fragment>');
           }} customProgramCacheKey={()=>velvetContactProgram()+side+'-silk-velvet-hover-v2'} color={layer==='rear'?'#2b040b':layer==='middle'?'#35050d':'#39050e'} roughness={0.89} specularIntensity={0.22} metalness={0} sheen={layer==='front'?.78:layer==='middle'?.65:.5} sheenRoughness={0.96} sheenColor="#9b3447" envMapIntensity={0.1} side={THREE.DoubleSide} />
         </mesh>;
       })}

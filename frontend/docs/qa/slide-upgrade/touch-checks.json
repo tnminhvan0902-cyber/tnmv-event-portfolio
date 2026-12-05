@@ -1,0 +1,13 @@
+[
+  {
+    "albumTouch": {
+      "delta": 24,
+      "glide": 11.727813720703125
+    }
+  },
+  {
+    "slidesTouch": "forward, reverse, first/last exit and native entry passed",
+    "entry": 63.734375,
+    "errors": []
+  }
+]

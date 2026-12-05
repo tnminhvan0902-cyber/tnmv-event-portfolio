@@ -19,6 +19,7 @@
       <div class="stage-load-reading"><p data-stage-label id="stage-loading-label" data-vi="CHUẨN BỊ SÂN KHẤU">PREPARING THE STAGE</p><p class="stage-load-count" data-stage-percent aria-live="off" role="progressbar" aria-labelledby="stage-loading-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</p>
         <div class="stage-load-error" data-stage-error hidden role="alert"><p data-stage-failure data-vi="Chưa thể hoàn tất tải sân khấu.">The stage could not finish loading.</p><button data-stage-retry data-vi="Thử tải lại" type="button">Retry loading</button><button data-stage-continue data-vi="Tiếp tục với hiệu ứng giản lược" type="button">Continue with reduced effects</button></div>
       </div>
+      <button class="stage-opening-skip" data-stage-skip data-vi="Bỏ qua mở màn" type="button">Skip intro</button>
     </div>
     <template id="stage-static-content">
       <section class="stage-static-fallback" aria-labelledby="static-stage-title">
@@ -58,6 +59,27 @@
       })();
     </script>
     <div id="root"></div>
+    <noscript>
+      <style>#stage-loader { display: none !important; }</style>
+      <main style="max-width:850px;margin:auto;padding:80px 24px;background:#f3efe6;color:#302820;font-family:Georgia,serif;line-height:1.7">
+        <p>Event Planning &amp; Project Coordination</p>
+        <h1>Trần Như Minh Vân</h1>
+        <h2>Thoughtful planning. Meaningful moments.</h2>
+        <p>An Event &amp; Leisure Management student at UEH, with hands-on experience in event planning, project coordination and on-site operations.</p>
+        <ul>
+          <li>Master timelines and event rundowns</li>
+          <li>Team and on-site coordination</li>
+          <li>Project documentation and stakeholder follow-up</li>
+          <li>Event hosting and guest interaction</li>
+        </ul>
+        <img src="/media/nbd2026/hero-live.webp" alt="Live performance at Nơi Bắt Đầu 2026" width="850" height="566" style="width:100%;height:auto" />
+        <h2>Selected experience</h2>
+        <p>Nơi Bắt Đầu 2026 · TBA Communication · CHOO × PEPSI · Mộng Rạp Ký</p>
+        <p>Enable JavaScript to explore the interactive portfolio and detailed case studies.</p>
+        <a href="mailto:tnminhvan.0902@gmail.com" style="color:inherit">Contact Minh Vân by email</a>
+        <p><a href="/documents/minh-van-cv-en.pdf" style="color:inherit">View CV (English)</a> · <a href="/documents/minh-van-cv-vi.pdf" style="color:inherit">CV tiếng Việt</a></p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

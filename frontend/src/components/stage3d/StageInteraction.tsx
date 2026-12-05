@@ -12,7 +12,7 @@ export function StageInteraction() {
     const hit = new THREE.Vector3();
     const curtainPlane = new THREE.Plane(new THREE.Vector3(0, 0, 1), .9);
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const allowed = (event: PointerEvent) => living.home && !reduced.matches && !living.reduced && !living.pending && living.open === 1 && !(event.target as Element)?.closest('button,a,input,nav');
+    const allowed = (event: PointerEvent) => living.home && !reduced.matches && !living.reduced && !living.pending && living.open === 1 && !!(event.target as Element)?.closest('#hero-3d-stage') && !(event.target as Element)?.closest('button,a,input,nav,[data-draggable-card]');
     const clear = () => {
       living.drag.target = 0;
       living.ringTarget = 0;

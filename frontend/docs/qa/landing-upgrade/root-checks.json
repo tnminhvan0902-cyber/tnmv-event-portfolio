@@ -1,0 +1,119 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "errors": [],
+    "untranslated": [],
+    "panelBounds": {
+      "top": 270,
+      "bottom": 711,
+      "children": [
+        {
+          "top": 390.609375,
+          "bottom": 590.375
+        },
+        {
+          "top": 348.5,
+          "bottom": 632.5
+        }
+      ]
+    },
+    "overflow": false,
+    "pdf": [
+      "/documents/minh-van-cv-en.pdf",
+      "/documents/minh-van-cv-vi.pdf"
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "errors": [],
+    "untranslated": [],
+    "panelBounds": {
+      "top": 240,
+      "bottom": 632,
+      "children": [
+        {
+          "top": 342.28125,
+          "bottom": 529.703125
+        },
+        {
+          "top": 294,
+          "bottom": 578
+        }
+      ]
+    },
+    "overflow": false,
+    "pdf": [
+      "/documents/minh-van-cv-en.pdf",
+      "/documents/minh-van-cv-vi.pdf"
+    ]
+  },
+  {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "errors": [],
+    "untranslated": [],
+    "panelBounds": {
+      "top": 230.390625,
+      "bottom": 606.734375,
+      "children": [
+        {
+          "top": 334.515625,
+          "bottom": 502.59375
+        },
+        {
+          "top": 276.5625,
+          "bottom": 560.5625
+        }
+      ]
+    },
+    "overflow": false,
+    "pdf": [
+      "/documents/minh-van-cv-en.pdf",
+      "/documents/minh-van-cv-vi.pdf"
+    ]
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "errors": [],
+    "untranslated": [],
+    "panelBounds": {
+      "top": 244.75,
+      "bottom": 666.765625,
+      "children": [
+        {
+          "top": 290.359375,
+          "bottom": 389.953125
+        },
+        {
+          "top": 397.953125,
+          "bottom": 621.140625
+        }
+      ]
+    },
+    "overflow": false,
+    "pdf": [
+      "/documents/minh-van-cv-en.pdf",
+      "/documents/minh-van-cv-vi.pdf"
+    ]
+  },
+  {
+    "nojsLoaderHidden": true,
+    "nojsCVs": 2
+  },
+  {
+    "reducedCanvas": 0,
+    "reducedStatic": "true",
+    "reducedInert": false
+  }
+]
