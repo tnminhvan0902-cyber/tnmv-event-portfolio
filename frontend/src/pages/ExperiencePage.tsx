@@ -3,13 +3,14 @@ import {translateText as t} from '../i18n/translate.ts';
 import {CASE_STUDIES} from '../data/portfolioData.ts';
 import {ExperienceCollectionHeader} from '../components/ExperienceCollectionHeader.tsx';
 import {ExperienceWorkCard} from '../components/ExperienceWorkCard.tsx';
+import {ExperienceScrollAtmosphere} from '../components/ExperienceScrollAtmosphere.tsx';
 import {HOME_PROOF_POINTS} from '../components/ExperienceHighlights.tsx';
 import {MoreExperiences} from './BeyondPage.tsx';
 import '../experience.css';
 import '../experienceIndex.css';
 
 function MainExperience() {
-  return <div className="experience-index-page"><div className="experience-index-shell">
+  return <div className="experience-index-page"><ExperienceScrollAtmosphere/><div className="experience-index-shell">
     <ExperienceCollectionHeader current="main" title="Main Experience" description="Agency work and live productions."/>
     <section className="experience-work-list" aria-label={t('Main Experience')}>
       {CASE_STUDIES.map((study, index) => <ExperienceWorkCard key={study.id} study={study} index={index}/>)}

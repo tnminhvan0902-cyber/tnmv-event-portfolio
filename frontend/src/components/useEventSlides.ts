@@ -55,6 +55,49 @@ export function useEventSlides({ track, image, count, staticLayout, play, stop }
     frame.current = requestAnimationFrame(draw);
   }, [count, finish, image, play, staticLayout]);
 
+  // Keep the document stationary while reading an interior slide. First/last
+  // slides release native scrolling; links, focus changes and route cleanup
+  // can always leave the section without a global scroll trap.
+  useEffect(() => {
+    if (staticLayout) return;
+    const element = track.current;
+    if (!element) return;
+    const root = document.documentElement;
+    const previousOverflow = root.style.overflowY;
+    const previousGutter = root.style.scrollbarGutter;
+    let locked = false;
+    const release = () => {
+      if (!locked) return;
+      root.style.overflowY = previousOverflow;
+      root.style.scrollbarGutter = previousGutter;
+      delete root.dataset.eventScrollLocked;
+      locked = false;
+    };
+    const update = () => {
+      const aligned = Math.abs(element.getBoundingClientRect().top - HEADER) <= 3;
+      const interior = active > 0 && active < count - 1;
+      if (!aligned || (!transitioning && !interior)) { release(); return; }
+      if (!locked) {
+        root.style.scrollbarGutter = 'stable';
+        root.style.overflowY = 'hidden';
+        root.dataset.eventScrollLocked = 'true';
+        locked = true;
+      }
+    };
+    const resize = () => {
+      if (locked) scrollTo({ top: scrollY + element.getBoundingClientRect().top - HEADER, behavior: 'instant' });
+      update();
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', resize);
+    return () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', resize);
+      release();
+    };
+  }, [active, count, staticLayout, track, transitioning]);
+
   useEffect(() => {
     if (staticLayout) {
       finish();
@@ -68,7 +111,7 @@ export function useEventSlides({ track, image, count, staticLayout, play, stop }
     let touchInput = false;
     let lastTop = element.getBoundingClientRect().top;
     let snapTimer: ReturnType<typeof setTimeout> | undefined;
-    const aligned = () => Math.abs(element.getBoundingClientRect().top - HEADER) <= 2;
+    const aligned = () => Math.abs(element.getBoundingClientRect().top - HEADER) <= 3;
     const canMove = (direction: number) => current.current + direction >= 0 && current.current + direction < count;
     const wheel = (event: WheelEvent) => {
       if (event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || event.deltaY === 0) return;
@@ -156,6 +199,12 @@ export function useEventSlides({ track, image, count, staticLayout, play, stop }
       if (!aligned() || event.altKey || event.ctrlKey || event.metaKey) return;
       const target = event.target as HTMLElement;
       if (target.closest("input,textarea,select,[contenteditable=true]") || event.key === "Tab") return;
+      const boundary = event.key === 'Home' ? 0 : event.key === 'End' ? count - 1 : undefined;
+      if (boundary !== undefined) {
+        if (busy.current || boundary !== current.current) event.preventDefault();
+        if (!busy.current && !event.repeat) navigate(boundary);
+        return;
+      }
       const direction = event.key === "ArrowDown" || event.key === "PageDown" ? 1
         : event.key === "ArrowUp" || event.key === "PageUp" ? -1 : 0;
       if (!direction) return;

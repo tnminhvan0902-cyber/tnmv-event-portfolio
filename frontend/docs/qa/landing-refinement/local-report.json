@@ -1,0 +1,1202 @@
+{
+  "base": "http://127.0.0.1:4177",
+  "reports": [
+    {
+      "label": "legacy short-desktop static reproduction",
+      "width": 1280,
+      "height": 578,
+      "reduced": false,
+      "legacyHeightQuery": true,
+      "heroStatic": "true",
+      "canvases": 0
+    },
+    {
+      "label": "1440x900-en dynamic",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "1440x900-en static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 350.5,
+      "words": 0
+    },
+    {
+      "label": "1440x900-en pinned slide 0",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Head of Event Department",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-en pinned slide 1",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-en pinned slide 2",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Event Coordinator",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-en pinned slide 3",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Head of Event Department",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-en gradient",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Main Experience."
+    },
+    {
+      "label": "1440x900-en gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "1440x900-vi dynamic",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "1440x900-vi static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 350.5,
+      "words": 0
+    },
+    {
+      "label": "1440x900-vi pinned slide 0",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-vi pinned slide 1",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-vi pinned slide 2",
+      "bottom": 702.6876220703125,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Event Coordinator",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-vi pinned slide 3",
+      "bottom": 702.6875,
+      "controls": 790.40625,
+      "navBottom": 878.40625,
+      "header": 94.40625,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 3558
+    },
+    {
+      "label": "1440x900-vi gradient",
+      "width": 1440,
+      "scrollWidth": 1434,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Kinh nghiệm chính."
+    },
+    {
+      "label": "1440x900-vi gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "1280x578-en dynamic",
+      "width": 1280,
+      "scrollWidth": 1274,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "1280x578-en static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 213.40625,
+      "words": 0
+    },
+    {
+      "label": "1280x578-en pinned slide 0",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Head of Event Department",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-en pinned slide 1",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-en pinned slide 2",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Event Coordinator",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-en pinned slide 3",
+      "bottom": 450.2500915527344,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Head of Event Department",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-en gradient",
+      "width": 1280,
+      "scrollWidth": 1274,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Main Experience."
+    },
+    {
+      "label": "1280x578-en gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "1280x578-vi dynamic",
+      "width": 1280,
+      "scrollWidth": 1274,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "1280x578-vi static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 213.40625,
+      "words": 0
+    },
+    {
+      "label": "1280x578-vi pinned slide 0",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-vi pinned slide 1",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-vi pinned slide 2",
+      "bottom": 450.25,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Event Coordinator",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-vi pinned slide 3",
+      "bottom": 450.2500915527344,
+      "controls": 487.609375,
+      "navBottom": 567.609375,
+      "header": 77.609375,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 2499
+    },
+    {
+      "label": "1280x578-vi gradient",
+      "width": 1280,
+      "scrollWidth": 1274,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Kinh nghiệm chính."
+    },
+    {
+      "label": "1280x578-vi gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "390x844-en dynamic",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "390x844-en static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 399.953125,
+      "words": 0
+    },
+    {
+      "label": "390x844-en pinned slide 0",
+      "bottom": 607.515625,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Head of Event Department",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-en pinned slide 1",
+      "bottom": 622.515625,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-en pinned slide 2",
+      "bottom": 622.515625,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Event Coordinator",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-en pinned slide 3",
+      "bottom": 622.515625,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Head of Event Department",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-en gradient",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Main Experience."
+    },
+    {
+      "label": "390x844-en gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "390x844-vi dynamic",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "390x844-vi static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 399.953125,
+      "words": 0
+    },
+    {
+      "label": "390x844-vi pinned slide 0",
+      "bottom": 636.171875,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-vi pinned slide 1",
+      "bottom": 651.171875,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-vi pinned slide 2",
+      "bottom": 651.171875,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Event Coordinator",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-vi pinned slide 3",
+      "bottom": 651.171875,
+      "controls": 741.734375,
+      "navBottom": 829.734375,
+      "header": 81.734375,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 3228
+    },
+    {
+      "label": "390x844-vi gradient",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Kinh nghiệm chính."
+    },
+    {
+      "label": "390x844-vi gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "390x667-en dynamic",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "390x667-en static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 312.046875,
+      "words": 0
+    },
+    {
+      "label": "390x667-en pinned slide 0",
+      "bottom": 525.578125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Head of Event Department",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-en pinned slide 1",
+      "bottom": 540.5782470703125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-en pinned slide 2",
+      "bottom": 540.5782470703125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Event Coordinator",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-en pinned slide 3",
+      "bottom": 540.578125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Head of Event Department",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-en gradient",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Main Experience."
+    },
+    {
+      "label": "390x667-en gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "390x667-vi dynamic",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "heroStatic": "false",
+      "eventsStatic": "false",
+      "reduce": false,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    },
+    {
+      "label": "390x667-vi static skills",
+      "panel": "none",
+      "opacity": "1",
+      "visibility": "visible",
+      "items": [
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        },
+        {
+          "animation": "none",
+          "transform": "none"
+        }
+      ],
+      "top": 312.046875,
+      "words": 0
+    },
+    {
+      "label": "390x667-vi pinned slide 0",
+      "bottom": 525.578125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-vi pinned slide 1",
+      "bottom": 540.5782470703125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Freelance Project Admin",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-vi pinned slide 2",
+      "bottom": 540.578125,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Event Coordinator",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-vi pinned slide 3",
+      "bottom": 540.5784912109375,
+      "controls": 561.140625,
+      "navBottom": 657.140625,
+      "header": 76.140625,
+      "role": "Trưởng ban Sự kiện",
+      "bodyScroll": 2732
+    },
+    {
+      "label": "390x667-vi gradient",
+      "width": 390,
+      "scrollWidth": 390,
+      "missing": [],
+      "reduce": false,
+      "overflow": "",
+      "heading": "Kinh nghiệm chính."
+    },
+    {
+      "label": "390x667-vi gradient progress",
+      "top": "0.0000",
+      "bottom": "1.0000"
+    },
+    {
+      "label": "actual reduced motion",
+      "width": 1280,
+      "scrollWidth": 1274,
+      "missing": [],
+      "heroStatic": "true",
+      "eventsStatic": "true",
+      "reduce": true,
+      "overflow": "",
+      "heading": "Trần NhưMinh Vân."
+    }
+  ],
+  "errors": []
+}

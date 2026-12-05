@@ -3,6 +3,7 @@ import { readiness } from './readiness.ts';
 import { milestoneProgress, interpolateProgress } from './loadingState.ts';
 import { living, finishOpening, OPENING_MS } from './livingStage.ts';
 import { translateText } from '../../i18n/translate.ts';
+import { COMPACT_HERO_QUERY } from '../homeMotion.ts';
 
 /** Controls the first-paint HTML curtain. The R3F stage reports actual readiness. */
 export function LoadingGate({ home }: { home: boolean }) {
@@ -27,7 +28,7 @@ export function LoadingGate({ home }: { home: boolean }) {
     document.documentElement.style.setProperty('--opening-name','0');
     document.documentElement.style.setProperty('--opening-support','0');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const compact = matchMedia('(max-height: 600px)');
+    const compact = matchMedia(COMPACT_HERO_QUERY);
     let displayed = 0, frame = 0, hold = 0, openingTimer = 0, deadline = 0;
     let last = performance.now();
     const counter = overlay.querySelector<HTMLElement>('[data-stage-percent]')!;

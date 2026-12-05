@@ -3,7 +3,7 @@ import { ArrowDown, ArrowUpRight, Pause, Play } from "lucide-react";
 import { PageId } from "../types.ts";
 import { HOME_CAPABILITIES } from "../data/homeContent.ts";
 import { HomeSections } from "./HomeSections.tsx";
-import { chapterAt, circleRadius, range, smooth } from "./homeMotion.ts";
+import { chapterAt, circleRadius, range, smooth, COMPACT_HERO_QUERY } from "./homeMotion.ts";
 import "../home.css";
 import "../landingMotion.css";
 import { DraggableAlbum } from "./DraggableAlbum.tsx";
@@ -23,12 +23,12 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   );
   const [paused, setPaused] = useState(false);
   const [staticLayout, setStaticLayout] = useState(
-    () => reduced || matchMedia("(max-height: 600px)").matches,
+    () => reduced || matchMedia(COMPACT_HERO_QUERY).matches,
   );
 
   useEffect(() => {
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
-    const compact = matchMedia("(max-height: 600px)");
+    const compact = matchMedia(COMPACT_HERO_QUERY);
     const update = () => {
       setReduced(preference.matches);
       setStaticLayout(preference.matches || compact.matches);
@@ -66,22 +66,10 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
         ? 0
         : range(-rect.top, 0, rect.height - height);
       const first = 1 - smooth(range(progress, 0.23, 0.32));
-      const second =
-        smooth(range(progress, 0.26, 0.35)) *
-        (1 - smooth(range(progress, 0.54, 0.63)));
       const third = smooth(range(progress, 0.57, 0.67));
       const bridge = smooth(range(progress, 0.85, 1));
       viewport.style.setProperty("--intro-opacity", String(first));
       viewport.style.setProperty("--intro-y", `${-55 * (1 - first)}px`);
-      viewport.style.setProperty("--skills-opacity", String(second));
-      viewport.style.setProperty(
-        "--skills-progress",
-        String(range(progress, 0.27, 0.43)),
-      );
-      viewport.style.setProperty(
-        "--skills-y",
-        `${(1 - smooth(range(progress, 0.26, 0.35))) * 55 - range(progress, 0.54, 0.63) * 55}px`,
-      );
       viewport.style.setProperty("--album-opacity", String(third));
       viewport.style.setProperty(
         "--album-enter",
@@ -246,9 +234,9 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             <div className="home-skills-heading">
               <p className="home-eyebrow">{t("The work behind the moment")}</p>
               <h2 id="home-skills-heading">
-                <RevealWords text={t("A thoughtful plan.")} />
+                {t("A thoughtful plan.")}
                 <br />
-                <em><RevealWords text={t("A human touch.")} /></em>
+                <em>{t("A human touch.")}</em>
               </h2>
               <p>
                 {t(

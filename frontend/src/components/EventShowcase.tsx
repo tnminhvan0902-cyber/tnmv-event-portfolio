@@ -28,7 +28,7 @@ const eventDetails = [
   },
   {
     viCategory: "Sự kiện doanh nghiệp · 2026",
-    viRole: "Cộng tác viên Quản trị Dự án",
+    viRole: "Freelance Project Admin",
     viDescription:
       "Điều phối hợp đồng, trao đổi với nhà cung cấp và theo dõi hồ sơ xuyên suốt hai sự kiện doanh nghiệp.",
     viAlt: "Sân khấu tri ân khách hàng Legacy Central dưới ánh đèn vàng.",
@@ -45,7 +45,7 @@ const eventDetails = [
   },
   {
     viCategory: "Kích hoạt thương hiệu · 2026",
-    viRole: "Điều phối viên Sự kiện",
+    viRole: "Event Coordinator",
     viDescription:
       "Hỗ trợ khách tham gia, giám sát nhân sự được phân công và theo dõi vận hành quà tặng tại activation.",
     viAlt: "Khách tham gia chương trình PEPSI tại phố đi bộ Nguyễn Huệ.",
@@ -81,7 +81,7 @@ const eventDetails = [
 ] as const;
 
 const staticQuery =
-  "(prefers-reduced-motion: reduce), (max-height: 650px), (max-width: 700px) and (max-height: 720px), (max-width: 359px)";
+  "(prefers-reduced-motion: reduce), (max-height: 450px), (max-width: 359px) and (max-height: 600px)";
 
 export function EventShowcase() {
   const { language } = useLanguage();

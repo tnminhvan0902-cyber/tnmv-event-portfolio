@@ -3,6 +3,7 @@ import { PageId } from "../../types.ts";
 import { StagePoster, StageErrorBoundary } from "./StagePoster.tsx";
 import { routeCue } from "./lightingPresets.ts";
 import { living, finishOpening } from "./livingStage.ts";
+import { COMPACT_HERO_QUERY } from '../homeMotion.ts';
 
 const StageCanvas = lazy(() =>
   import("./StageCanvas.tsx").then((module) => ({
@@ -19,7 +20,7 @@ export function SharedStage({ page }: { page: PageId }) {
   const [staticStage, setStaticStage] = useState(
     () =>
       matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      matchMedia("(max-height: 600px)").matches,
+      matchMedia(COMPACT_HERO_QUERY).matches,
   );
   const [height, setHeight] = useState(() => window.innerHeight);
 
@@ -48,7 +49,7 @@ export function SharedStage({ page }: { page: PageId }) {
 
   useLayoutEffect(() => {
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-    const compact = matchMedia("(max-height: 600px)");
+    const compact = matchMedia(COMPACT_HERO_QUERY);
     const update = () => {
       living.reduced = reduced.matches || compact.matches;
       setStaticStage(living.reduced);

@@ -1,0 +1,35 @@
+{
+  "top": {
+    "progress": "0.0000",
+    "warm": {
+      "opacity": "0.45",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    "cool": {
+      "opacity": "0.8",
+      "transform": "matrix(1, 0, 0, 1, 0, 0)"
+    }
+  },
+  "bottom": {
+    "progress": "1.0000",
+    "warm": {
+      "opacity": "0.9",
+      "transform": "matrix(1, 0, 0, 1, -111.851, 86.9425)"
+    },
+    "cool": {
+      "opacity": "0.45",
+      "transform": "matrix(1, 0, 0, 1, 130.493, -54.3391)"
+    }
+  },
+  "reduced": {
+    "progress": "0.3500",
+    "warm": {
+      "opacity": "0.6075",
+      "transform": "matrix(1, 0, 0, 1, -39.1479, 30.4299)"
+    },
+    "cool": {
+      "opacity": "0.6775",
+      "transform": "matrix(1, 0, 0, 1, 45.6726, -19.0187)"
+    }
+  }
+}

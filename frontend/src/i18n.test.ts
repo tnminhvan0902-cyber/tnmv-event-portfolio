@@ -18,6 +18,14 @@ test('language preference defaults to EN and tolerates denied or invalid storage
   assert.equal(readLanguage({ getItem: () => 'fr' }), 'en');
   assert.equal(readLanguage({ getItem: () => { throw Error('denied'); } }), 'en');
 });
+
+test('Vietnamese preserves professional role and functional terminology', () => {
+  for (const term of ['Project Admin', 'Freelance Project Admin', 'Project Administration', 'Event Coordinator', 'Event Planning', 'Project Coordination', 'Event Operations']) {
+    assert.equal(translateText(term, 'vi'), term);
+  }
+  const invitation = translateText('I welcome discussions regarding upcoming internship opportunities in Event Planning, Project Coordination, and Event Operations.', 'vi');
+  for (const term of ['Event Planning', 'Project Coordination', 'Event Operations']) assert.ok(invitation.includes(term));
+});
 test('switching language preserves route identity, official assets and professional boundaries', () => {
   const hashes = ['#/experience/main', '#/experience/more?project=boats', '#/experience/tba', '#/experience/choo', '#/experience/uehg', '#/experience/uehg/nbd-2026', '#/experience/uehg/httyt-2026', '#/about', '#/contact'];
   for (const hash of hashes) {

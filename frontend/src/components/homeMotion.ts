@@ -1,4 +1,7 @@
 ﻿/** Native scroll is the sole timeline. All values are reversible and clamped. */
+// A short desktop window, including browser zoom, keeps the dynamic stage.
+export const COMPACT_HERO_QUERY = '(max-width: 700px) and (max-height: 450px)';
+
 export function range(value: number, from: number, to: number) {
   return to > from
     ? Math.min(1, Math.max(0, (value - from) / (to - from)))
