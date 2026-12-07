@@ -197,7 +197,7 @@
 .about-page .about-work-photo > span {
   display: block;
   aspect-ratio: 4 / 5;
-  padding: clamp(11px, 1.45vw, 20px);
+  padding: clamp(8px, 1.05vw, 15px);
   background: #fff;
   box-shadow: 2px 10px 16px #352a221f, 10px 24px 30px #352a2224;
   transform: rotate(var(--work-photo-angle));
