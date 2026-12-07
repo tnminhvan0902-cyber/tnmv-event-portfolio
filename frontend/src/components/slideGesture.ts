@@ -4,8 +4,10 @@ export class SlideGesture {
   private total = 0;
   consumed = false;
 
+  constructor(private readonly quietMs = 240) {}
+
   input(delta: number, now: number): -1 | 0 | 1 {
-    if (now - this.last > 240) {
+    if (now - this.last > this.quietMs) {
       this.total = 0;
       this.consumed = false;
     }

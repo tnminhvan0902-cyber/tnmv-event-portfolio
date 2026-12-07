@@ -2,6 +2,17 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { SlideGesture } from "./slideGesture.ts";
 
+test('hero retains momentum ownership across a delayed frame at the About handoff', () => {
+  const gesture = new SlideGesture(520);
+  assert.equal(gesture.input(1800, 0), 1);
+  gesture.consume();
+  for (const time of [80, 160, 240, 400, 806, 930, 1010]) {
+    assert.equal(gesture.input(70, time), 0);
+    assert.equal(gesture.consumed, true);
+  }
+  assert.equal(gesture.input(120, 1600), 1);
+});
+
 test("one wheel notch triggers once, including a long inertial tail", () => {
   const gesture = new SlideGesture();
   assert.equal(gesture.input(120, 0), 1);

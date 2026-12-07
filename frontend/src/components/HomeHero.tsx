@@ -8,9 +8,8 @@ import "../home.css";
 import "../landingMotion.css";
 import { DraggableAlbum } from "./DraggableAlbum.tsx";
 import { RevealWords } from "./RevealWords.tsx";
+import { useHeroScroll } from './useHeroScroll.ts';
 import { translateText as t } from "../i18n/translate.ts";
-
-const chapterStops = [0.12, 0.43, 0.74];
 
 export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   const track = useRef<HTMLElement>(null);
@@ -24,6 +23,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   const [staticLayout, setStaticLayout] = useState(
     () => reduced || matchMedia(COMPACT_HERO_QUERY).matches,
   );
+  const goToChapter = useHeroScroll(track, stage, staticLayout);
 
   useEffect(() => {
     const preference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -57,13 +57,27 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
     if (!element || !viewport) return;
     let frame = 0;
     let previousChapter = -1;
+    let previousProgress = -1;
+    let previousPortrait = -1;
+    const portrait = content.current?.querySelector<HTMLElement>('.home-portrait-lift');
+    const about = document.getElementById('home-about');
     const measure = () => {
       frame = 0;
       const rect = element.getBoundingClientRect();
       const height = viewport.clientHeight;
+      const width = viewport.clientWidth;
+      // Batch geometry reads before changing any style, avoiding forced layout.
+      const sectionTop = about?.getBoundingClientRect().top ?? innerHeight;
+      const entry = smooth(range(innerHeight - sectionTop, 0, innerHeight * .85));
+      if (portrait && !staticLayout && entry !== previousPortrait) {
+        portrait.style.setProperty('--portrait-entry', String(entry));
+        previousPortrait = entry;
+      }
       const progress = staticLayout
         ? 0
         : range(-rect.top, 0, rect.height - height);
+      if (progress === previousProgress) return;
+      previousProgress = progress;
       const first = 1 - smooth(range(progress, 0.23, 0.32));
       const third = smooth(range(progress, 0.57, 0.67));
       const bridge = smooth(range(progress, 0.85, 1));
@@ -76,11 +90,11 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
       );
       viewport.style.setProperty(
         "--bridge-radius",
-        `${circleRadius(bridge, viewport.clientWidth, height)}px`,
+        `${circleRadius(bridge, width, height)}px`,
       );
       viewport.style.setProperty(
         "--bridge-rim",
-        `${circleRadius(bridge > 0 ? Math.min(1, bridge + 0.008) : 0, viewport.clientWidth, height)}px`,
+        `${circleRadius(bridge > 0 ? Math.min(1, bridge + 0.008) : 0, width, height)}px`,
       );
       viewport.style.setProperty(
         "--bridge-copy",
@@ -100,33 +114,22 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
           }),
         );
       }
-      const portrait = content.current?.querySelector<HTMLElement>(
-        ".home-portrait-lift",
-      );
-      if (portrait && !staticLayout) {
-        const sectionTop = document
-          .getElementById("home-about")!
-          .getBoundingClientRect().top;
-        const entry = smooth(
-          range(window.innerHeight - sectionTop, 0, window.innerHeight * 0.85),
-        );
-        portrait.style.setProperty("--portrait-entry", String(entry));
-      }
     };
     const schedule = () => {
       if (!frame) frame = requestAnimationFrame(measure);
     };
-    const resize = new ResizeObserver(schedule);
+    const resized = () => { previousProgress = -1; schedule(); };
+    const resize = new ResizeObserver(resized);
     resize.observe(element);
     resize.observe(viewport);
     window.addEventListener("scroll", schedule, { passive: true });
-    window.addEventListener("resize", schedule);
+    window.addEventListener("resize", resized);
     measure();
     return () => {
       cancelAnimationFrame(frame);
       resize.disconnect();
       window.removeEventListener("scroll", schedule);
-      window.removeEventListener("resize", schedule);
+      window.removeEventListener("resize", resized);
     };
   }, [staticLayout]);
 
@@ -160,17 +163,6 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
     };
   }, [reduced]);
 
-  const goToChapter = (index: number) => {
-    if (!track.current || !stage.current) return;
-    const rect = track.current.getBoundingClientRect();
-    window.scrollTo({
-      top:
-        window.scrollY +
-        rect.top +
-        chapterStops[index] * (rect.height - stage.current.clientHeight),
-      behavior: reduced ? "instant" : "smooth",
-    });
-  };
   const skipTo = (id: string) => {
     const section = document.getElementById(id);
     section?.focus({ preventScroll: true });
@@ -289,7 +281,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             <button
               className="home-scroll-hint"
               onClick={() =>
-                chapter < 2 ? goToChapter(chapter + 1) : skipTo("home-about")
+                goToChapter(chapter + 1)
               }
             >
               <ArrowDown size={15} />
