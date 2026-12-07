@@ -1,4 +1,12 @@
 export default {
+  "Concept": "Ý tưởng",
+  "Booth": "Booth",
+  "Show day": "Ngày diễn",
+  "Lessons": "Bài học",
+  "Promotional Booth": "Booth truyền thông",
+  "Production Planning": "Lập kế hoạch sản xuất",
+  "Show-day Operations": "Vận hành đêm diễn",
+  "Challenges & Lessons": "Thách thức và bài học",
   "STAGE": "SÂN KHẤU",
   "VISION": "Ý TƯỞNG",
   "BOOTH": "GIAN HÀNG",

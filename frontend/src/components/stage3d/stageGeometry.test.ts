@@ -152,20 +152,20 @@ test('GPU crystal lights keep stable bounded paths and reduce mobile density', (
   for (let i = 0; i < paths.count; i++) {
     const kind = paths.getY(i);
     counts[kind]++;
-    assert.ok(paths.getX(i) >= 0 && paths.getX(i) < 4);
+    assert.ok(paths.getX(i) >= 0 && paths.getX(i) < (kind === 3 ? 5.4 : 4));
     assert.ok(paths.getZ(i) >= 0 && paths.getZ(i) < 1);
     assert.ok(paths.getW(i) > 0 && paths.getW(i) < .3);
     assert.ok(desktop.attributes.travelWindow.getX(i) > 0 && desktop.attributes.travelWindow.getX(i) < 1);
   }
   assert.ok(counts[0] > counts[1] * 5, 'Many facets, sparse falling lights');
   assert.equal(counts[2], 12, 'Only a few suspended particles');
-  assert.equal(counts[3], 96, 'Desktop cascade uses a fixed pool');
+  assert.equal(counts[3], 168, 'Desktop cascade uses a fixed pool');
   const mobilePaths = mobile.attributes.lightPath;
   let mobileCascade = 0;
   for (let index = 0; index < mobilePaths.count; index++) {
     if (mobilePaths.getY(index) === 3) mobileCascade++;
   }
-  assert.equal(mobileCascade, 40, 'Compact cascade stays within its smaller pool');
+  assert.equal(mobileCascade, 64, 'Compact cascade stays within its smaller pool');
   for (const geometry of [desktop, mobile, repeat]) geometry.dispose();
 });
 

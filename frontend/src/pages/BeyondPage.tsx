@@ -1,6 +1,6 @@
 import { translateText as t } from "../i18n/translate.ts";
 import {useEffect, useRef, useState} from 'react';
-import {MoreMediaFrame, ProposalHighlights, useMoreGallery, type MoreImage} from '../components/MoreExperienceMedia.tsx';
+import {MoreMediaFrame, ProposalHighlights, ProposalSpotlights, useMoreGallery, type MoreImage} from '../components/MoreExperienceMedia.tsx';
 import {ExperienceCollectionHeader} from '../components/ExperienceCollectionHeader.tsx';
 import moreMedia from '../data/moreExperiencesMedia.json';
 import '../moreExperiences.css';
@@ -32,7 +32,7 @@ const pathfinderGallery = {
 
 const projectDirectory = [
   {id: 'beyond-boats', title: 'BOATS The Musical', role: 'Academic Event Project · Team Leader', year: '2026', image: cover, thumbnail: 'boats'},
-  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', year: '2025', image: volunteerGallery.images[0], thumbnail: 'tsmt'},
+  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', image: volunteerGallery.images[0], thumbnail: 'tsmt'},
   {id: 'beyond-xdv', title: 'The Pathfinder', role: 'Event Receptionist', year: '2024', image: pathfinderGallery.images[0], thumbnail: 'pathfinder'},
 ];
 
@@ -60,7 +60,7 @@ function MoreProjectDirectory() {
                 <span className="more-directory-copy">
                   <span className="more-directory-role">{t(role)}</span>
                   <span className="more-directory-title">{t(title)}</span>
-                  <span className="more-directory-year">{year}</span>
+                  {year && <span className="more-directory-year">{year}</span>}
                   <span className="more-directory-arrow" aria-hidden="true">↗</span>
                 </span>
               </a>
@@ -141,8 +141,8 @@ function MoreChapterNavigation() {
 
 export function MoreExperiences() {
   const {open, dialog} = useMoreGallery();
-  const [cheering, rain] = volunteerGallery.images;
-  const [stage, group] = pathfinderGallery.images;
+  const [, rain, entrance] = volunteerGallery.images;
+  const [stage, , sideStage] = pathfinderGallery.images;
 
   return (
     <article className="portfolio-editorial more-journal more-journal-refresh">
@@ -157,10 +157,9 @@ export function MoreExperiences() {
           <header>
             <p className="more-kicker">{t("01 / Featured Academic Project")}</p>
             <h2 id="boats-title">{t("BOATS The Musical")}</h2>
-            <p className="more-deck">{t("From Research to Proposal.")}</p>
             <p className="more-meta"><strong>{t("Academic Event Project · Team Leader")}</strong>{t(" · 2026")}<br />{t("Introduction to Events & Entertainment")}<br />{t("University of Economics Ho Chi Minh City")}</p>
             <p>{t("BOATS The Musical was an academic event-planning project proposing a contemporary musical inspired by Vietnamese coastal culture.")}</p>
-            <p>{t("Working with an eight-member team, we developed an integrated proposal integrating creative direction, audience experience, operations, market research, and financial feasibility.")}</p>
+            <p>{t('I led an eight-member team. Our proposal covered creative direction, audience experience, operations, market research and financial feasibility.')}</p>
             <p className="more-scope">{t("Academic proposal · Not a live production")}</p>
           </header>
           <MoreMediaFrame image={cover} previewSrc="/media/more-experiences/directory-boats.webp" className="more-document more-cover"
@@ -168,9 +167,9 @@ export function MoreExperiences() {
             onOpen={opener => open({label: 'BOATS proposal cover', images: [cover]}, cover, opener)} />
         </div>
 
+        <ProposalSpotlights open={open} />
         <section className="more-leadership" aria-labelledby="boats-role">
-          <h3 id="boats-role">{t("My Role — Leading the Work Behind the Proposal")}</h3>
-          <p>{t("As Team Leader, I coordinated the proposal development process while taking direct responsibility for several core planning deliverables.")}</p>
+          <h3 id="boats-role">{t("My Contributions")}</h3>
           <dl className="more-leadership-list">
             {leadership.map(([title, description]) => <div key={title}><dt>{t(title)}</dt><dd>{t(description)}</dd></div>)}
           </dl>
@@ -191,20 +190,20 @@ export function MoreExperiences() {
         <header className="more-story-heading">
           <p className="more-kicker">{t("02 / Volunteer Experience")}</p>
           <h2 lang="vi" id="tsmt-title">{t("Tiếp Sức Mùa Thi 2025")}</h2>
-          <p className="more-deck">{t("Supporting People. Coordinating Teams.")}</p>
           <p className="more-meta"><strong>{t("Volunteer Deputy Site Leader")}</strong>{t(" · June 2025 · Examination support campaign")}</p>
         </header>
         <div className="more-feature more-field-feature">
-          <MoreMediaFrame image={cheering} previewSrc="/media/more-experiences/directory-tsmt.webp" caption={t(cheering.caption)} onOpen={opener => open(volunteerGallery, cheering, opener)} />
           <div className="more-field-copy">
-            <p>{t("Participated in Tiếp Sức Mùa Thi 2025, supporting students during the examination period through volunteer coordination and on-site assistance.")}</p>
             <h3>{t("My Contributions")}</h3>
             <ul className="more-contributions">
               <li>{t("Coordinated communication between organizing units and the on-site volunteer team.")}</li>
               <li>{t("Assigned volunteer tasks, monitored progress, and supported preparation and logistics.")}</li>
               <li>{t("Assisted candidates through guidance, encouragement and gift distribution.")}</li>
             </ul>
-            <MoreMediaFrame className="more-rain-photo" image={rain} caption={t(rain.caption)} onOpen={opener => open(volunteerGallery, rain, opener)} />
+          </div>
+          <div className="more-field-photos">
+            <MoreMediaFrame image={entrance} caption={entrance.caption} onOpen={opener => open(volunteerGallery, entrance, opener)} />
+            <MoreMediaFrame image={rain} caption={rain.caption} onOpen={opener => open(volunteerGallery, rain, opener)} />
           </div>
         </div>
         <Capabilities items={['Volunteer Coordination', 'Task Allocation', 'Communication', 'On-site Support']} />
@@ -216,7 +215,6 @@ export function MoreExperiences() {
             <header className="more-story-heading">
               <p className="more-kicker">{t("03 / Front-of-House Experience")}</p>
               <h2 id="xdv-title"><span lang="vi">{t("Xích Đạo Vuông")}</span>{t(" — The Pathfinder")}</h2>
-              <p className="more-deck">{t("Creating a Welcoming Experience.")}</p>
               <p className="more-meta"><strong>{t("Event Receptionist")}</strong>{t(" · Travel Group UEH")}<br />{t("23 December 2024 · Academic Competition")}</p>
             </header>
             <p>{t("Supported guest reception and front-of-house activities for The Pathfinder, an academic competition related to hospitality, tourism and travel.")}</p>
@@ -227,19 +225,17 @@ export function MoreExperiences() {
               <li>{t("Coordinated audience seating and supported reception activities throughout the event.")}</li>
             </ul>
           </div>
-          <div>
-            <MoreMediaFrame image={stage} previewSrc="/media/more-experiences/directory-pathfinder.webp" caption={t(stage.caption)} onOpen={opener => open(pathfinderGallery, stage, opener)} />
-            <MoreMediaFrame className="more-group-photo" image={group} caption={t(group.caption)} onOpen={opener => open(pathfinderGallery, group, opener)} />
+          <div className="more-field-photos">
+            <MoreMediaFrame image={sideStage} caption={sideStage.caption} onOpen={opener => open(pathfinderGallery, sideStage, opener)} />
+            <MoreMediaFrame image={stage} previewSrc="/media/more-experiences/directory-pathfinder.webp" caption={stage.caption} onOpen={opener => open(pathfinderGallery, stage, opener)} />
           </div>
         </div>
         <Capabilities items={['Guest Reception', 'Registration', 'Front-of-House Operations', 'Audience Coordination']} />
       </section>
 
-      <section className="more-closing" aria-labelledby="more-closing-title">
-        <h2 id="more-closing-title">{t("Every Experience Adds to the Way I Work.")}</h2>
-        <p>{t("From developing an event proposal to coordinating volunteers and welcoming guests, these experiences strengthened my approach to planning, collaboration, and people-centered event delivery.")}</p>
+      <footer className="more-closing">
         <a className="more-pill" href="#/experience/main">{t("← Back to Main Experience")}</a>
-      </section>
+      </footer>
       {t(dialog)}
     </article>
   );

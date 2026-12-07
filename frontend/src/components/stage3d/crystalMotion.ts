@@ -32,9 +32,10 @@ export function createCrystalLightGeometry(strands: ReturnType<typeof computeCry
     push(side * (3.65 + random(i + 501) * 1.35), -0.55 - random(i + 502) * 0.7, (random(i + 503) - 0.5) * 4.5, 1.2 + random(i + 504), 2, i + 700);
   }
   const lateral = strands.filter(strand => Math.abs(strand.x) > 2.8);
-  for (let i = 0; i < (compact ? 40 : 96) && lateral.length; i++) {
+  for (let i = 0; i < (compact ? 64 : 168) && lateral.length; i++) {
     const strand = lateral[i % lateral.length];
-    push(strand.x, -.08 - strand.length * .25, strand.z + .06, 3.5, 3, 1100 + i * 13);
+    const distance = (compact ? 2.1 : 3.1) + random(i + 724) * (compact ? 1.15 : 2.25);
+    push(strand.x, -.08 - strand.length * .25, strand.z + .06, distance, 3, 1100 + i * 13);
   }
   const geometry = new THREE.BufferGeometry();
   geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
@@ -43,6 +44,6 @@ export function createCrystalLightGeometry(strands: ReturnType<typeof computeCry
   geometry.setAttribute('travelWindow', new THREE.Float32BufferAttribute(windows, 1));
   geometry.computeBoundingSphere();
   // Vertex animation stays within this local bound; no CPU buffer writes/frame.
-  if (geometry.boundingSphere) geometry.boundingSphere.radius += 4;
+  if (geometry.boundingSphere) geometry.boundingSphere.radius += compact ? 4 : 7;
   return geometry;
 }

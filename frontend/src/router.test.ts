@@ -135,6 +135,16 @@ test('historical Beyond project links retain their target and canonical group UR
   assert.equal(resolveHashRoute('#/experience/uehg/').hash,'#/experience/uehg');
 });
 
+test('Main Experience project links resolve to the matching cards', () => {
+  for (const slug of ['uehg', 'choo', 'tba']) {
+    const projectId = `experience-work-${slug}`;
+    const hash = `#/experience/main?project=${projectId}`;
+    assert.deepEqual(resolveHashRoute(hash), {pageId: 'experience/main', hash, projectId});
+    assert.deepEqual(resolveHashRoute(`#/experience?project=${slug}`), {pageId: 'experience/main', hash, projectId});
+  }
+  assert.equal(resolveHashRoute('#/experience/main?project=boats').hash, '#/experience/main');
+});
+
 test('portfolio baseline data matches prompt specifications exactly', () => {
   assert.equal(CASE_STUDIES.length, 3, 'Must contain exactly 3 main experiences');
   

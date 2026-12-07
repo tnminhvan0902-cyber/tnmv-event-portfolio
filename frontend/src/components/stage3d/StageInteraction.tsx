@@ -27,8 +27,9 @@ export function StageInteraction() {
       const y = (event.clientY - rect.top) / rect.height;
       living.pointer.x = x;
       living.pointer.y = 1 - y;
-      living.ringTarget = y > .07 && y < .34 && x > .13 && x < .87 ? 1 : 0;
-      if (living.ringTarget) living.burstAt = performance.now();
+      const overRing = y >= 0 && y < .33 && x > .13 && x < .87;
+      if (overRing && !living.ringTarget) living.burstAt = performance.now();
+      living.ringTarget = overRing ? 1 : 0;
       const side = x < .20 || (y < .27 && x < .31) ? -1 : x > .80 || (y < .27 && x > .69) ? 1 : 0;
       living.drag.target = side ? .42 : 0;
       if (side) {
@@ -48,7 +49,7 @@ export function StageInteraction() {
     };
     const down = (event: PointerEvent) => {
       move(event);
-      if (allowed(event) && living.pointer.y > .48) { living.burstAt = performance.now(); invalidate(); }
+      if (living.ringTarget) { living.burstAt = performance.now(); invalidate(); }
     };
     const up = (event: PointerEvent) => { if (event.pointerType === 'touch') clear(); };
     const visibility = () => { if (document.hidden) { clear(); finishOpening(); } };

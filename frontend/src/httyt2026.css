@@ -57,15 +57,23 @@
 .httyt-page .httyt-opening-inner {display: grid; align-items: center;grid-template-columns:minmax(0,1fr) minmax(200px,270px);gap:22px 56px;}
 .httyt-page .httyt-opening-inner>.httyt-back {grid-column: 1 / -1; justify-self: start; min-height: 32px; display: inline-flex; align-items: center;}
 .httyt-page .httyt-opening-copy {max-width: 650px;}
-.httyt-page .httyt-project-name {font-size: 1rem; color: #ded2cd; margin-top: 10px;}
-.httyt-page .httyt-deck {font: 300 1.625rem/1.25 'Newsreader',Georgia,serif; color: #d9c8bd;}
-.httyt-page .httyt-playbill { justify-self: end;width:min(100%,270px);}
+.httyt-page #httyt-title {margin: 10px 0 20px; font-size:clamp(2.75rem, 5vw, 5.2rem); line-height:1.04; text-wrap:balance;}
+.httyt-page #httyt-title em {display:block; margin-top:8px; font-size:.72em;}
+.httyt-page .httyt-playbill {grid-column:2; grid-row:2 / span 2; justify-self:end; width:min(100%,244px);}
 .httyt-page .httyt-playbill .httyt-photo-open {position: relative; border-radius: 20px; box-shadow: 0 24px 64px #0006,0 7px 20px #0004; transition: transform 400ms var(--httyt-ease),box-shadow 400ms;}
 .httyt-page .httyt-playbill .httyt-photo-open::after {content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px #f4ddba38; pointer-events: none;}
 .httyt-page .httyt-playbill figcaption {text-align: center;background:#17131ce8;}
-.httyt-page .httyt-hero-scope {grid-column: 1 / -1; display: flex; gap: 24px; align-items: center; justify-content: space-between;}
 .httyt-page .httyt-role {font-size: 1.25rem; font-weight: 500; color: #f1e4d6;}
 .httyt-page .httyt-hero-context {display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 6px; color: var(--httyt-muted); font-size: .875rem;}
+.httyt-page .httyt-hero-focus {margin-top:8px; max-width:56ch; color:#e0d5cd; font-size:.875rem; line-height:1.7;}
+.httyt-page .httyt-opening .case-quick-links button {min-height:44px; background:#ecdbbf; color:#20151a;}
+.httyt-page .httyt-opening .case-quick-links button:hover {background:#fff0d8;}
+.httyt-page .httyt-act-nav {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px;}
+.httyt-page .httyt-act-nav button {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 8px; min-height:68px; padding:10px 12px; border:1px solid var(--httyt-line); border-radius:8px; background:#221924e8; color:#f4ebe1; text-align:start;}
+.httyt-page .httyt-act-nav button:is(:hover,:focus-visible) {background:#352839; border-color:#e3c7a7;}
+.httyt-page .httyt-act-nav button strong {grid-column:1; font:400 1.4rem/1 'Newsreader',Georgia,serif;}
+.httyt-page .httyt-act-nav button span:first-of-type {grid-area:2 / 1; color:#dfd0c4; font-size:.75rem; line-height:1.45;}
+.httyt-page .httyt-act-nav button span:last-of-type {grid-area:1 / 2; color:#e3c7a7;}
 .httyt-page .httyt-hero-actions {display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px;}
 .httyt-page .httyt-hero-results {grid-column: 1 / -1; padding-top: 16px; border-top: 1px solid var(--httyt-line);}
 .httyt-page .httyt-hero-results>p {font-size: .875rem; letter-spacing: .04em; text-transform: none;}
@@ -504,7 +512,6 @@
   .httyt-page .httyt-chapter-toggle {display: flex; justify-content: space-between; gap: 20px; align-items: center; min-height: 42px; width: 100%; padding: 6px 0; border: 0; background: none; font-size: .875rem; text-align: left;}
   .httyt-page .httyt-chapter-nav ol {display: none; position: absolute; top: calc(100% + 8px); right: 40px; width: min(270px,calc(100vw - 48px)); padding: 14px; max-height: calc(100dvh - 150px); overflow-y: auto; border: 1px solid #d3b68e44; border-radius: 20px; background: #17141bfa; box-shadow: 0 12px 36px #0005;}
   .httyt-page .httyt-chapter-nav[data-expanded='true'] ol {display: grid;}
-  .httyt-page .httyt-hero-scope {align-items: start;}
   .httyt-page .httyt-hero-actions {max-width: 240px;}
   .httyt-page {
     --httyt-local-nav-height: 53px;
@@ -544,13 +551,14 @@
   .httyt-page .httyt-chapter-nav {padding-inline: 22px;}
   .httyt-page .httyt-chapter-nav ol {right: 22px;}
   .httyt-page .httyt-opening {padding-block: 18px 28px;}
-  .httyt-page .httyt-opening-inner { align-items: center;grid-template-columns:minmax(0,1fr) 116px;gap:18px 16px;}
-  .httyt-page .httyt-project-name {font-size: .875rem; margin-top: 8px;}
-  .httyt-page .httyt-deck {font-size: 1.25rem;}
-  .httyt-page .httyt-playbill {width:116px;}
+  .httyt-page .httyt-opening-visual::before {background:linear-gradient(180deg,#140e1ae6,#140e1ac7 52%,#140e1a8c);}
+  .httyt-page .httyt-opening-inner {align-items:start;grid-template-columns:minmax(0,1fr);gap:16px;}
+  .httyt-page #httyt-title {font-size:clamp(2.25rem,10.8vw,3.5rem);text-wrap:initial;}
+  .httyt-page .httyt-act-nav {gap:6px;}
+  .httyt-page .httyt-act-nav button {padding:9px 7px;gap:4px;}
+  .httyt-page .httyt-playbill {grid-column:auto;grid-row:auto;justify-self:start;width:min(54%,180px);}
   .httyt-page .httyt-playbill .httyt-photo-open {border-radius: 18px;}
   .httyt-page .httyt-playbill figcaption {font-size: .875rem; line-height: 1.5;}
-  .httyt-page .httyt-hero-scope {display: grid; gap: 16px;}
   .httyt-page .httyt-role {font-size: 1.125rem;}
   .httyt-page .httyt-hero-context {display: block;}
   .httyt-page .httyt-hero-context span {display: block; margin-top: 3px;}

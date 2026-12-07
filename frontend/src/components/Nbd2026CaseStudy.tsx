@@ -7,7 +7,6 @@ import {pageIdToHash} from '../router.ts';
 import {EditorialMedia} from './Editorial.tsx';
 import {NbdAtmosphere} from './NbdAtmosphere.tsx';
 import {NbdProductionJourney} from './NbdProductionJourney.tsx';
-import {ProfessionalSnapshot} from './ProfessionalSnapshot.tsx';
 import {CaseQuickLinks} from './CaseQuickLinks.tsx';
 import {NBD_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
 import {NbdProjectGallery} from './NbdProjectGallery.tsx';
@@ -18,12 +17,12 @@ import '../nbd2026.css';
 import '../caseSnapshot.css';
 
 const chapters = [
-  ['nbd-stage', 'STAGE'],
-  ['nbd-vision', 'VISION'],
-  ['nbd-booth', 'BOOTH'],
-  ['nbd-planning', 'PLAN'],
-  ['nbd-showtime', 'SHOW'],
-  ['nbd-lessons', 'LEARN'],
+  ['nbd-stage', 'Overview'],
+  ['nbd-vision', 'Concept'],
+  ['nbd-booth', 'Booth'],
+  ['nbd-planning', 'Planning'],
+  ['nbd-showtime', 'Show day'],
+  ['nbd-lessons', 'Lessons'],
 ] as const;
 
 function ChapterNavigation({onNavigate, onActiveChapter}: {onNavigate: (id: string) => void; onActiveChapter: (index: number) => void}) {
@@ -188,19 +187,25 @@ export function Nbd2026CaseStudy() {
           <div className="nbd-hero-content">
             <p className="nbd-eyebrow">{t("01 / The Stage · UEH Guitar Club")}</p>
             <h1 id="nbd-title">{t("Nơi Bắt Đầu ")}<span>{t("2026 — ")}<em>{t("Ngược Dòng")}</em></span></h1>
-            <p className="nbd-featured-statement">{t(NBD_COPY.statement)}</p>
+            <p className="nbd-featured-statement">{t(NBD_SNAPSHOT.focus)}</p>
             <dl className="nbd-metadata">
               <div><dt>{t("Organizer")}</dt><dd>{t("UEH Guitar Club")}</dd></div>
               <div><dt>{t("Date")}</dt><dd><time dateTime="2026-01-25">{t("25 January 2026")}</time></dd></div>
-              <div><dt>{t("My role")}</dt><dd>{t("Head of Event Department")}</dd></div>
+              <div><dt>{t("My role")}</dt><dd>{t(NBD_SNAPSHOT.role)} · {t('Led a team of 26.')}</dd></div>
             </dl>
-            <CaseQuickLinks items={[['case-overview','Professional Snapshot'],['nbd-planning','Project evidence']]}/>
+            <CaseQuickLinks items={[["nbd-planning","Project evidence"],["nbd-booth","Promotional Booth"],["nbd-showtime","Show-day Operations"]]}/>
           </div>
         </div>
-        <div className="nbd-stage-summary nbd-inner">
-          <ProfessionalSnapshot content={NBD_SNAPSHOT}/>
-          <div className="nbd-project-overview case-reading"><h2>{t("Project Overview")}</h2><EditorialCopy text={NBD_COPY.overview}/></div>
-        </div>
+        <section id="case-overview" className="nbd-stage-summary nbd-inner" aria-labelledby="nbd-overview-title" tabIndex={-1}>
+          <div className="nbd-project-overview case-reading">
+            <h2 id="nbd-overview-title">{t('Project Overview')}</h2>
+            <EditorialCopy text={NBD_COPY.overview}/>
+          </div>
+          <div className="nbd-outcomes">
+            <h3>{t(NBD_SNAPSHOT.outcomeLabel)}</h3>
+            <ul>{NBD_SNAPSHOT.outcomes.map(outcome => <li key={outcome}>{t(outcome)}</li>)}</ul>
+          </div>
+        </section>
       </section>
 
       <section id="nbd-vision" className="nbd-chapter nbd-vision" aria-labelledby="nbd-vision-title" data-nbd-chapter tabIndex={-1}>
@@ -208,8 +213,7 @@ export function Nbd2026CaseStudy() {
           <p className="nbd-eyebrow">{t("02 / The Vision")}</p>
           <div className="nbd-vision-grid">
             <div>
-              <h2 id="nbd-vision-title">{t("One idea.")}<br/><em>{t("One direction.")}</em></h2>
-              <h3 className="nbd-vision-subtitle">{t("Concept Development")}</h3>
+              <h2 id="nbd-vision-title">{t('Concept Development')}</h2>
               <EditorialCopy text={NBD_COPY.vision}/>
               <ol className="nbd-vision-steps">
                 <li>{t("Collaborative Ideation")}</li>
@@ -226,8 +230,7 @@ export function Nbd2026CaseStudy() {
         <div className="nbd-inner">
           <p className="nbd-eyebrow">{t("03 / Beyond the Stage")}</p>
           <div className="nbd-chapter-heading">
-            <h2 id="nbd-booth-title">{t("Bringing the")}<br/><em>{t("idea closer.")}</em></h2>
-
+            <h2 id="nbd-booth-title">{t('Promotional Booth')}</h2>
           </div>
           <div className="nbd-booth-layout">
             <motion.div {...reveal}><NbdProjectGallery id="nbd-booth-photo" label={t("Promotional booth photographs")} photos={boothPhotos}/><aside className="nbd-booth-result" aria-label={t("Collective booth campaign outcomes")}><p>{t("Collective booth campaign outcome")}</p><dl><div><dt>{t("700+")}</dt><dd>{t("Promotional engagements")}</dd></div><div><dt>{t("Approximately 100")}</dt><dd>{t("Additional ticket sales through booth activity")}</dd></div></dl></aside></motion.div>
@@ -239,8 +242,7 @@ export function Nbd2026CaseStudy() {
       <section id="nbd-planning" className="nbd-chapter nbd-planning" aria-labelledby="nbd-planning-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
           <p className="nbd-eyebrow">{t("04 / Behind the Scenes")}</p>
-          <h2 id="nbd-planning-title">{t("The Work")}<br/><em>{t("Behind the Show.")}</em></h2>
-          <p className="nbd-evidence-label">{t("Production Planning / Coordination / Evidence")}</p>
+          <h2 id="nbd-planning-title">{t('Production Planning')}</h2>
           <NbdProductionJourney photos={[
             eventPhoto('behind-rehearsal', 'Rehearsal & Production Preparation', 'The auditorium and stage during production rehearsal'),
             eventPhoto('behind-team', 'Team Preparation', 'Team members preparing materials and discussing work in the auditorium'),
@@ -252,7 +254,7 @@ export function Nbd2026CaseStudy() {
       <section id="nbd-showtime" className="nbd-chapter nbd-showtime" aria-labelledby="nbd-showtime-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
           <p className="nbd-eyebrow">{t("05 / Showtime")}</p>
-          <h2 id="nbd-showtime-title">{t("When preparation")}<br/><em>{t("becomes real.")}</em></h2>
+          <h2 id="nbd-showtime-title">{t('Show-day Operations')}</h2>
         </div>
         <motion.div {...reveal} className="nbd-showtime-gallery"><NbdProjectGallery id="nbd-showtime-photo" label={t("Showtime photographs")} photos={showPhotos}/><aside className="nbd-attendance-context"><strong>{t("900+")}</strong><span>{t("Attendees at the live music event")}<small>{t("Collective event outcome · Concert atmosphere")}</small></span></aside></motion.div>
         <div className="nbd-inner nbd-showtime-copy">
@@ -277,7 +279,7 @@ export function Nbd2026CaseStudy() {
       <section id="nbd-lessons" className="nbd-chapter nbd-lessons" aria-labelledby="nbd-lessons-title" data-nbd-chapter tabIndex={-1}>
         <div className="nbd-inner">
           <p className="nbd-eyebrow">{t("06 / Lessons to Action")}</p>
-          <h2 id="nbd-lessons-title">{t("Lessons we")}<br/><em>{t("carried forward.")}</em></h2>
+          <h2 id="nbd-lessons-title">{t('Challenges & Lessons')}</h2>
           <div className="nbd-reflection-summary">
             {reflectionGroups.map(group => <div key={group.title}>
               <h3>{t(group.title)}</h3>

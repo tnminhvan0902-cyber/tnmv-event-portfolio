@@ -197,11 +197,11 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
               )}
             </p>
             <div className="home-intro-actions">
-              <a className="home-hero-link home-hero-link--primary" href="#/experience/main">
-                {t("Explore My Experience")} <ArrowUpRight size={17} aria-hidden="true" />
+              <a className="home-hero-link home-hero-link--framed" href="#/experience/main">
+                {t("Explore My Experience")} <ArrowUpRight size={13} aria-hidden="true" />
               </a>
               <a
-                className="home-hero-link home-hero-link--quiet"
+                className="home-hero-link"
                 href={CV_DOCUMENTS[0].url}
                 target="_blank"
                 rel="noopener noreferrer"

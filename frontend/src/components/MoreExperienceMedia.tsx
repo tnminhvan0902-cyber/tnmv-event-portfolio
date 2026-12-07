@@ -9,6 +9,17 @@ export type MoreImage = {id: MediaId; caption: string; controlLabel?: string};
 type Gallery = {label: string; images: readonly MoreImage[]};
 type OpenGallery = (gallery: Gallery, image: MoreImage, opener: HTMLButtonElement) => void;
 
+const workBreakdown: MoreImage = {id: 'BOATS-36', caption: 'Work Breakdown Structure', controlLabel: 'WBS'};
+const baseCase: MoreImage = {id: 'BOATS-61', caption: 'Projected revenue and Base Case', controlLabel: 'Revenue / Base Case'};
+const prototype: MoreImage = {id: 'BOATS-25', caption: 'Homepage and ticket information', controlLabel: 'Event & Tickets'};
+
+const proposalSpotlights = [
+  {image: workBreakdown, title: 'WBS', summary: 'I mapped tasks and responsibilities for the team.'},
+  {image: baseCase, title: 'Financial model', summary: 'I worked on cost estimates, proposed prices and break-even.'},
+  {image: prototype, title: 'Website prototype', summary: 'I defined the structure. A teammate built the prototype.'},
+];
+const spotlightGallery = {label: 'Selected proposal evidence', images: proposalSpotlights.map(item => item.image)};
+
 const evidence: readonly {label: string; title: string; description: string; attribution: string; images: readonly MoreImage[]}[] = [
   {
     label: "Interplay", title: "Interplay & Introduction",
@@ -44,7 +55,7 @@ const evidence: readonly {label: string; title: string; description: string; att
     attribution: "I defined the initial website structure and briefed the team member responsible for implementation.",
     images: [
       {id: 'BOATS-24', caption: "Conceptual website introduction", controlLabel: "Introduction"},
-      {id: 'BOATS-25', caption: "Homepage and ticket information", controlLabel: "Event & Tickets"},
+      prototype,
       {id: 'BOATS-26', caption: "Merchandise and booking journey", controlLabel: "Booking & Merch"},
       {id: 'BOATS-29', caption: "Simulated checkout", controlLabel: "Checkout Demo"},
     ],
@@ -54,7 +65,7 @@ const evidence: readonly {label: string; title: string; description: string; att
     description: "The WBS organizes task delegation and workstreams. The schedule and master layout show how the team planned timing, venue operations and staging.",
     attribution: "I developed the WBS. The Gantt chart and venue and stage planning reflect collaborative work.",
     images: [
-      {id: 'BOATS-36', caption: "Work Breakdown Structure", controlLabel: "WBS"},
+      workBreakdown,
       {id: 'BOATS-37', caption: "Proposed schedule and Gantt chart", controlLabel: "Gantt Chart"},
       {id: 'BOATS-41', caption: "Venue master layout", controlLabel: "Master Layout"},
     ],
@@ -66,7 +77,7 @@ const evidence: readonly {label: string; title: string; description: string; att
     images: [
       {id: 'BOATS-60', caption: "Projected cost summary", controlLabel: "Cost Summary"},
       {id: 'BOATS-57', caption: "Detailed expense estimates", controlLabel: "Expenses"},
-      {id: 'BOATS-61', caption: "Projected revenue and Base Case", controlLabel: "Revenue / Base Case"},
+      baseCase,
       {id: 'BOATS-47', caption: "Proposed ticket pricing", controlLabel: "Ticket Pricing"},
     ],
   },
@@ -106,6 +117,21 @@ export function useMoreGallery() {
     opener.current?.focus({preventScroll: true});
   }} />;
   return {open, dialog};
+}
+
+export function ProposalSpotlights({open}: {open: OpenGallery}) {
+  return <section className="more-proposal-spotlights" aria-labelledby="boats-spotlights-title">
+    <h3 id="boats-spotlights-title">{t(spotlightGallery.label)}</h3>
+    <div className="more-proposal-grid">
+      {proposalSpotlights.map(({image, title, summary}) => (
+        <div key={image.id}>
+          <MoreMediaFrame image={image} previewSrc={`/media/more-experiences/boats/preview-${image.id.toLowerCase()}.webp`}
+            className="more-document" onOpen={opener => open(spotlightGallery, image, opener)} />
+          <h4>{t(title)}</h4><p>{t(summary)}</p>
+        </div>
+      ))}
+    </div>
+  </section>;
 }
 
 function MoreLightbox({gallery, initial, onClose}: {gallery: Gallery; initial: number; onClose: () => void}) {
@@ -161,7 +187,7 @@ export function ProposalHighlights({open}: {open: OpenGallery}) {
 
   return (
     <section className="more-evidence" aria-labelledby="boats-evidence">
-      <h3 id="boats-evidence">{t("The Proposal Journey")}</h3>
+      <h3 id="boats-evidence">{t("Browse the proposal")}</h3>
       <div className="more-evidence-shell">
         <div className="more-evidence-tabs" role="tablist" aria-label={t("Proposal chapters")} onKeyDown={event => {
           const next = cyclicSelection(tab, event.key, evidence.length);

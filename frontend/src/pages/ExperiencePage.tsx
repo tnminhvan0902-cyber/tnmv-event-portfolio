@@ -1,4 +1,4 @@
-import {ArrowUpRight} from 'lucide-react';
+import {ArrowDown, ArrowUpRight} from 'lucide-react';
 import {translateText as t} from '../i18n/translate.ts';
 import {CASE_STUDIES} from '../data/portfolioData.ts';
 import {ExperienceCollectionHeader} from '../components/ExperienceCollectionHeader.tsx';
@@ -10,10 +10,24 @@ import '../experience.css';
 import '../experienceIndex.css';
 
 const mainExperiences = ['uehg', 'choo', 'tba'].map(slug => CASE_STUDIES.find(study => study.slug === slug)!);
+const projectLabels = {uehg: 'UEH Guitar Club', choo: 'CHOO × PEPSI', tba: 'TBA'} as const;
 
 function MainExperience() {
   return <div className="experience-index-page"><ExperienceScrollAtmosphere/><div className="experience-index-shell">
     <ExperienceCollectionHeader current="main" title="Main Experience"/>
+    <nav className="experience-project-jumps" aria-label={t('Jump to a project')}>
+      {mainExperiences.map(study => {
+        const id = `experience-work-${study.slug}`;
+        const href = `#/experience/main?project=${id}`;
+        return <a key={id} href={href} onClick={event => {
+          if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || window.location.hash !== href) return;
+          event.preventDefault();
+          const card = document.getElementById(id);
+          card?.focus({preventScroll: true});
+          card?.scrollIntoView({block: 'start', behavior: 'instant'});
+        }}>{t(projectLabels[study.slug])}<ArrowDown size={13} aria-hidden="true" /></a>;
+      })}
+    </nav>
     <section className="experience-work-list" aria-label={t('Main Experience')}>
       {mainExperiences.map((study, index) => <ExperienceWorkCard key={study.id} study={study} index={index}/>)}
     </section>

@@ -6,6 +6,12 @@ import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/Expe
 import {TbaHeroFilm} from '../components/TbaHeroFilm.tsx';
 const flows=[['Prepare and submit.','Collect project and vendor information, complete the required paperwork and submit it for relevant review.','Project Admin → Project Lead / relevant teams'],['Project Lead confirmation.','The Project Lead confirms the assigned workstream scope and commercial details.','Project Lead / Account'],['Procurement review.','Procurement reviews the relevant costs and documentation; I follow up on missing information or requested corrections.','Procurement'],['Sign and record.','Coordinate contract signing and required hard-copy tracking after authorized review.','Authorized signatories · Project Admin coordinates records'],['Close and follow through.','Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.','Project Admin coordinates · Accounting / authorized parties review']];
 
+function jumpToTbaSection(id: string) {
+  const section = document.getElementById(id);
+  section?.focus({preventScroll: true});
+  section?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+}
+
 const projects = [
   {
     company: 'Kim Oanh Group',
@@ -131,17 +137,18 @@ function TbaProcess() {
 
 export function TbaCaseStudyPage() {
   return (
-    <article className="tba-case">
+    <article className="tba-case" aria-labelledby="tba-title">
       <section className="tba-hero" id="top" tabIndex={-1}>
         <div className="tba-hero-image" aria-hidden="true" />
         <div className="tba-hero-copy">
           <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
-          <p className="tba-kicker">{t("TBA COMMUNICATION / SELECTED EXPERIENCE / 2026")}</p>
-          <h1>{t("Project Administration")}</h1>
-          <p>{t("Freelance Project Admin coordinating contracts, approvals, vendor communication and administrative follow-through.")}</p>
-          <div className="tba-stats"><span>{t("March–June 2026")}</span><span>{t("22 workstreams")}</span><span>{t("2 corporate events")}</span></div>
+          <p className="tba-kicker">{t('Project Administration')} · {t('March–June 2026')}</p>
+          <h1 id="tba-title">TBA Communication</h1>
+          <p className="tba-role">{t('Freelance Project Admin')}</p>
+          <p className="tba-hero-focus">{t('I coordinated contracts, approvals, vendor communication and document follow-up.')}</p>
+          <div className="tba-stats"><span>{t('22 assigned workstreams')}</span><span>{t('2 corporate events')}</span></div>
           <div className="tba-hero-actions">
-            <a className="tba-pill" href="#tba-archive" onClick={event => { event.preventDefault(); document.getElementById('tba-archive')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}); }}>{t("Explore the Project Archive")} <span aria-hidden="true">↘</span></a>
+            <button type="button" className="tba-pill" onClick={() => jumpToTbaSection('tba-archive')}>{t('Explore the Project Archive')} <span aria-hidden="true">↓</span></button>
             <TbaHeroFilm />
           </div>
         </div>
@@ -149,7 +156,15 @@ export function TbaCaseStudyPage() {
       <ExperienceCaseNavigation sections={[['productions','Corporate events'],['tba-archive','Project archive'],['tba-process','Document workflow']]} />
       <TbaProductions />
       <section className="tba-section" id="tba-archive" tabIndex={-1} aria-label={t("Project archive")}>
-        <TbaProjectArchive />
+        <div className="tba-archive-layout">
+          <aside className="tba-workflow-summary" aria-labelledby="tba-archive-workflow">
+            <h2 id="tba-archive-workflow">{t('Document workflow')}</h2>
+            <ol><li>{t('Prepare and submit')}</li><li>{t('Coordinate reviews')}</li><li>{t('Record and follow up')}</li></ol>
+            <p>{t('I prepared, submitted and followed up on documentation; approval and financial authority remained with the designated teams.')}</p>
+            <button type="button" onClick={() => jumpToTbaSection('tba-process')}>{t('View workflow details')} <span aria-hidden="true">↓</span></button>
+          </aside>
+          <TbaProjectArchive />
+        </div>
       </section>
       <TbaProcess />
       <section className="tba-section tba-expectations">

@@ -7,13 +7,11 @@ import { useLanguage } from '../i18n/LanguageProvider.tsx';
 import { ABOUT_CONTENT as copy } from '../data/aboutContent.ts';
 import '../about.css';
 
-const approachLabels = ['Prepare', 'Coordinate', 'Support'];
-
-function highlightText(source: string) {
-  return t(source).split('**').map((part, index) =>
-    index % 2 ? <mark key={index}>{part}</mark> : part,
-  );
-}
+const workExamples = [
+  {title: 'Production planning', example: 'Nơi Bắt Đầu 2026 — Ngược Dòng', link: '#/experience/uehg/nbd-2026'},
+  {title: 'Gift redemption operations', example: 'CHOO × PEPSI Tết 2026', link: '#/experience/choo'},
+  {title: 'Document workflow', example: 'TBA Communication', link: '#/experience/tba'},
+] as const;
 
 export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
   useLanguage();
@@ -24,72 +22,53 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
           <header className="about-intro">
             <h1 id="about-title">{t("Trần Như ")}<em>{t("Minh Vân")}</em></h1>
             <p className="editorial-role">{t("Event Planning & Project Coordination")}</p>
-            <h2>{t(copy.heading)}</h2>
-            <p>{t(copy.introduction[0])}</p>
-            <AboutCvAccess preview />
+            <p>{t('I study Event & Leisure Management at UEH. My experience includes planning live events, coordinating project paperwork and running operations on site.')}</p>
           </header>
 
-          <AboutPortrait />
-
+          <div className="about-portrait-composition">
+            <AboutPortrait />
+            <ul className="about-portrait-traits" role="list">
+              {['Aesthetic-minded', 'Collaborative', 'Attentive', 'Adaptable'].map(trait => <li key={trait} lang="en">{trait}</li>)}
+            </ul>
+          </div>
+          <AboutCvAccess preview />
         </div>
       </section>
 
-      <section id="about-approach" className="about-chapter about-approach" aria-labelledby="about-approach-title">
-        <div className="about-chapter-inner about-approach-layout">
-          <header>
-            <h2 id="about-approach-title">{t(copy.approachHeading)}</h2>
-          </header>
-          <ol className="about-approach-steps" role="list">
-            {copy.approach.map((item, index) => (
-              <li key={item.title}>
-                <h3>{t(approachLabels[index])}</h3>
-                <p>{highlightText(item.body)}</p>
-              </li>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      <section id="about-capabilities" className="about-chapter about-capabilities" aria-labelledby="about-capabilities-title">
+      <section id="about-capabilities" className="about-chapter" aria-labelledby="about-capabilities-title">
         <div className="about-chapter-inner">
-          <h2 id="about-capabilities-title">{t("Professional Capabilities")}</h2>
-          <div className="about-capabilities-layout">
-            <div className="about-capability-groups">
-              {copy.capabilities.map(group => (
-                <div className="about-capability-group" key={group.title}>
-                  <h3>{t(group.title)}</h3>
-                  <ul>
-                    {group.items.map(item => <li key={item}>{t(item)}</li>)}
-                  </ul>
-                </div>
-              ))}
-            </div>
+          <h2 id="about-capabilities-title">{t('Skills & Responsibilities')}</h2>
+          <div className="about-capability-groups">
+            {copy.capabilities.map(group => (
+              <div className="about-capability-group" key={group.title}>
+                <h3>{t(group.title)}</h3>
+                <ul>{group.items.map(item => <li key={item}>{t(item)}</li>)}</ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
+      <section id="about-approach" className="about-chapter" aria-labelledby="about-project-examples">
+        <div className="about-chapter-inner about-work-details">
+            <div>
+              <h2 id="about-project-examples">{t('Project examples')}</h2>
+              <ul className="about-work-links" role="list">
+                {workExamples.map(({title,example,link}) => (
+                  <li key={link}><a href={link}><span>{t(title)}<small>{t(example)}</small></span><span aria-hidden="true">↗</span></a></li>
+                ))}
+              </ul>
+            </div>
             <div className="about-hosting-photos">
               <figure>
-                <img
-                  src="/media/about/mc_signal_seeker_host.webp"
-                  width={2048}
-                  height={1364}
-                  loading="lazy"
-                  decoding="async"
-                  alt={t("Minh Vân speaking into a microphone in front of the Signal Seeker talkshow screen.")}
-                />
-                <figcaption>{t("Signal Seeker · UEH Academic Talkshow")}</figcaption>
+                <img src="/media/about/mc_signal_seeker_host.webp" width={2048} height={1364} loading="lazy" decoding="async" alt={t('Minh Vân speaking into a microphone in front of the Signal Seeker talkshow screen.')} />
+                <figcaption>{t('Signal Seeker · UEH Academic Talkshow')}</figcaption>
               </figure>
               <figure>
-                <img
-                  src="/media/about/mc_uehg_band_stage.webp"
-                  width={2048}
-                  height={1365}
-                  loading="lazy"
-                  decoding="async"
-                  alt={t("Minh Vân and another host standing under the stage lights at UEHG Band 2025.")}
-                />
-                <figcaption>{t("UEHG Band 2025 · Event Hosting")}</figcaption>
+                <img src="/media/about/mc_uehg_band_stage.webp" width={2048} height={1365} loading="lazy" decoding="async" alt={t('Minh Vân and another host standing under the stage lights at UEHG Band 2025.')} />
+                <figcaption>{t('UEHG Band 2025 · Event Hosting')}</figcaption>
               </figure>
             </div>
-          </div>
         </div>
       </section>
 

@@ -69,8 +69,11 @@ export function UehgOverviewPage() {
             <header>
               <p className="editorial-kicker">{t("Main Experience · ")}{t(study.period)}</p>
               <h1 id="uehg-title">{t("UEH Guitar Club")}</h1>
-              <p className="uehg-role">{t(study.role)}</p>
-              <p>{t("Event planning, concerts and club productions.")}</p>
+              <p className="uehg-role">{t('Head of Event Department')} <span>· {t('Led a team of 26.')}</span></p>
+              <nav className="uehg-project-shortcuts" aria-label={t('Featured Projects')}>
+                <a href={pageIdToHash('experience/uehg/nbd-2026')}>Nơi Bắt Đầu 2026 <span aria-hidden="true">↗</span></a>
+                <a href={pageIdToHash('experience/uehg/httyt-2026')}>Hành Trình Trao Yêu Thương 2026 <span aria-hidden="true">↗</span></a>
+              </nav>
             </header>
             <div className="uehg-group-photo"><EditorialMedia slot={groupPhoto} priority/></div>
           </div>
@@ -81,8 +84,6 @@ export function UehgOverviewPage() {
         <div className="uehg-scene-inner uehg-leadership-grid">
           <div><h2 id="uehg-journey-title">{t("Team leadership")}</h2><p className="uehg-progression">{t(study.role)}</p></div>
           <div className="uehg-leadership-copy">
-            <strong className="uehg-team-size">{t("26 ")}<small>{t("Members Led")}</small></strong>
-            <p>{t(study.oneLineSummary)}</p>
             <ul aria-label={t("Leadership responsibilities")}>
               <li>{t("Planning")}</li><li>{t("Task delegation")}</li><li>{t("Progress monitoring")}</li><li>{t("Coordination")}</li>
             </ul>

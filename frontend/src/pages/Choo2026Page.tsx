@@ -70,13 +70,23 @@ export function Choo2026Page() {
     <section id="choo-opening" tabIndex={-1} className="choo-opening" data-has-photo={!!hero} aria-labelledby="choo-title">
       {hero && <img className="choo-hero-image" src={hero.publicPath} alt={t("")} width={hero.resolution.width} height={hero.resolution.height} fetchPriority="high" loading="eager" decoding="async" style={{'--choo-focal': hero.focalPoint.desktop, '--choo-focal-mobile': hero.focalPoint.mobile} as React.CSSProperties}/>}
       <div className="choo-shell"><a className="choo-link" href={pageIdToHash('experience/main')}>{t("Back to Experience")}</a>
-        <div className="choo-hero-grid"><header className="choo-hero-copy"><p className="choo-kicker choo-selected-label">{t("Selected Experience / Brand Activation / 2026")}</p><ChooBrand variant="hero"/>
-          <h1 id="choo-title">PEPSI<br/><em>Tết 2026</em></h1><p className="choo-hero-role">{t("Event Coordinator · Gift Redemption Zone")}</p>
-          <CaseQuickLinks items={[['choo-experience','My responsibilities'],['choo-booth','Gift redemption operations']]}/>
-        </header><div className="choo-hero-context"><p className="choo-campaign-name">{t("PEPSI — Ngàn Khoảnh Khắc Vàng, Mang Tết Về Nhà")}</p>
-          <p className="choo-hero-date">{t("16–18 January 2026 · Ho Chi Minh City")}</p><p className="choo-hero-categories">{t("Brand Activation / Customer Experience / On-site Operations")}</p>
-        </div></div>
-        <dl className="choo-hero-facts"><div><dt>{t("4 staff")}</dt><dd>{t("2 PGs + 2 helpers under my supervision")}</dd></div><div><dt>{t("3 days")}</dt><dd>{t("On-site activation operations")}</dd></div><div><dt>{t("2,800")}</dt><dd>{t("Initial giveaway stock")}<span>{t("Additional gifts were distributed.")}</span></dd></div></dl>
+        <div className="choo-hero-grid">
+          <header className="choo-hero-copy">
+            <p className="choo-kicker choo-selected-label">{t('Brand Activation')} · {t('16–18 January 2026 · Ho Chi Minh City')}</p>
+            <h1 id="choo-title">PEPSI <em>Tết 2026</em></h1>
+            <p className="choo-hero-role">{t('Event Coordinator · Gift Redemption Zone')}</p>
+            <CaseQuickLinks items={[["choo-experience", "My responsibilities"], ["choo-booth", "Gift redemption operations"], ["choo-pressure", "Peak-hour coordination"]]}/>
+          </header>
+          <div className="choo-hero-context">
+            <ChooBrand variant="hero"/>
+            <p className="choo-campaign-name">{t('PEPSI — Ngàn Khoảnh Khắc Vàng, Mang Tết Về Nhà')}</p>
+          </div>
+        </div>
+        <dl className="choo-hero-facts">
+          <div><dt>{t('4 staff')}</dt><dd>{t('2 PGs + 2 helpers under my supervision')}</dd></div>
+          <div><dt>{t('2,800')}</dt><dd>{t('Initial giveaway stock')}<span>{t('Additional gifts were distributed.')}</span></dd></div>
+          <div><dt>{t('3 days')}</dt><dd>{t('On-site activation operations')}</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -104,7 +114,12 @@ export function Choo2026Page() {
 
     <section id="choo-pressure" tabIndex={-1} className="choo-section choo-pressure" aria-labelledby="choo-pressure-title"><div className="choo-shell">
       <header className="choo-section-heading"><p className="choo-kicker">04 / {t("On-site coordination")}</p><h2 id="choo-pressure-title">{t("Peak-hour coordination")}</h2></header>
-      <div className="choo-pressure-layout"><ChooPhoto id="peak-redemption"/><div className="choo-pressure-situation"><p>{t("As the evening concert approached, significantly more visitors gathered around the Gift Redemption Zone.")}</p><p>{t("Concert-related tickets were among the available promotional rewards, increasing demand at the counter.")}</p><p>{t("The growing crowd created operational pressure on the existing staff and redemption process.")}</p></div></div>
+      <div className="choo-pressure-layout"><ChooPhoto id="peak-redemption"/><div className="choo-pressure-situation">
+        <h3>{t('When the queue grew')}</h3>
+        <p>{t("As the evening concert approached, significantly more visitors gathered around the Gift Redemption Zone.")}</p>
+        <p>{t("Concert-related tickets were among the available promotional rewards, increasing demand at the counter.")}</p>
+        <p>{t('I requested extra staff from the activation lead and arranged portable chargers so the team could keep processing redemptions.')}</p>
+      </div></div>
       <dl className="choo-pressure-actions">{CHOO_PRESSURE_ACTIONS.map(action => <div key={action.title}><dt>{t(action.title)}</dt><dd>{t(action.text)}</dd></div>)}</dl><p className="choo-escalation"><strong>{t("Escalation.")}</strong> {t(CHOO_ESCALATION)}</p>
       <aside className="choo-debrief" aria-labelledby="choo-debrief-title"><h3 id="choo-debrief-title">{t("The daily debrief.")}</h3><div><p>{t("After each activation day, the team gathered to discuss issues experienced during operation, feedback from team members, and practical adjustments for subsequent sessions.")}</p></div></aside>
     </div></section>

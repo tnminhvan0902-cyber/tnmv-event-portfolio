@@ -1,6 +1,7 @@
 import { PageId } from './types.ts';
 const projectAliases:Record<string,string>={boats:'beyond-boats','beyond-boats':'beyond-boats',tsmt:'beyond-tsmt','beyond-tsmt':'beyond-tsmt',xdv:'beyond-xdv','beyond-xdv':'beyond-xdv'};
 const projectAlias=(key:string)=>Object.hasOwn(projectAliases,key)?projectAliases[key]:undefined;
+const mainProjects = ['uehg', 'choo', 'tba'];
 export function pageIdToHash(pageId:PageId):string {
   if(pageId==='home')return '#/';
   if(pageId==='experience')return '#/experience/main';
@@ -18,7 +19,11 @@ export function resolveHashRoute(hash:string):HashRoute {
     pageId='experience/more';projectId=projectAlias(routePath.slice('beyond/'.length))||projectAlias(params.get('project')||'');
   }else if(routePath==='experience/more'){
     pageId='experience/more';projectId=projectAlias(params.get('project')||'');
-  }else if(routePath==='experience'||routePath==='experience/main'||routePath==='experience/selected')pageId='experience/main';
+  }else if(routePath==='experience'||routePath==='experience/main'||routePath==='experience/selected'){
+    pageId='experience/main';
+    const selected=params.get('project')?.replace(/^experience-work-/, '');
+    if(selected && mainProjects.includes(selected))projectId=`experience-work-${selected}`;
+  }
   else if(routePath==='experience/tba'||routePath==='tba')pageId='experience/tba';
   else if(routePath==='experience/uehg'||routePath==='uehg')pageId='experience/uehg';
   else if(routePath==='experience/uehg/nbd-2026')pageId='experience/uehg/nbd-2026';
