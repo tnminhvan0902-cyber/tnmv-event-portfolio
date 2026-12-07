@@ -133,13 +133,16 @@ export function TbaCaseStudyPage() {
   return (
     <article className="tba-case">
       <section className="tba-hero" id="top" tabIndex={-1}>
-        <TbaHeroFilm />
+        <div className="tba-hero-image" aria-hidden="true" />
         <div className="tba-hero-copy">
           <p className="tba-kicker">{t("TBA COMMUNICATION / SELECTED EXPERIENCE / 2026")}</p>
           <h1>{t("Project Administration")}</h1>
           <p>{t("Freelance Project Admin coordinating contracts, approvals, vendor communication and administrative follow-through.")}</p>
           <div className="tba-stats"><span>{t("March–June 2026")}</span><span>{t("22 workstreams")}</span><span>{t("2 corporate events")}</span></div>
-          <a className="tba-pill" href="#tba-archive" onClick={event => { event.preventDefault(); document.getElementById('tba-archive')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}); }}>{t("Explore the Project Archive")} <span aria-hidden="true">↘</span></a>
+          <div className="tba-hero-actions">
+            <a className="tba-pill" href="#tba-archive" onClick={event => { event.preventDefault(); document.getElementById('tba-archive')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'}); }}>{t("Explore the Project Archive")} <span aria-hidden="true">↘</span></a>
+            <TbaHeroFilm />
+          </div>
         </div>
       </section>
       <ExperienceCaseNavigation sections={[['productions','Corporate events'],['tba-archive','Project archive'],['tba-process','Document workflow']]} />
