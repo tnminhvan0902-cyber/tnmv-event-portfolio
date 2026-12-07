@@ -1,12 +1,9 @@
 ﻿/** M4 copy supplied and approved by the portfolio owner. About only. */
 export const ABOUT_CONTENT={
- eyebrow:'THE PERSON BEHIND THE PLAN',
  heading:'A Little About Me.',
  introduction:[
   "I'm Trần Như Minh Vân, an Event & Leisure Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.",
-  'What draws me to event planning is the preparation behind every meaningful moment — turning ideas into actionable plans, organizing the details, and bringing people together to make things happen.',
  ],
- statement:'I like turning an idea into a plan the whole team can use. Clear responsibilities leave more room to look after the people at the event.',
  approachHeading:'How I Approach an Event',
  approach:[
   {title:'Thoughtful Preparation',body:'Map out the **timeline, rundown and budget** so the team knows what needs to happen before show day.'},

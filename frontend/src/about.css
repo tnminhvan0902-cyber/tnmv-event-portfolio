@@ -127,10 +127,6 @@
   gap: clamp(24px, 6vw, 80px);
 }
 
-.about-page .about-approach-intro p:last-child {
-  max-width: 40ch;
-}
-
 .about-page .about-approach-steps {
   margin: 0;
   padding: 0;

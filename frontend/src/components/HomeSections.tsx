@@ -31,10 +31,8 @@ export function HomeSections() {
           </figcaption>
         </figure>
         <div className="home-about-copy">
-          <p className="home-eyebrow" data-reveal-item="up">{t("The person behind the plan")}</p>
           <h2 id="home-about-title"><RevealWords text={t("A Little About Me.")} /></h2>
           <p data-reveal-item="up">{t(ABOUT_CONTENT.introduction[0])}</p>
-          <p data-reveal-item="up">{t(ABOUT_CONTENT.introduction[1])}</p>
           <a className="home-link" href="#/about" data-reveal-item="up">
             {t("A little more about me")}
             <ArrowUpRight size={19} aria-hidden="true" />

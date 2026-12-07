@@ -22,7 +22,6 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
       <section id="about-person" className="about-chapter about-person" aria-labelledby="about-title">
         <div className="about-chapter-inner about-person-layout">
           <header className="about-intro">
-            <p className="editorial-kicker">{typeText(copy.eyebrow)}</p>
             <h1 id="about-title">{typeText("Trần Như ")}<em>{typeText("Minh Vân")}</em></h1>
             <p className="editorial-role">{typeText("Event Planning & Project Coordination")}</p>
             <h2>{typeText(copy.heading)}</h2>
@@ -37,10 +36,8 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
 
       <section id="about-approach" className="about-chapter about-approach" aria-labelledby="about-approach-title">
         <div className="about-chapter-inner about-approach-layout">
-          <header className="about-approach-intro">
-            <p className="editorial-kicker">{typeText("Why I Plan")}</p>
+          <header>
             <h2 id="about-approach-title">{typeText(copy.approachHeading)}</h2>
-            <p>{typeText(copy.statement)}</p>
           </header>
           <ol className="about-approach-steps" role="list">
             {copy.approach.map((item, index) => (
@@ -130,7 +127,6 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
       <section id="about-direction" className="about-chapter about-direction" aria-labelledby="about-direction-title">
         <div className="about-chapter-inner about-direction-layout">
           <header>
-            <p className="editorial-kicker">{typeText("My Direction")}</p>
             <h2 id="about-direction-title">{typeText(copy.directionHeading)}</h2>
             <p className="about-direction-focus">{typeText("Event & Wedding Planning")}<br />{typeText("Project Coordination · Client-facing roles")}</p>
           </header>

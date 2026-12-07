@@ -18,8 +18,8 @@ export default {
   "In the field": "Dấu ấn thực tế",
   "Part of": "Góp phần tạo nên",
   "the moment.": "khoảnh khắc.",
-  "Corporate events, live music and brand experiences. A few pages from my journey.":
-    "Sự kiện doanh nghiệp, âm nhạc trực tiếp và trải nghiệm thương hiệu. Những trang nhỏ trong hành trình của tôi.",
+  "Corporate events, live music and brand experiences.":
+    "Sự kiện doanh nghiệp, âm nhạc trực tiếp và trải nghiệm thương hiệu.",
   "Scroll to discover": "Cuộn để khám phá",
   "Introduction chapters": "Các phần giới thiệu",
   Introduction: "Giới thiệu",

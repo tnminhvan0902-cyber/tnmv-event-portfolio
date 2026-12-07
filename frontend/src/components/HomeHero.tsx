@@ -223,17 +223,9 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             aria-labelledby="home-skills-heading"
           >
             <div className="home-skills-heading">
-              <p className="home-eyebrow">{t("The work behind the moment")}</p>
               <h2 id="home-skills-heading">
-                {t("A thoughtful plan.")}
-                <br />
-                <em>{t("A human touch.")}</em>
+                {t("Professional Capabilities")}
               </h2>
-              <p>
-                {t(
-                  "From the first idea to the final cue, I care about the details that bring people together.",
-                )}
-              </p>
             </div>
             <ul className="home-skill-list">
               {HOME_CAPABILITIES.map((skill, index) => (
@@ -264,7 +256,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
               </h2>
               <p>
                 {t(
-                  "Corporate events, live music and brand experiences. A few pages from my journey.",
+                  "Corporate events, live music and brand experiences.",
                 )}
               </p>
             </div>
@@ -303,11 +295,8 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
           <div className="home-circle-rim" aria-hidden="true" />
           <div className="home-circle-bridge" aria-hidden="true">
             <div>
-              <p className="home-eyebrow">{t("The person behind the plan")}</p>
               <p className="home-bridge-title">
-                {t("Every moment starts")}
-                <br />
-                <em>{t("with someone who cares.")}</em>
+                {t("A Little About Me.")}
               </p>
               <ArrowDown size={25} />
             </div>

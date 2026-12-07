@@ -87,7 +87,6 @@ export function ContactPanel({ page = false }: { page?: boolean }) {
           <FileText size={20} aria-hidden="true" />
           <div>
             <p>{t("Curriculum Vitae")}</p>
-            <span>{t("A closer look.")}</span>
           </div>
         </div>
         <AboutCvAccess />
