@@ -32,7 +32,12 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
             <AboutCvAccess preview />
           </header>
 
-          <AboutPortrait />
+          <div className="about-portrait-composition">
+            <AboutPortrait />
+            <ul className="about-portrait-traits" lang="en" role="list">
+              {['Aesthetic-minded', 'Collaborative', 'Attentive', 'Adaptable'].map(trait => <li key={trait}>{trait}</li>)}
+            </ul>
+          </div>
 
         </div>
       </section>
@@ -105,22 +110,29 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
               <p className="about-university">{t(copy.education.university)}</p>
               <p>{t(copy.education.major)}</p>
               <dl>
-                <div><dt>{t("GPA")}</dt><dd>{t(copy.education.gpa)}</dd></div>
+                <div className="about-education-gpa"><dt>{t("GPA")}</dt><dd>{t(copy.education.gpa)}</dd></div>
                 <div><dt>{t("Expected Graduation")}</dt><dd>{t(copy.education.graduation)}</dd></div>
               </dl>
             </div>
             <div className="about-foundation-skills">
               <div>
                 <h3>{t("Tools & Productivity")}</h3>
-                <p>{t(copy.tools.join(' · '))}</p>
+                <ul className="about-foundation-list" role="list">
+                  {copy.tools.map(tool => <li key={tool}>{t(tool)}</li>)}
+                </ul>
               </div>
               <div>
                 <h3>{t(copy.certificationTitle)}</h3>
-                <p>{t(copy.certifications.join(' · '))}</p>
+                <p className="about-certification-status"><span aria-hidden="true">✓</span> {t('Certifications earned')}</p>
+                <ul className="about-foundation-list" role="list">
+                  {copy.certifications.map(certification => <li key={certification}>{t(certification)}</li>)}
+                </ul>
               </div>
               <div>
                 <h3>{t("Languages")}</h3>
-                <p>{t(copy.languages.map(language => `${language.name} — ${language.level}`).join(' · '))}</p>
+                <dl className="about-language-list">
+                  {copy.languages.map(({name, level}) => <div key={name}><dt>{t(name)}</dt><dd>{t(level)}</dd></div>)}
+                </dl>
               </div>
             </div>
           </div>
