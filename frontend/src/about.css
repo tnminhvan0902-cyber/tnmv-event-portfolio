@@ -523,3 +523,14 @@
     transform: none !important;
   }
 }
+
+/* Warm paper palette shared with Home's About section. */
+.portfolio-editorial.about-page { --about-ivory:#302820; --about-champagne:#725735; --about-line:#b9aa964d; --editorial-muted:#62584e; color:#302820; background:#f3efe6; }
+.about-page::before { display:none; }
+.about-page .about-chapter { background:transparent; border-color:var(--about-line); }
+.about-page :is(.about-intro h1 em,.about-why-plan blockquote p,p.about-closing,.about-step-number) { color:#725735; }
+.about-page .about-portrait { background:#faf7f0; border-color:#b9aa9670; box-shadow:0 18px 40px #30282018; }
+.about-page .about-portrait:hover { box-shadow:0 22px 44px #30282024; }
+.about-page :is(.about-ending a,.about-cv-pill,.about-cv-language-option,.about-cv-preview) { color:#684d2d; border-color:#9e866955; }
+.about-page .about-cv-preview img { box-shadow:0 8px 22px #30282018; }
+.about-page :is(a,button):focus-visible { outline:2px solid #725735; outline-offset:5px; }
