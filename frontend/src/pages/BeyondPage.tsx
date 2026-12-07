@@ -1,6 +1,6 @@
 import { translateText as t } from "../i18n/translate.ts";
 import {useEffect, useRef, useState} from 'react';
-import {MoreMediaFrame, ProposalHighlights, ProposalSpotlights, useMoreGallery, type MoreImage} from '../components/MoreExperienceMedia.tsx';
+import {MoreMediaFrame, ProposalHighlights, useMoreGallery, type MoreImage} from '../components/MoreExperienceMedia.tsx';
 import {ExperienceCollectionHeader} from '../components/ExperienceCollectionHeader.tsx';
 import moreMedia from '../data/moreExperiencesMedia.json';
 import '../moreExperiences.css';
@@ -167,7 +167,6 @@ export function MoreExperiences() {
             onOpen={opener => open({label: 'BOATS proposal cover', images: [cover]}, cover, opener)} />
         </div>
 
-        <ProposalSpotlights open={open} />
         <section className="more-leadership" aria-labelledby="boats-role">
           <h3 id="boats-role">{t("My Contributions")}</h3>
           <dl className="more-leadership-list">
