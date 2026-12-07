@@ -7,7 +7,7 @@ export function AboutCvAccess({preview = false}: {preview?: boolean}) {
     return <div className="about-cv-previews">
       <a className="about-cv-preview" href={english.url} target="_blank" rel="noopener noreferrer" aria-label={t(english.accessibleLabel)}>
         <img src="/documents/previews/minh-van-cv-en.webp" width={715} height={1011} alt={t('English CV preview')} />
-        <span>{t('English CV')} <small>PDF ↗</small></span>
+        <span>{t('English CV')}<small>PDF ↗</small></span>
       </a>
       <a className="about-cv-language-option" href={vietnamese.url} target="_blank" rel="noopener noreferrer" aria-label={t(vietnamese.accessibleLabel)}>{t('Vietnamese CV')} <small>PDF ↗</small></a>
     </div>;
