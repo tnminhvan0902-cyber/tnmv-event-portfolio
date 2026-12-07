@@ -58,9 +58,7 @@
 
 .about-page .about-person-layout {
   display: grid;
-  grid-template:
-    'intro portrait' auto
-    'note portrait' 1fr / minmax(0, 1.18fr) minmax(0, 1fr);
+  grid-template: 'intro portrait' / minmax(0, 1.18fr) minmax(0, 1fr);
   gap: 30px clamp(30px, 7.1vw, 102px);
   align-items: start;
 }
@@ -93,23 +91,6 @@
   font-size: clamp(1.625rem, 2.5vw, 2.125rem);
 }
 
-.about-page .about-why-plan {
-  grid-area: note;
-  border-block-start: 1px solid var(--about-line);
-  padding-block-start: 20px;
-}
-
-.about-page .about-why-plan blockquote {
-  margin: 15px 0 0;
-}
-
-.about-page .about-why-plan blockquote p,
-.about-page p.about-closing {
-  color: #ead1af;
-  font: italic clamp(1.25rem, 2.25vw, 1.65rem)/1.23 'Newsreader', serif;
-  text-wrap: pretty;
-}
-
 .about-page .about-portrait {
   grid-area: portrait;
   width: min(100%, 447px);
@@ -140,31 +121,29 @@
   background: linear-gradient(110deg, #181215, #161113 64%, #21161a);
 }
 
-.about-page .about-approach-steps {
+.about-page .about-approach-layout {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(22px, 3vw, 44px);
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+  gap: clamp(24px, 6vw, 80px);
+}
+
+.about-page .about-approach-intro p:last-child {
+  max-width: 40ch;
+}
+
+.about-page .about-approach-steps {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.about-page .about-step-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding-block: 12px 14px;
-  border-block-start: 1px solid var(--about-line);
-  color: var(--about-champagne);
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: .12em;
-  text-transform: uppercase;
+.about-page .about-approach-steps li {
+  padding-block: 16px;
+  border-top: 1px solid var(--about-line);
 }
 
-.about-page .about-step-number {
-  color: #bfa381;
-  font-variant-numeric: tabular-nums;
+.about-page .about-approach-steps h3 {
+  margin-bottom: 4px;
 }
 
 .about-page .about-capabilities {
@@ -347,7 +326,6 @@
 
 @media (max-width: 900px) {
   .about-page .about-person-layout {
-    grid-template-rows: auto auto;
     gap: 22px 27px;
   }
 
@@ -368,8 +346,7 @@
   .about-page .about-person-layout {
     grid-template:
       'intro'
-      'portrait'
-      'note' / minmax(0, 1fr);
+      'portrait' / minmax(0, 1fr);
     row-gap: 22px;
   }
 
@@ -389,34 +366,8 @@
     justify-self: start;
   }
 
-  .about-page .about-approach-steps {
-    display: block;
-    padding-inline-start: 8px;
-  }
-
-  .about-page .about-approach-steps li {
-    position: relative;
-    padding: 0 0 22px 19px;
-    border-inline-start: 1px solid var(--about-line);
-  }
-
-  .about-page .about-approach-steps li:last-child {
-    padding-block-end: 0;
-  }
-
-  .about-page .about-step-label {
-    padding: 0 0 8px;
-    border: 0;
-  }
-
-  .about-page .about-step-label::before {
-    content: '';
-    position: absolute;
-    inset: .66em auto auto -3px;
-    width: 5px;
-    height: 5px;
-    border-radius: 100%;
-    background: var(--about-champagne);
+  .about-page .about-approach-layout {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .about-page :is(.about-capabilities-layout, .about-foundation-layout, .about-direction-layout) {
@@ -528,9 +479,47 @@
 .portfolio-editorial.about-page { --about-ivory:#302820; --about-champagne:#725735; --about-line:#b9aa964d; --editorial-muted:#62584e; color:#302820; background:#f3efe6; }
 .about-page::before { display:none; }
 .about-page .about-chapter { background:transparent; border-color:var(--about-line); }
-.about-page :is(.about-intro h1 em,.about-why-plan blockquote p,p.about-closing,.about-step-number) { color:#725735; }
+.about-page .about-intro h1 em { color:#725735; }
 .about-page .about-portrait { background:#faf7f0; border-color:#b9aa9670; box-shadow:0 18px 40px #30282018; }
 .about-page .about-portrait:hover { box-shadow:0 22px 44px #30282024; }
 .about-page :is(.about-ending a,.about-cv-pill,.about-cv-language-option,.about-cv-preview) { color:#684d2d; border-color:#9e866955; }
 .about-page .about-cv-preview img { box-shadow:0 8px 22px #30282018; }
 .about-page :is(a,button):focus-visible { outline:2px solid #725735; outline-offset:5px; }
+
+.about-type {
+  display: grid;
+  min-width: 0;
+}
+
+.about-type > span {
+  grid-area: 1 / 1;
+}
+
+.about-type[data-typing="true"] .about-type-full {
+  opacity: 0;
+}
+
+.about-type-preview {
+  pointer-events: none;
+  user-select: none;
+}
+
+.about-type-cursor {
+  position: absolute;
+  display: inline-block;
+  height: .95em;
+  margin-inline-start: .08em;
+  border-inline-start: 1px solid var(--about-champagne);
+}
+
+.about-type mark {
+  color: inherit;
+  background: #e7b98e;
+  border-radius: 3px;
+  box-decoration-break: clone;
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .about-type[data-typing="true"] .about-type-full { opacity: 1; }
+  .about-type-preview { display: none; }
+}

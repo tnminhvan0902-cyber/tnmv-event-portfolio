@@ -5,14 +5,13 @@ export const ABOUT_CONTENT={
  introduction:[
   "I'm Trần Như Minh Vân, an Event & Leisure Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.",
   'What draws me to event planning is the preparation behind every meaningful moment — turning ideas into actionable plans, organizing the details, and bringing people together to make things happen.',
-  'I find fulfillment in making sure everything is thoughtfully prepared, so the people at the center of an event can focus on what matters most to them.',
  ],
- statement:'Thoughtful planning, so meaningful moments can take center stage.',
+ statement:'I like turning an idea into a plan the whole team can use. Clear responsibilities leave more room to look after the people at the event.',
  approachHeading:'How I Approach an Event',
  approach:[
-  {title:'Thoughtful Preparation',body:'I enjoy translating ideas and requirements into clear, practical plans. From timelines and rundowns to checklists and budget estimates, I value the preparation that helps teams work with clarity and confidence.'},
-  {title:'Coordinated Execution',body:'Successful events depend on people working together. My experience in team coordination and event operations has taught me to communicate clearly, follow progress closely, and stay adaptable when plans change.'},
-  {title:'People-Centered Experience',body:'Behind every event are people with different needs and expectations. I believe thoughtful coordination and attention to detail can help performers, clients, and guests feel supported throughout the experience.'},
+  {title:'Thoughtful Preparation',body:'Map out the **timeline, rundown and budget** so the team knows what needs to happen before show day.'},
+  {title:'Coordinated Execution',body:'**Confirm who owns each task**, follow up on progress and tell the team what changes.'},
+  {title:'People-Centered Experience',body:'Check **what performers, clients and guests need** as the event unfolds.'},
  ],
  foundationHeading:'My Professional Foundation',
  education:{university:'University of Economics Ho Chi Minh City (UEH)',major:'Event & Leisure Management',graduation:'2028',gpa:'3.40 / 4.00'},
@@ -28,11 +27,9 @@ export const ABOUT_CONTENT={
  languages:[{name:'Vietnamese',level:'Native'},{name:'English',level:'Conversational'}],
  directionHeading:"Where I'm Heading",
  direction:[
-  'I hope to grow into an Event or Wedding Planner who combines structured planning with a thoughtful, people-centered approach.',
-  "I'm particularly interested in opportunities that involve understanding clients' expectations, coordinating different stakeholders, and transforming ideas into well-organized experiences.",
-  'As I develop professionally, I want to strengthen my aesthetic judgment, client communication, and project leadership skills — while continuing to value the small details that make a meaningful difference.',
+  'I want to grow into an Event or Wedding Planner, working directly with clients and coordinating the teams that bring their ideas to life.',
+  'I’m looking to sharpen my eye for design, get better at client communication and take on more project leadership.',
  ],
- closing:'Behind every memorable moment is a thoughtful plan.',
 } as const;
 
 
