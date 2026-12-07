@@ -19,3 +19,7 @@
   .event-ribbon-static { grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; }
 }
 @media(prefers-reduced-motion:reduce) { .event-ribbon-photo { transition:none; } }
+
+/* The curve continues beyond both clipped edges; the seam stays offscreen. */
+.event-ribbon-viewport { mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent); }
+.event-ribbon-viewport::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,#080604ed,transparent 16%,transparent 84%,#080604ed); }

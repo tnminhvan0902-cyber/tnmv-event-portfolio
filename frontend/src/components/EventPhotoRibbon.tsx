@@ -6,7 +6,7 @@ import './eventPhotoRibbon.css';
 
 // The curve supplied in the design reference. Positions are sampled once,
 // keeping SVG geometry queries and React renders out of the animation loop.
-const path = 'M1 209.434C58.5872 255.935 387.926 325.938 482.583 209.434C600.905 63.8051 525.516 -43.2211 427.332 19.9613C329.149 83.1436 352.902 242.723 515.041 267.302C644.752 286.966 943.56 181.94 995 156.5';
+const path = 'M-240 110L1 209.434C58.5872 255.935 387.926 325.938 482.583 209.434C600.905 63.8051 525.516 -43.2211 427.332 19.9613C329.149 83.1436 352.902 242.723 515.041 267.302C644.752 286.966 943.56 181.94 995 156.5L1240 35';
 const photos = [
   {src: '/media/home-ribbon/01.webp', project: 0, en: 'Live performance', vi: 'Biểu diễn trên sân khấu'},
   {src: '/media/home-ribbon/02.webp', project: 2, en: 'Welcoming guests', vi: 'Đón tiếp khách tham dự'},
@@ -20,8 +20,28 @@ const photos = [
   {src: '/media/home-ribbon/10.webp', project: 2, en: 'The operations team', vi: 'Đội ngũ vận hành'},
   {src: '/media/home-ribbon/11.webp', project: 3, en: 'Community activities', vi: 'Hoạt động cộng đồng'},
   {src: '/media/home-ribbon/12.webp', project: 0, en: 'Stage rehearsal', vi: 'Tổng duyệt sân khấu'},
+  {src: '/media/home-ribbon/13.webp', project: 0, en: 'Event booth activities', vi: 'Hoạt động tại booth'},
+  {src: '/media/home-ribbon/14.webp', project: 2, en: 'PEPSI installation', vi: 'Không gian PEPSI'},
+  {src: '/media/home-ribbon/15.webp', project: 3, en: 'Production team', vi: 'Ekip chương trình'},
+  {src: '/media/home-ribbon/16.webp', project: 1, en: 'Conference stage', vi: 'Sân khấu hội nghị'},
+  {src: '/media/home-ribbon/17.webp', project: 0, en: 'Show preparations', vi: 'Chuẩn bị chương trình'},
+  {src: '/media/home-ribbon/18.webp', project: 3, en: 'Community performance', vi: 'Biểu diễn cộng đồng'},
+  {src: '/media/home-ribbon/19.webp', project: 2, en: 'Guest assistance', vi: 'Hỗ trợ khách tham dự'},
+  {src: '/media/home-ribbon/20.webp', project: 1, en: 'Corporate event stage', vi: 'Sân khấu sự kiện doanh nghiệp'},
+  {src: '/media/home-ribbon/21.webp', project: 0, en: 'Building the booth', vi: 'Thi công booth'},
+  {src: '/media/home-ribbon/22.webp', project: 3, en: 'Workshop display', vi: 'Trưng bày workshop'},
+  {src: '/media/home-ribbon/23.webp', project: 2, en: 'Activation gateway', vi: 'Cổng trải nghiệm'},
+  {src: '/media/home-ribbon/24.webp', project: 1, en: 'Conference moments', vi: 'Khoảnh khắc hội nghị'},
+  {src: '/media/home-ribbon/25.webp', project: 0, en: 'Stage duet', vi: 'Tiết mục song ca'},
+  {src: '/media/home-ribbon/26.webp', project: 3, en: 'Community gifts', vi: 'Trao quà cộng đồng'},
+  {src: '/media/home-ribbon/27.webp', project: 2, en: 'Brand activation space', vi: 'Không gian activation'},
+  {src: '/media/home-ribbon/28.webp', project: 1, en: 'Event highlights', vi: 'Dấu ấn sự kiện'},
+  {src: '/media/home-ribbon/29.webp', project: 0, en: 'UEH Guitar Club team', vi: 'Ekip UEH Guitar Club'},
+  {src: '/media/home-ribbon/30.webp', project: 3, en: 'Guitar Show audience', vi: 'Khán giả Guitar Show'},
+  {src: '/media/home-ribbon/31.webp', project: 2, en: 'Evening operations', vi: 'Vận hành buổi tối'},
+  {src: '/media/home-ribbon/32.webp', project: 3, en: 'Preparing the community venue', vi: 'Chuẩn bị điểm trường'},
 ] as const;
-const ribbon = [...photos, ...photos];
+const ribbon = photos;
 
 export function EventPhotoRibbon({active, reduced, paused: ambientPaused}: {active: boolean; reduced: boolean; paused: boolean}) {
   const {language} = useLanguage();
@@ -49,22 +69,26 @@ export function EventPhotoRibbon({active, reduced, paused: ambientPaused}: {acti
   useEffect(() => {
     if (reduced || !curve.current || !root.current) return;
     const length = curve.current.getTotalLength();
+    // A longer offscreen cycle keeps all 32 photos unique within the visible strip.
+    const cycle = Math.max(length + 140, photos.length * 70);
+    const spacing = cycle / photos.length;
     const samples = Array.from({length: 1025}, (_, i) => curve.current!.getPointAtLength(i / 1024 * length));
     const tiles = [...root.current.querySelectorAll<SVGAElement>('.event-ribbon-tile')];
     draw.current = () => {
       tiles.forEach((tile, i) => {
-        const distance = ((offset.current + i * length / tiles.length) % length + length) % length;
+        const distance = ((offset.current + i * spacing) % cycle + cycle) % cycle;
+        tile.style.opacity = distance > length ? '0' : '1';
+        tile.style.pointerEvents = distance > length ? 'none' : '';
+        if (distance > length) return;
         const t = distance / length * 1024;
         const index = Math.min(1023, Math.floor(t));
         const a = samples[index], b = samples[index + 1], f = t - index;
         const angle = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI;
         tile.setAttribute('transform', `translate(${a.x + (b.x - a.x) * f} ${a.y + (b.y - a.y) * f}) rotate(${angle})`);
-        // Fade the open ends so wrapping never produces an abrupt teleport.
-        tile.style.opacity = String(Math.min(1, distance / 45, (length - distance) / 45));
       });
     };
     draw.current();
-    reveal.current = index => { offset.current = length * .43 - index * length / tiles.length; draw.current(); };
+    reveal.current = index => { offset.current = length * .43 - index * spacing; draw.current(); };
     return () => { draw.current = () => {}; reveal.current = () => {}; };
   }, [reduced]);
 
