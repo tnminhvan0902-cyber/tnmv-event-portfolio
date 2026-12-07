@@ -1,5 +1,6 @@
 import { translateText as t } from "../i18n/translate.ts";
-import React from 'react';
+import React, { useRef } from 'react';
+import { useInView } from 'motion/react';
 import type { PageId } from '../types.ts';
 import { AboutPortrait } from '../components/AboutPortrait.tsx';
 import { AboutCvAccess } from '../components/AboutCvAccess.tsx';
@@ -17,6 +18,8 @@ function highlightText(source: string) {
 
 export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
   useLanguage();
+  const directionRef = useRef<HTMLDivElement>(null);
+  const directionInView = useInView(directionRef, { once: true, amount: 0.25 });
   return (
     <div className="portfolio-editorial about-page">
       <section id="about-person" className="about-chapter about-person" aria-labelledby="about-title">
@@ -130,8 +133,8 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
             <h2 id="about-direction-title">{t(copy.directionHeading)}</h2>
             <p className="about-direction-focus">{t("Event & Wedding Planning")}<br />{t("Project Coordination · Client-facing roles")}</p>
           </header>
-          <div className="about-direction-reading">
-            {copy.direction.map(text => <p key={text}>{t(text)}</p>)}
+          <div className="about-direction-reading" ref={directionRef} data-in-view={directionInView}>
+            {copy.direction.map(text => <p key={text}>{highlightText(text)}</p>)}
           </div>
           <nav className="about-ending" aria-label={t("Continue exploring")}>
             <a href="#/experience/main"><span aria-hidden="true">{t("←")}</span>{t(" Back to Experience")}</a>

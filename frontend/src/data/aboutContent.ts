@@ -24,8 +24,8 @@ export const ABOUT_CONTENT={
  languages:[{name:'Vietnamese',level:'Native'},{name:'English',level:'Conversational'}],
  directionHeading:"Where I'm Heading",
  direction:[
-  'I want to grow into an Event or Wedding Planner, working directly with clients and coordinating the teams that bring their ideas to life.',
-  'I’m looking to sharpen my eye for design, get better at client communication and take on more project leadership.',
+  'I want to grow into an **Event or Wedding Planner**, working directly with clients and coordinating the teams that bring their ideas to life.',
+  'I’m looking to **sharpen my eye for design**, get better at **client communication** and take on more **project leadership**.',
  ],
 } as const;
 

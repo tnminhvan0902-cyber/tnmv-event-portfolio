@@ -482,7 +482,7 @@
 .about-page .about-cv-preview img { box-shadow:0 8px 22px #30282018; }
 .about-page :is(a,button):focus-visible { outline:2px solid #725735; outline-offset:5px; }
 
-.about-page .about-approach-steps mark {
+.about-page :is(.about-approach-steps, .about-direction-reading) mark {
   color: inherit;
   background: #e7b98e;
   border-radius: 3px;
@@ -490,6 +490,12 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  .about-page .about-direction-reading mark {
+    background: linear-gradient(#e7b98e, #e7b98e) left center / 0% 100% no-repeat;
+    transition: background-size 460ms ease-out;
+  }
+  .about-page .about-direction-reading[data-in-view='true'] mark { background-size: 100% 100%; }
+  .about-page .about-direction-reading p + p mark { transition-delay: 120ms; }
   .about-page .about-intro h1 { animation:about-name-entry 360ms ease-out backwards; }
 }
 @keyframes about-name-entry {
