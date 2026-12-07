@@ -238,7 +238,7 @@
   .uehg-overview .uehg-scene { padding-block:34px; }
   .uehg-overview .uehg-introduction h1 { font-size:44px; }
   .uehg-overview .uehg-journey { padding-block:18px; }
-  .uehg-overview .uehg-projects { gap:24px; }
+  .uehg-overview .uehg-projects { gap:30px; }
   .choo-page .choo-section { padding-block:36px; }
   .choo-page .choo-opening::before { background:linear-gradient(0deg,#071323e8,#071323b8); }
   .choo-page .choo-opening { min-height:0; }

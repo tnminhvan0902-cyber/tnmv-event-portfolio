@@ -3,6 +3,7 @@ import React, { useRef } from 'react';
 import { useInView } from 'motion/react';
 import type { PageId } from '../types.ts';
 import { AboutPortrait } from '../components/AboutPortrait.tsx';
+import { AboutWorkPhotos } from '../components/AboutWorkPhotos.tsx';
 import { AboutCvAccess } from '../components/AboutCvAccess.tsx';
 import { useLanguage } from '../i18n/LanguageProvider.tsx';
 import { ABOUT_CONTENT as copy } from '../data/aboutContent.ts';
@@ -44,17 +45,18 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
 
       <section id="about-approach" className="about-chapter about-approach" aria-labelledby="about-approach-title">
         <div className="about-chapter-inner about-approach-layout">
-          <header>
+          <div className="about-approach-copy">
             <h2 id="about-approach-title">{t(copy.approachHeading)}</h2>
-          </header>
-          <ol className="about-approach-steps" role="list">
-            {copy.approach.map((item, index) => (
-              <li key={item.title}>
-                <h3>{t(approachLabels[index])}</h3>
-                <p>{highlightText(item.body)}</p>
-              </li>
-            ))}
-          </ol>
+            <ol className="about-approach-steps" role="list">
+              {copy.approach.map((item, index) => (
+                <li key={item.title}>
+                  <h3>{t(approachLabels[index])}</h3>
+                  <p>{highlightText(item.body)}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <AboutWorkPhotos />
         </div>
       </section>
 
