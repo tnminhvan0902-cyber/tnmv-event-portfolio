@@ -6,7 +6,7 @@ import { HomeSections } from "./HomeSections.tsx";
 import { chapterAt, circleRadius, range, smooth, COMPACT_HERO_QUERY } from "./homeMotion.ts";
 import "../home.css";
 import "../landingMotion.css";
-import { DraggableAlbum } from "./DraggableAlbum.tsx";
+import { EventPhotoRibbon } from "./EventPhotoRibbon.tsx";
 import { RevealWords } from "./RevealWords.tsx";
 import { useHeroScroll } from './useHeroScroll.ts';
 import { translateText as t } from "../i18n/translate.ts";
@@ -260,7 +260,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
               <p className="home-eyebrow">{t("In the field")}</p>
               <h2 id="home-album-heading">
                 <RevealWords text={t("Part of")} />
-                <br /> <em><RevealWords text={t("the moment.")} /></em>
+                <br />{' '}<em><RevealWords text={t("the moment.")} /></em>
               </h2>
               <p>
                 {t(
@@ -268,9 +268,10 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
                 )}
               </p>
             </div>
-            <DraggableAlbum
+            <EventPhotoRibbon
               active={chapter === 2 || staticLayout}
               reduced={reduced || staticLayout}
+              paused={paused}
             />
           </section>
           <div

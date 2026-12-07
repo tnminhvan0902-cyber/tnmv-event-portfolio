@@ -1,0 +1,74 @@
+[
+  {
+    "source": "/media/nbd2026/hero-live.webp",
+    "thumbnail": "/media/home-ribbon/01.webp",
+    "bytes": 13450,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/choo2026/personal/frontline-guest-conversation.webp",
+    "thumbnail": "/media/home-ribbon/02.webp",
+    "bytes": 22168,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/httyt2026/rap-workshop/rap-workshop-craft.webp",
+    "thumbnail": "/media/home-ribbon/03.webp",
+    "bytes": 16210,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/tba2026/kim-oanh/kim-oanh-01.webp",
+    "thumbnail": "/media/home-ribbon/04.webp",
+    "bytes": 15330,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/nbd2026/behind-team.webp",
+    "thumbnail": "/media/home-ribbon/05.webp",
+    "bytes": 20728,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/choo2026/campaign/branded-photo-frame-experience.webp",
+    "thumbnail": "/media/home-ribbon/06.webp",
+    "bytes": 53862,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/httyt2026/rap-show/rap-show-performer-fullbody.webp",
+    "thumbnail": "/media/home-ribbon/07.webp",
+    "bytes": 23272,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/nbd2026/showtime-audience.webp",
+    "thumbnail": "/media/home-ribbon/08.webp",
+    "bytes": 18038,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/tba2026/gemadept/gemadept-01.webp",
+    "thumbnail": "/media/home-ribbon/09.webp",
+    "bytes": 19556,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/choo2026/team/operations-team-orange-stage.webp",
+    "thumbnail": "/media/home-ribbon/10.webp",
+    "bytes": 34348,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/httyt2026/ky/ky-outdoor-games.webp",
+    "thumbnail": "/media/home-ribbon/11.webp",
+    "bytes": 29778,
+    "maxDimension": 400
+  },
+  {
+    "source": "/media/nbd2026/behind-rehearsal.webp",
+    "thumbnail": "/media/home-ribbon/12.webp",
+    "bytes": 23878,
+    "maxDimension": 400
+  }
+]
