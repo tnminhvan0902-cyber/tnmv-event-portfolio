@@ -1,5 +1,6 @@
 import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
-import {useRef, useState} from 'react';
+import {useId, useLayoutEffect, useRef, useState} from 'react';
+import {useInView} from 'motion/react';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import '../tba2026.css';
 import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
@@ -95,7 +96,23 @@ function TbaProductions() {
 
 function TbaProcess() {
   const [step, setStep] = useState(0);
+  const tabs = useRef<HTMLElement>(null);
+  const filterId = useId();
+  const [tabBounds, setTabBounds] = useState<{x: number; y: number; width: number; height: number}>();
   const [title, description, authority] = flows[step];
+
+  useLayoutEffect(() => {
+    const nav = tabs.current;
+    const active = nav?.querySelector<HTMLButtonElement>('[aria-selected="true"]');
+    if (!nav || !active) return;
+    const measure = () => setTabBounds({x: active.offsetLeft, y: active.offsetTop, width: active.offsetWidth, height: active.offsetHeight});
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(nav);
+    observer.observe(active);
+    return () => observer.disconnect();
+  }, [step]);
+
   return (
     <section className="tba-section" id="tba-process" tabIndex={-1}>
       <header>
@@ -104,7 +121,7 @@ function TbaProcess() {
         <p>{t("I prepared, submitted and followed up on documentation; approval and financial authority remained with the designated teams.")}</p>
       </header>
       <div className="tba-process">
-        <nav role="tablist" aria-label={t("Document coordination flow")} onKeyDown={event => {
+        <nav ref={tabs} role="tablist" aria-label={t("Document coordination flow")} data-gooey-ready={!!tabBounds} onKeyDown={event => {
           const offsets = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1};
           const offset = offsets[event.key as keyof typeof offsets];
           let next = step;
@@ -116,6 +133,19 @@ function TbaProcess() {
           setStep(next);
           event.currentTarget.querySelectorAll('button')[next]?.focus();
         }}>
+          <svg className="tba-gooey-definition" width="0" height="0" aria-hidden="true" focusable="false">
+            <defs>
+              <filter id={filterId} colorInterpolationFilters="sRGB">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur" />
+                <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
+                <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+              </filter>
+            </defs>
+          </svg>
+          {tabBounds && <div className="tba-workflow-goo" aria-hidden="true" style={{filter: `url(#${filterId})`}}>
+            <span className="tba-workflow-goo-pill" style={{width: tabBounds.width, height: tabBounds.height, transform: `translate3d(${tabBounds.x}px, ${tabBounds.y}px, 0)`}} />
+            <span className="tba-workflow-goo-trail" style={{transform: `translate3d(${tabBounds.x + tabBounds.width / 2 - 17}px, ${tabBounds.y + tabBounds.height - 8}px, 0)`}} />
+          </div>}
           {flows.map(([label], index) => (
             <button type="button" role="tab" id={`tba-routing-${index}`} aria-controls="tba-routing-panel"
               aria-selected={step === index} tabIndex={step === index ? 0 : -1} onClick={() => setStep(index)} key={label}>
@@ -135,7 +165,13 @@ function TbaProcess() {
   );
 }
 
+function highlightContractText(source: string) {
+  return t(source).split('**').map((part, index) => index % 2 ? <mark key={index}>{part}</mark> : part);
+}
+
 export function TbaCaseStudyPage() {
+  const contractFormats = useRef<HTMLDivElement>(null);
+  const formatsInView = useInView(contractFormats, {once: true, amount: .3});
   return (
     <article className="tba-case" aria-labelledby="tba-title">
       <section className="tba-hero" id="top" tabIndex={-1}>
@@ -168,10 +204,10 @@ export function TbaCaseStudyPage() {
       </section>
       <TbaProcess />
       <section className="tba-section tba-expectations">
-        <div className="tba-templates">
+        <div className="tba-templates" ref={contractFormats} data-in-view={formatsInView}>
           <header>
             <p className="tba-kicker">{t("04 / WHEN EXPECTATIONS DIFFER")}</p>
-            <h2>{t("When contract formats differ.")}</h2>
+            <h2>{highlightContractText('When **contract formats differ.**')}</h2>
             <p>{t("Vendors sometimes preferred their own contract templates; TBA Communication generally preferred its company standard.")}</p>
           </header>
           <div className="tba-template-pair">
@@ -180,8 +216,8 @@ export function TbaCaseStudyPage() {
           </div>
           <div>
             <h3>{t("My contribution")}</h3>
-            <p>{t("I clarified documentation requirements, communicated tactfully, coordinated information and revisions, and followed up.")}</p>
-            <p>{t("Formal review remained with Procurement / Accounting.")}</p>
+            <p>{highlightContractText('I clarified **documentation requirements**, communicated tactfully, coordinated information and revisions, and followed up.')}</p>
+            <p>{highlightContractText('Formal review remained with **Procurement / Accounting**.')}</p>
           </div>
         </div>
       </section>
