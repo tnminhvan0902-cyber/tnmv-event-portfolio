@@ -4,7 +4,6 @@ import {useInView} from 'motion/react';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import '../tba2026.css';
 import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
-import {TbaHeroFilm} from '../components/TbaHeroFilm.tsx';
 const flows=[['Prepare and submit.','Collect project and vendor information, complete the required paperwork and submit it for relevant review.','Project Admin → Project Lead / relevant teams'],['Project Lead confirmation.','The Project Lead confirms the assigned workstream scope and commercial details.','Project Lead / Account'],['Procurement review.','Procurement reviews the relevant costs and documentation; I follow up on missing information or requested corrections.','Procurement'],['Sign and record.','Coordinate contract signing and required hard-copy tracking after authorized review.','Authorized signatories · Project Admin coordinates records'],['Close and follow through.','Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.','Project Admin coordinates · Accounting / authorized parties review']];
 
 function jumpToTbaSection(id: string) {
@@ -185,7 +184,6 @@ export function TbaCaseStudyPage() {
           <div className="tba-stats"><span>{t('22 assigned workstreams')}</span><span>{t('2 corporate events')}</span></div>
           <div className="tba-hero-actions">
             <button type="button" className="tba-pill" onClick={() => jumpToTbaSection('tba-archive')}>{t('Explore the Project Archive')} <span aria-hidden="true">↓</span></button>
-            <TbaHeroFilm />
           </div>
         </div>
       </section>
