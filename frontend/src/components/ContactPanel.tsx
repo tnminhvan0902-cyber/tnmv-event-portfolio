@@ -50,11 +50,13 @@ export function ContactPanel({ page = false }: { page?: boolean }) {
         <a
           className="contact-ticket"
           data-reveal-item="up"
-          href={`mailto:${CANDIDATE_PROFILE.email}?subject=Internship%20Inquiry%20-%20Tran%20Nhu%20Minh%20Van`}
+          href="https://www.linkedin.com/in/v%C3%A2n-tr%E1%BA%A7n-nh%C6%B0-minh-bb8286379/"
+          target="_blank"
+          rel="noopener noreferrer"
         >
           <span className="contact-ticket-copy">
             <span>{t("Start a conversation")}</span>
-            <small>{CANDIDATE_PROFILE.email}</small>
+            <small>LinkedIn · {CANDIDATE_PROFILE.name}</small>
           </span>
           <span className="contact-ticket-arrow">
             <ArrowUpRight aria-hidden="true" />
