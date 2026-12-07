@@ -23,7 +23,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   const [staticLayout, setStaticLayout] = useState(
     () => reduced || matchMedia(COMPACT_HERO_QUERY).matches,
   );
-  const goToChapter = useHeroScroll(track, stage, staticLayout);
+  const goToChapter = useHeroScroll(track, stage, staticLayout, paused);
 
   useEffect(() => {
     const preference = matchMedia("(prefers-reduced-motion: reduce)");

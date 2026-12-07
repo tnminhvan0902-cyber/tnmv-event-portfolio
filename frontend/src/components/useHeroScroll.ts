@@ -1,14 +1,21 @@
 import {useCallback, useEffect, useRef, type RefObject} from 'react';
-import {chapterAt, range, smooth} from './homeMotion.ts';
+import {chapterAt, range, smooth, heroHandoffPosition, HERO_HANDOFF_DURATION} from './homeMotion.ts';
 import {SlideGesture} from './slideGesture.ts';
 
 const stops = [0, .43, .74];
 
 /** One deliberate gesture per chapter; native scrolling resumes outside the hero. */
-export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefObject<HTMLElement | null>, disabled: boolean) {
+export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefObject<HTMLElement | null>, disabled: boolean, ambientPaused = false) {
   const frame = useRef(0);
   const moving = useRef(false);
-  const cancel = useCallback(() => { cancelAnimationFrame(frame.current); moving.current = false; }, []);
+  const holdingStage = useRef(false);
+  const cancel = useCallback(() => {
+    cancelAnimationFrame(frame.current); moving.current = false;
+    if (holdingStage.current) {
+      holdingStage.current = false;
+      window.dispatchEvent(new CustomEvent('portfolio-motion-change', {detail:{paused:ambientPaused}}));
+    }
+  }, [ambientPaused]);
   const navigate = useCallback((index: number) => {
     const element = track.current, viewport = stage.current;
     if (!element || !viewport || disabled) return;
@@ -17,13 +24,24 @@ export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefOb
     const top = start + element.getBoundingClientRect().top;
     const target = index >= 3 ? top + element.offsetHeight - 64
       : top + stops[Math.max(0,index)] * (element.offsetHeight - viewport.offsetHeight);
-    const begun = performance.now();
+    const bridge = top + element.offsetHeight - viewport.offsetHeight;
+    const handoff = index >= 3;
+    if (handoff) {
+      holdingStage.current = true;
+      window.dispatchEvent(new CustomEvent('portfolio-motion-change', {detail:{paused:true}}));
+    }
+    const duration = handoff ? HERO_HANDOFF_DURATION : 460;
+    let previous = performance.now(), elapsed = 0;
     moving.current = true;
     const draw = (now: number) => {
-      const p = Math.min(1, (now - begun) / 460);
-      scrollTo({top:start + (target - start) * smooth(p), behavior:'instant'});
+      // A slow frame must not skip the reveal or its reading hold.
+      elapsed += handoff ? Math.min(50, now - previous) : now - previous;
+      previous = now;
+      const p = Math.min(1, elapsed / duration);
+      scrollTo({top:handoff ? heroHandoffPosition(elapsed, start, bridge, target)
+        : start + (target - start) * smooth(p), behavior:'instant'});
       if (p < 1) frame.current = requestAnimationFrame(draw);
-      else moving.current = false;
+      else cancel();
     };
     frame.current = requestAnimationFrame(draw);
   }, [cancel, disabled, stage, track]);
@@ -64,8 +82,9 @@ export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefOb
     let touch: {x:number; y:number; claimed:boolean} | null = null;
     const start = (event: TouchEvent) => {
       touch = null;
-      if (event.touches.length !== 1 || !element.contains(event.target as Node)
-        || (event.target as HTMLElement).closest('.album-drag-card') || !position().inside) return;
+      if (event.touches.length !== 1) return;
+      if (!moving.current && (!element.contains(event.target as Node)
+        || (event.target as HTMLElement).closest('.album-drag-card') || !position().inside)) return;
       touch = {x:event.touches[0].clientX, y:event.touches[0].clientY, claimed:false};
     };
     const move = (event: TouchEvent) => {
@@ -84,14 +103,15 @@ export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefOb
       if (event.altKey || event.ctrlKey || event.metaKey || (event.target as HTMLElement).closest('a,button,input,textarea,select,[contenteditable=true]')) return;
       const direction = ['ArrowDown','PageDown'].includes(event.key) || (event.key === ' ' && !event.shiftKey) ? 1
         : ['ArrowUp','PageUp'].includes(event.key) || (event.key === ' ' && event.shiftKey) ? -1 : 0;
+      if (direction && moving.current) { event.preventDefault(); return; }
       const {inside,index} = position();
       if (!direction || !inside || (index === 0 && direction < 0)) return;
       event.preventDefault();
       if (!moving.current && !event.repeat) navigate(index + direction);
     };
     window.addEventListener('wheel', wheel, {passive:false});
-    element.addEventListener('touchstart', start, {passive:true});
-    element.addEventListener('touchmove', move, {passive:false});
+    window.addEventListener('touchstart', start, {passive:true});
+    window.addEventListener('touchmove', move, {passive:false});
     window.addEventListener('touchend', end);
     window.addEventListener('touchcancel', end);
     window.addEventListener('keydown', key);
@@ -100,8 +120,8 @@ export function useHeroScroll(track: RefObject<HTMLElement | null>, stage: RefOb
     return () => {
       cancel();
       window.removeEventListener('wheel', wheel);
-      element.removeEventListener('touchstart', start);
-      element.removeEventListener('touchmove', move);
+      window.removeEventListener('touchstart', start);
+      window.removeEventListener('touchmove', move);
       window.removeEventListener('touchend', end);
       window.removeEventListener('touchcancel', end);
       window.removeEventListener('keydown', key);

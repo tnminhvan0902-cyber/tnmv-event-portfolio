@@ -19,3 +19,10 @@ export function chapterAt(progress: number) {
 export function circleRadius(progress: number, width: number, height: number) {
   return Math.hypot(width * 0.62, height * 0.58) * progress * 1.02;
 }
+
+export const HERO_HANDOFF_DURATION = 2600;
+export function heroHandoffPosition(elapsed: number, start: number, bridge: number, target: number) {
+  if (elapsed < 900) return start + (bridge - start) * smooth(range(elapsed, 0, 900));
+  if (elapsed < 1800) return bridge;
+  return bridge + (target - bridge) * smooth(range(elapsed, 1800, HERO_HANDOFF_DURATION));
+}

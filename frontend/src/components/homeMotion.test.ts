@@ -1,7 +1,15 @@
 ﻿import test from "node:test";
 import assert from "node:assert/strict";
-import { chapterAt, circleRadius, range } from "./homeMotion.ts";
+import { chapterAt, circleRadius, range, heroHandoffPosition, HERO_HANDOFF_DURATION } from "./homeMotion.ts";
 import { eventSlideAt } from './useEventSlides.ts';
+
+test('About handoff reveals, holds readable copy, then lands below the header', () => {
+  const positions = Array.from({length: 53}, (_, i) => heroHandoffPosition(i * 50, 700, 1000, 1800));
+  assert.equal(positions[0], 700);
+  assert.ok(positions.every((p, i) => i === 0 || p >= positions[i - 1]));
+  for (const time of [900, 1200, 1500, 1799]) assert.equal(heroHandoffPosition(time, 700, 1000, 1800), 1000);
+  assert.equal(heroHandoffPosition(HERO_HANDOFF_DURATION, 700, 1000, 1800), 1800);
+});
 
 test("chapter navigation stops land inside each readable hold for all supported screen heights", () => {
   for (const [height, screens] of [
