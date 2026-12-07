@@ -134,7 +134,7 @@
 .uehg-overview .uehg-projects {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: clamp(27px, 2.8vw, 40px);
+  gap: clamp(33px, 3.2vw, 46px);
   align-items: stretch;
 }
 
@@ -291,7 +291,7 @@
   }
 
   .uehg-overview .uehg-projects {
-    gap: 27px;
+    gap: 33px;
   }
 
   .uehg-overview .uehg-project-copy {
