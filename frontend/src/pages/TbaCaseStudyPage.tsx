@@ -95,16 +95,22 @@ function TbaProductions() {
 
 function TbaProcess() {
   const [step, setStep] = useState(0);
+  const workflow = useRef<HTMLDivElement>(null);
   const tabs = useRef<HTMLElement>(null);
   const filterId = useId();
-  const [tabBounds, setTabBounds] = useState<{x: number; y: number; width: number; height: number}>();
+  const [tabBounds, setTabBounds] = useState<{x: number; y: number; width: number; panelY: number}>();
   const [title, description, authority] = flows[step];
 
   useLayoutEffect(() => {
     const nav = tabs.current;
     const active = nav?.querySelector<HTMLButtonElement>('[aria-selected="true"]');
-    if (!nav || !active) return;
-    const measure = () => setTabBounds({x: active.offsetLeft, y: active.offsetTop, width: active.offsetWidth, height: active.offsetHeight});
+    const frame = workflow.current;
+    if (!nav || !active || !frame) return;
+    const measure = () => {
+      const origin = frame.getBoundingClientRect();
+      const tab = active.getBoundingClientRect();
+      setTabBounds({x: tab.left - origin.left, y: tab.top - origin.top, width: tab.width, panelY: nav.getBoundingClientRect().bottom - origin.top});
+    };
     measure();
     const observer = new ResizeObserver(measure);
     observer.observe(nav);
@@ -119,8 +125,21 @@ function TbaProcess() {
         <h2>{t("Document workflow")}</h2>
         <p>{t("I prepared, submitted and followed up on documentation; approval and financial authority remained with the designated teams.")}</p>
       </header>
-      <div className="tba-process">
-        <nav ref={tabs} role="tablist" aria-label={t("Document coordination flow")} data-gooey-ready={!!tabBounds} onKeyDown={event => {
+      <div className="tba-process" ref={workflow} data-gooey-ready={!!tabBounds}>
+        <svg className="tba-gooey-definition" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id={filterId} colorInterpolationFilters="sRGB">
+              <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur" />
+              <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
+              <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+            </filter>
+          </defs>
+        </svg>
+        {tabBounds && <div className="tba-workflow-goo" aria-hidden="true" style={{filter: `url(#${filterId})`}}>
+          <span className="tba-workflow-goo-panel" style={{top: tabBounds.panelY}} />
+          <span className="tba-workflow-goo-tab" style={{width: tabBounds.width, height: tabBounds.panelY - tabBounds.y + 9, transform: `translate3d(${tabBounds.x}px, ${tabBounds.y}px, 0)`}} />
+        </div>}
+        <nav ref={tabs} role="tablist" aria-label={t("Document coordination flow")} onKeyDown={event => {
           const offsets = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1};
           const offset = offsets[event.key as keyof typeof offsets];
           let next = step;
@@ -132,23 +151,10 @@ function TbaProcess() {
           setStep(next);
           event.currentTarget.querySelectorAll('button')[next]?.focus();
         }}>
-          <svg className="tba-gooey-definition" width="0" height="0" aria-hidden="true" focusable="false">
-            <defs>
-              <filter id={filterId} colorInterpolationFilters="sRGB">
-                <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur" />
-                <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="goo" />
-                <feComposite in="SourceGraphic" in2="goo" operator="atop" />
-              </filter>
-            </defs>
-          </svg>
-          {tabBounds && <div className="tba-workflow-goo" aria-hidden="true" style={{filter: `url(#${filterId})`}}>
-            <span className="tba-workflow-goo-pill" style={{width: tabBounds.width, height: tabBounds.height, transform: `translate3d(${tabBounds.x}px, ${tabBounds.y}px, 0)`}} />
-            <span className="tba-workflow-goo-trail" style={{transform: `translate3d(${tabBounds.x + tabBounds.width / 2 - 17}px, ${tabBounds.y + tabBounds.height - 8}px, 0)`}} />
-          </div>}
           {flows.map(([label], index) => (
             <button type="button" role="tab" id={`tba-routing-${index}`} aria-controls="tba-routing-panel"
               aria-selected={step === index} tabIndex={step === index ? 0 : -1} onClick={() => setStep(index)} key={label}>
-              <span>{t("0")}{t(index + 1)}</span>{t(label.replace(/\.$/, ''))}
+              <span className="tba-step-number" aria-hidden="true">0{index + 1}</span><span className="tba-step-label">{t(label.replace(/\.$/, ''))}</span>
             </button>
           ))}
         </nav>
@@ -190,15 +196,7 @@ export function TbaCaseStudyPage() {
       <ExperienceCaseNavigation sections={[['productions','Corporate events'],['tba-archive','Project archive'],['tba-process','Document workflow']]} />
       <TbaProductions />
       <section className="tba-section" id="tba-archive" tabIndex={-1} aria-label={t("Project archive")}>
-        <div className="tba-archive-layout">
-          <aside className="tba-workflow-summary" aria-labelledby="tba-archive-workflow">
-            <h2 id="tba-archive-workflow">{t('Document workflow')}</h2>
-            <ol><li>{t('Prepare and submit')}</li><li>{t('Coordinate reviews')}</li><li>{t('Record and follow up')}</li></ol>
-            <p>{t('I prepared, submitted and followed up on documentation; approval and financial authority remained with the designated teams.')}</p>
-            <button type="button" onClick={() => jumpToTbaSection('tba-process')}>{t('View workflow details')} <span aria-hidden="true">↓</span></button>
-          </aside>
-          <TbaProjectArchive />
-        </div>
+        <TbaProjectArchive />
       </section>
       <TbaProcess />
       <section className="tba-section tba-expectations">
