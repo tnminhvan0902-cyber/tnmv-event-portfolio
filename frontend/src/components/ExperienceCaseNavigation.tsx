@@ -41,10 +41,10 @@ const caseSequence = [
   {page: 'experience/uehg/httyt-2026', label: 'Hành Trình Trao Yêu Thương 2026'},
   {page: 'experience/choo', label: 'CHOO × PEPSI'},
   {page: 'experience/tba', label: 'TBA Communication'},
-  {page: 'about', label: 'About'},
+  {page: 'experience/more', label: 'More Experiences'},
 ] as const satisfies readonly {page: PageId; label: string}[];
 
-export function ExperienceCaseFooter({current}: {current: Exclude<(typeof caseSequence)[number]['page'], 'about'>}) {
+export function ExperienceCaseFooter({current}: {current: Exclude<(typeof caseSequence)[number]['page'], 'experience/more'>}) {
   const index = caseSequence.findIndex(({page}) => current === page);
   const previous = caseSequence[index - 1];
   const next = caseSequence[index + 1];
