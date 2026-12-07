@@ -1,6 +1,6 @@
 # Rà soát nội dung portfolio
 
-Ngày 7/12/2026. Phạm vi gồm Home, Main/More Experiences, năm trang dự án chính, About, Contact và hai CV PDF EN/VI hiện phát hành. Đối chiếu dựa trên nội dung đang hiển thị, từ điển EN/VI, hồ sơ bàn giao trong repo và xác nhận trực tiếp của Minh Vân về CHOO. Hồ sơ nội bộ và xác nhận của chủ portfolio là nguồn về phạm vi công việc của ứng viên.
+Rà soát ngày 7–8/12/2026. Phạm vi gồm Home, Main/More Experiences, năm trang dự án chính, About, Contact và hai CV PDF EN/VI hiện phát hành. Đối chiếu dựa trên nội dung đang hiển thị, từ điển EN/VI, hồ sơ bàn giao trong workspace và xác nhận trực tiếp của Minh Vân về CHOO. Hồ sơ nội bộ và xác nhận của chủ portfolio là nguồn về phạm vi công việc của ứng viên.
 
 | Hạng mục | Đối chiếu | Kết luận |
 |---|---|---|
@@ -30,3 +30,4 @@ Ngày 7/12/2026. Phạm vi gồm Home, Main/More Experiences, năm trang dự á
 - Sau chỉnh sửa, phần mở rèm theo lịch kéo dài 2,7 giây. Nút bỏ qua có từ lúc loading và có thể chuyển sang ảnh tĩnh. Nếu sân khấu chưa sẵn sàng sau khoảng 6,5 giây tính từ khi bộ điều khiển React chạy, trình duyệt được phép tiếp tục bằng ảnh tĩnh. Đây là mốc hẹn giờ của ứng dụng, thời gian thực tế có thể dài hơn nếu trình duyệt đang bận. Tiến độ vẫn dùng các mốc sẵn sàng thực.
 - Ảnh About trên Home còn 80.284 byte. Ba ảnh danh mục More còn tổng cộng 161.590 byte, từ khoảng 2,4 MB. Các tư liệu kích thước đầy đủ trong gallery và PDF giữ nguyên. Dải ảnh Home bắt đầu tải khi người xem tới phần năng lực.
 - Lượt kiểm tra tải trực tiếp Main, More, CHOO, TBA và About không tạo canvas WebGL. Khi chuyển route từ Home, sân khấu dùng chung được giữ để quay lại và ngừng vẽ ngoài Home. Chưa đo thời gian khung hình hoặc bộ nhớ GPU trên máy thật.
+- Đo lại trên Vercel ở 390 × 844 với cache tắt: sân khấu sẵn sàng ở 3,90 giây, bắt đầu mở ở 4,53 giây, Home dùng được ở 7,33 giây. Lượt kiểm tra tự động Home → Main → CHOO → Vận hành → About/CV → Contact hoàn tất ở khoảng 7,7–11,6 giây trên ba viewport 320, 390 và 1440px. Kết quả đo luồng kiểm tra lý tưởng bằng trình duyệt, chưa tính thời gian người xem đọc hoặc tự quyết định bấm. Cả hai CV đều trả nội dung PDF hợp lệ.

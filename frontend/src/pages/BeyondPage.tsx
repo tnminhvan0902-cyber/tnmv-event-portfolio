@@ -163,7 +163,7 @@ export function MoreExperiences() {
             <p>{t("Working with an eight-member team, we developed an integrated proposal integrating creative direction, audience experience, operations, market research, and financial feasibility.")}</p>
             <p className="more-scope">{t("Academic proposal · Not a live production")}</p>
           </header>
-          <MoreMediaFrame image={cover} priority className="more-document more-cover"
+          <MoreMediaFrame image={cover} previewSrc="/media/more-experiences/directory-boats.webp" className="more-document more-cover"
             caption={t("BOATS The Musical · Proposal cover · Page 1")}
             onOpen={opener => open({label: 'BOATS proposal cover', images: [cover]}, cover, opener)} />
         </div>
@@ -195,7 +195,7 @@ export function MoreExperiences() {
           <p className="more-meta"><strong>{t("Volunteer Deputy Site Leader")}</strong>{t(" · June 2025 · Examination support campaign")}</p>
         </header>
         <div className="more-feature more-field-feature">
-          <MoreMediaFrame image={cheering} caption={t(cheering.caption)} onOpen={opener => open(volunteerGallery, cheering, opener)} />
+          <MoreMediaFrame image={cheering} previewSrc="/media/more-experiences/directory-tsmt.webp" caption={t(cheering.caption)} onOpen={opener => open(volunteerGallery, cheering, opener)} />
           <div className="more-field-copy">
             <p>{t("Participated in Tiếp Sức Mùa Thi 2025, supporting students during the examination period through volunteer coordination and on-site assistance.")}</p>
             <h3>{t("My Contributions")}</h3>
@@ -228,7 +228,7 @@ export function MoreExperiences() {
             </ul>
           </div>
           <div>
-            <MoreMediaFrame image={stage} caption={t(stage.caption)} onOpen={opener => open(pathfinderGallery, stage, opener)} />
+            <MoreMediaFrame image={stage} previewSrc="/media/more-experiences/directory-pathfinder.webp" caption={t(stage.caption)} onOpen={opener => open(pathfinderGallery, stage, opener)} />
             <MoreMediaFrame className="more-group-photo" image={group} caption={t(group.caption)} onOpen={opener => open(pathfinderGallery, group, opener)} />
           </div>
         </div>

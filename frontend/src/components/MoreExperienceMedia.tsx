@@ -72,19 +72,19 @@ const evidence: readonly {label: string; title: string; description: string; att
   },
 ];
 
-function SourceImage({image, priority, inspect}: {image: MoreImage; priority?: boolean; inspect?: boolean}) {
+function SourceImage({image, priority, inspect, previewSrc}: {image: MoreImage; priority?: boolean; inspect?: boolean; previewSrc?: string}) {
   const {src, width, height} = media.assets[image.id];
-  return <img src={src} width={width} height={height} alt={t(image.caption)}
+  return <img src={previewSrc ?? src} width={width} height={height} alt={t(image.caption)}
     loading={priority || inspect ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} decoding="async" />;
 }
 
-export function MoreMediaFrame({image, caption, className = '', priority, onOpen}: {
-  image: MoreImage; caption?: string; className?: string; priority?: boolean; onOpen: (opener: HTMLButtonElement) => void;
+export function MoreMediaFrame({image, caption, className = '', priority, previewSrc, onOpen}: {
+  image: MoreImage; caption?: string; className?: string; priority?: boolean; previewSrc?: string; onOpen: (opener: HTMLButtonElement) => void;
 }) {
   return (
     <figure className={`more-media-frame ${className}`}>
       <button type="button" aria-haspopup="dialog" aria-label={tf("Inspect image: {0}", [image.caption])} onClick={event => onOpen(event.currentTarget)}>
-        <SourceImage key={image.id} image={image} priority={priority} />
+        <SourceImage key={image.id} image={image} priority={priority} previewSrc={previewSrc} />
         <span className="more-media-expand" aria-hidden="true">{t("↗")}</span>
       </button>
       {caption && <figcaption>{t(caption)}</figcaption>}
