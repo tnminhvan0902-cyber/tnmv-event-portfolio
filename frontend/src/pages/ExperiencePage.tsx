@@ -13,7 +13,7 @@ const mainExperiences = ['uehg', 'choo', 'tba'].map(slug => CASE_STUDIES.find(st
 
 function MainExperience() {
   return <div className="experience-index-page"><ExperienceScrollAtmosphere/><div className="experience-index-shell">
-    <ExperienceCollectionHeader current="main" title="Main Experience" description="Agency work and live productions."/>
+    <ExperienceCollectionHeader current="main" title="Main Experience"/>
     <section className="experience-work-list" aria-label={t('Main Experience')}>
       {mainExperiences.map((study, index) => <ExperienceWorkCard key={study.id} study={study} index={index}/>)}
     </section>
