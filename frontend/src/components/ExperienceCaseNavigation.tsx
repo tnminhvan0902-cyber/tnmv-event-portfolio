@@ -1,7 +1,8 @@
-import {ArrowLeft, ArrowUpRight} from 'lucide-react';
+import {ArrowLeft, ArrowRight} from 'lucide-react';
 import {useEffect, useRef, useState} from 'react';
 import {translateText as t} from '../i18n/translate.ts';
-import {CASE_STUDIES} from '../data/portfolioData.ts';
+import {pageIdToHash} from '../router.ts';
+import type {PageId} from '../types.ts';
 
 export function ExperienceCaseNavigation({sections}: {sections: readonly [string, string][]}) {
   const nav = useRef<HTMLElement>(null);
@@ -34,13 +35,27 @@ export function ExperienceCaseNavigation({sections}: {sections: readonly [string
   </nav>;
 }
 
-export function ExperienceCaseFooter({next}: {next: 'tba' | 'uehg' | 'choo'}) {
-  const study = CASE_STUDIES.find(item => item.slug === next)!;
+const caseSequence = [
+  {page: 'experience/uehg', label: 'UEH Guitar Club'},
+  {page: 'experience/uehg/nbd-2026', label: 'Nơi Bắt Đầu 2026'},
+  {page: 'experience/uehg/httyt-2026', label: 'Hành Trình Trao Yêu Thương 2026'},
+  {page: 'experience/choo', label: 'CHOO × PEPSI'},
+  {page: 'experience/tba', label: 'TBA Communication'},
+  {page: 'about', label: 'About'},
+] as const satisfies readonly {page: PageId; label: string}[];
+
+export function ExperienceCaseFooter({current}: {current: Exclude<(typeof caseSequence)[number]['page'], 'about'>}) {
+  const index = caseSequence.findIndex(({page}) => current === page);
+  const previous = caseSequence[index - 1];
+  const next = caseSequence[index + 1];
   return <nav className="case-continue" aria-label={t('Continue exploring')}>
-    <a className="case-continue-project" href={`#/experience/${next}`}>
-      <span><small>{t('Next Experience')}</small><strong>{t(study.company)}</strong><span>{t(study.role)}</span></span>
-      <ArrowUpRight size={32} aria-hidden="true"/>
-    </a>
-    <div className="case-continue-links"><a href="#/experience/main">{t('All experiences')}</a><a href="#/contact">{t('Get in touch')}</a></div>
+    {previous && <a className="case-continue-previous" href={pageIdToHash(previous.page)} rel="prev">
+      <ArrowLeft size={16} aria-hidden="true"/>
+      <span><small>{t('Previous')}</small>{t(previous.label)}</span>
+    </a>}
+    {next && <a className="case-continue-next" href={pageIdToHash(next.page)} rel="next">
+      <span><small>{t('Next')}</small>{t(next.label)}</span>
+      <ArrowRight size={16} aria-hidden="true"/>
+    </a>}
   </nav>;
 }

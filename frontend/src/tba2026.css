@@ -397,5 +397,3 @@
 .tba-case.tba-case .tba-archive[data-open='true'] .tba-archive__trigger { color:#684d2d; }
 .about-page .about-ending a:hover { color:#302820; }.tba-case .case-section-links { background:#f3efe6f5; color:#40362b; border-color:#b9aa9655; }
 .tba-case .case-section-links a:hover,.tba-case .case-section-links a[aria-current] { color:#725735; }
-.tba-case .case-continue { color:#302820; border-color:#b9aa9655; }
-.tba-case :is(.case-continue-project small,.case-continue-project>span>span,.case-continue-links) { color:#62584e; }

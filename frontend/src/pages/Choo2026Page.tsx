@@ -132,8 +132,7 @@ export function Choo2026Page() {
       <ChooCreditRecognition/>
       <ChooPhotoArchive/>
       <ChooAftermovie/>
-      <a className="choo-link choo-related-project" href={pageIdToHash('experience/uehg/nbd-2026')}>{t("Explore Nơi Bắt Đầu 2026")} ↗</a>
     </div></section>
-    <ExperienceCaseFooter next="tba" />
+    <ExperienceCaseFooter current="experience/choo" />
   </ChooMediaProvider></article>;
 }

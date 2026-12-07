@@ -185,7 +185,7 @@ export function TbaCaseStudyPage() {
           </div>
         </div>
       </section>
-      <ExperienceCaseFooter next="uehg" />
+      <ExperienceCaseFooter current="experience/tba" />
     </article>
   );
 }

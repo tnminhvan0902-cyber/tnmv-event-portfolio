@@ -83,11 +83,9 @@ export function UehgOverviewPage() {
       <section id="uehg-journey" tabIndex={-1} className="uehg-scene uehg-journey" aria-labelledby="uehg-journey-title">
         <div className="uehg-scene-inner uehg-leadership-grid">
           <div><h2 id="uehg-journey-title">{t("Team leadership")}</h2><p className="uehg-progression">{t(study.role)}</p></div>
-          <div className="uehg-leadership-copy">
-            <ul aria-label={t("Leadership responsibilities")}>
-              <li>{t("Planning")}</li><li>{t("Task delegation")}</li><li>{t("Progress monitoring")}</li><li>{t("Coordination")}</li>
-            </ul>
-          </div>
+          <ul aria-label={t("Leadership responsibilities")}>
+            <li>{t("Planning")}</li><li>{t("Task delegation")}</li><li>{t("Progress monitoring")}</li><li>{t("Coordination")}</li>
+          </ul>
         </div>
       </section>
 
@@ -100,7 +98,6 @@ export function UehgOverviewPage() {
               <div className="uehg-project-copy">
                 <h3>{t("Nơi Bắt Đầu 2026")}</h3>
                 <p>{t("Ngược Dòng")}</p>
-                <span className="uehg-project-link">{t("Explore Case Study ")}<span aria-hidden="true">{t("↗")}</span></span>
               </div>
             </a>
             <a className="uehg-project uehg-project-open uehg-project-httyt" href={pageIdToHash('experience/uehg/httyt-2026')}>
@@ -108,13 +105,12 @@ export function UehgOverviewPage() {
               <div className="uehg-project-copy">
                 <h3>{t("Hành Trình Trao Yêu Thương 2026")}</h3>
                 <p>{t("Mộng Rạp Ký")}</p>
-                <span className="uehg-project-link">{t("Explore Case Study ")}<span aria-hidden="true">{t("↗")}</span></span>
               </div>
             </a>
           </div>
         </div>
       </section>
-      <ExperienceCaseFooter next="choo" />
+      <ExperienceCaseFooter current="experience/uehg" />
     </article>
   );
 }

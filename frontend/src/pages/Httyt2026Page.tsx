@@ -9,7 +9,7 @@ import {HttytKyVideo} from '../components/HttytKyVideo.tsx';
 import {ProfessionalSnapshot} from '../components/ProfessionalSnapshot.tsx';
 import {CaseQuickLinks} from '../components/CaseQuickLinks.tsx';
 import {HTTYT_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
-import {NextProjectPanel} from '../components/NextProjectPanel.tsx';
+import {ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
 import {HttytGallery, HttytPhoto} from '../components/HttytGallery.tsx';
 import {calendarSpan, approximatePreparationSpan, cyclicSelection} from '../httyt2026Interactions.ts';
 import {HTTYT_ACTS, HTTYT_CHAPTERS, HTTYT_CLOSING_PHOTO, HTTYT_OUTCOMES, HTTYT_RAP_WORLDS, HTTYT_REFLECTION, httytMedia, MONG_RESPONSIBILITIES, SHOW_RESPONSIBILITIES, WORKSHOP_RESPONSIBILITIES} from '../data/httyt2026.ts';
@@ -191,7 +191,7 @@ export function Httyt2026Page() {
     </section>
 
     <section id="httyt-reflection" tabIndex={-1} className="httyt-section httyt-reflection" aria-labelledby="httyt-reflection-title">
-      <div className="httyt-shell httyt-reflection-inner"><header><h2 id="httyt-reflection-title">{t("Professional Reflection")}</h2><a className="httyt-text-link" href={pageIdToHash('experience/uehg/nbd-2026')}>{t("Previous experience · Nơi Bắt Đầu 2026")}</a></header>
+      <div className="httyt-shell httyt-reflection-inner"><header><h2 id="httyt-reflection-title">{t("Professional Reflection")}</h2></header>
         <div className="httyt-reflection-copy case-reading">{HTTYT_REFLECTION.map(paragraph => <p key={paragraph}>{t(paragraph)}</p>)}</div>
       </div>
     </section>
@@ -206,8 +206,8 @@ export function Httyt2026Page() {
         <div><dt>{t("388")}</dt><dd>{t("Recorded educational support gift packages")}<span>{t("80 support + 308 encouragement packages")}</span></dd></div>
       </dl>
       </div></div>
-      <div className="case-ending"><a className="httyt-back" href={pageIdToHash('experience/uehg')}>{t("Back to UEHG")}</a><NextProjectPanel page="experience/uehg/nbd-2026" title={t("Nơi Bắt Đầu 2026 — Ngược Dòng")} image="/media/nbd2026/stage-title.webp"/></div>
       </div>
     </section>
+    <ExperienceCaseFooter current="experience/uehg/httyt-2026" />
   </article>;
 }

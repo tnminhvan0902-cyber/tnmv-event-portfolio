@@ -12,7 +12,7 @@ import {NBD_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
 import {NbdProjectGallery} from './NbdProjectGallery.tsx';
 import {NBD_GUESTS, NBD_GUEST_ATTRIBUTION, nbdGuestPoster} from '../data/caseGuests2026.ts';
 import '../caseEditorial.css';
-import {NextProjectPanel} from './NextProjectPanel.tsx';
+import {ExperienceCaseFooter} from './ExperienceCaseNavigation.tsx';
 import '../nbd2026.css';
 import '../caseSnapshot.css';
 
@@ -286,12 +286,10 @@ export function Nbd2026CaseStudy() {
               <div className="nbd-reflection-copy">{group.excerpts.map(excerpt => <p key={excerpt}>{t(excerpt)}</p>)}</div>
             </div>)}
           </div>
-          <div className="nbd-closing-photo"><EditorialMedia slot={eventPhoto('uehg-team', 'Nơi Bắt Đầu 2026 · A collective production moment', 'Club members gathered in front of the Nơi Bắt Đầu 2026 stage')}/></div><div className="case-ending">
-            <a className="nbd-footer-back" href={pageIdToHash('experience/uehg')}>{t("Back to UEHG")}</a>
-            <NextProjectPanel page="experience/uehg/httyt-2026" title={t("Hành Trình Trao Yêu Thương 2026 — Mộng Rạp Ký")} image="/media/httyt2026/rap-show/rap-show-stage-rehearsal.webp"/>
-          </div>
+          <div className="nbd-closing-photo"><EditorialMedia slot={eventPhoto('uehg-team', 'Nơi Bắt Đầu 2026 · A collective production moment', 'Club members gathered in front of the Nơi Bắt Đầu 2026 stage')}/></div>
         </div>
       </section>
+      <ExperienceCaseFooter current="experience/uehg/nbd-2026" />
     </article>
   );
 }
