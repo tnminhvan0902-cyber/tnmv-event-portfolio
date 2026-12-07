@@ -1,4 +1,4 @@
-﻿.portfolio-editorial.about-page {
+.portfolio-editorial.about-page {
   --about-ivory: #f0e8dc;
   --about-champagne: #d8bf9c;
   --about-line: #d8bf9c36;
@@ -482,40 +482,17 @@
 .about-page .about-cv-preview img { box-shadow:0 8px 22px #30282018; }
 .about-page :is(a,button):focus-visible { outline:2px solid #725735; outline-offset:5px; }
 
-.about-type {
-  display: grid;
-  min-width: 0;
-}
-
-.about-type > span {
-  grid-area: 1 / 1;
-}
-
-.about-type[data-typing="true"] .about-type-full {
-  opacity: 0;
-}
-
-.about-type-preview {
-  pointer-events: none;
-  user-select: none;
-}
-
-.about-type-cursor {
-  position: absolute;
-  display: inline-block;
-  height: .95em;
-  margin-inline-start: .08em;
-  border-inline-start: 1px solid var(--about-champagne);
-}
-
-.about-type mark {
+.about-page .about-approach-steps mark {
   color: inherit;
   background: #e7b98e;
   border-radius: 3px;
   box-decoration-break: clone;
 }
 
-@media (prefers-reduced-motion: reduce), print {
-  .about-type[data-typing="true"] .about-type-full { opacity: 1; }
-  .about-type-preview { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .about-page .about-intro h1 { animation:about-name-entry 360ms ease-out backwards; }
+}
+@keyframes about-name-entry {
+  from { opacity:.6; transform:translateY(6px); }
+  to { opacity:1; transform:translateY(0); }
 }

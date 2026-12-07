@@ -23,3 +23,24 @@
 :is(.nbd-case-study,.httyt-page) .case-ending {flex-direction:column;align-items:stretch;gap:24px;}
 :is(.nbd-case-study,.httyt-page) .case-next-project {width:100%;min-height:200px;padding:24px;}}
 @media(max-width:600px){:is(.nbd-case-study,.httyt-page) .case-snapshot dl{grid-template-columns:minmax(0,1fr);gap:16px;}:is(.nbd-case-study,.httyt-page) .case-snapshot{padding-block:22px;}}
+
+.case-quick-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 12px;
+  margin-top:12px;
+}
+.case-quick-links button {
+  min-height:44px;
+  padding:8px 13px;
+  border:1px solid currentColor;
+  border-radius:999px;
+  color:inherit;
+  background:#13101735;
+  font:500 .8125rem/1.4 'Be Vietnam Pro',sans-serif;
+  cursor:pointer;
+}
+.case-quick-links button:hover { background:#ffffff24; }
+.case-quick-links button:focus-visible { outline:2px solid #e1c397; outline-offset:3px; }
+.case-quick-links span { margin-inline-start:4px; }
+#case-overview { scroll-margin-top:132px; }

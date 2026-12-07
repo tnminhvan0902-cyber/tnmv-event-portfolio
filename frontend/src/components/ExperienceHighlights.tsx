@@ -6,7 +6,7 @@ export const HOME_PROOF_POINTS=[
   {value:'22',label:'Service/vendor Workstreams',context:'Across 2 Corporate Events (TBA)',href:'#/experience/tba'},
   {value:'26',label:'Department Members Led',context:'Head of Event Dept (UEH Guitar Club)',href:'#/experience/uehg'},
   {value:'900+',label:'Event Attendees',context:'Nơi Bắt Đầu 2026 Concert',href:'#/experience/uehg'},
-  {value:'2,800',label:'Planned Gift Distribution',context:'Pepsi Activation (CHOO Comms)',href:'#/experience/choo'},
+  {value:'2,800',label:'Initial giveaway stock',context:'Pepsi Activation (CHOO Comms)',href:'#/experience/choo'},
 ] as const;
 
 export function ExperienceHighlights(){

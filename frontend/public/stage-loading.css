@@ -103,7 +103,7 @@
   opacity:0
 }
 .stage-opening-skip {
-  display:none;
+  display:block;
   position:absolute;
   right:24px;
   bottom:24px;
@@ -117,7 +117,7 @@
   cursor:pointer;
   pointer-events:auto;
 }
-#stage-loader[data-phase=opening] .stage-opening-skip { display:block; }
+.stage-opening-skip:focus-visible { outline:2px solid #f3e4ce; outline-offset:4px; }
 html[data-stage-loading] .home-story-intro h1 {
   opacity:var(--opening-name,0);
   filter:blur(calc((1 - var(--opening-name,0)) * 6px));

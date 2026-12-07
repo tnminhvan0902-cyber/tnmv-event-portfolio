@@ -10,7 +10,7 @@ export interface SnapshotContent {
 }
 export function ProfessionalSnapshot({content}: {content: SnapshotContent}) {
   const title = useId();
-  return <section className="case-snapshot" aria-labelledby={title}>
+  return <section className="case-snapshot" id="case-overview" tabIndex={-1} aria-labelledby={title}>
     <h2 id={title}>{t("Professional Snapshot")}</h2>
     <dl><div><dt>{t("Project")}</dt><dd>{t(content.project)}</dd></div><div><dt>{t("Role")}</dt><dd>{t(content.role)}</dd></div>
       <div><dt>{t("Coordination Focus")}</dt><dd>{t(content.focus)}</dd></div>

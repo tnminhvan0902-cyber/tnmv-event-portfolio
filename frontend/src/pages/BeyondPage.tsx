@@ -31,16 +31,16 @@ const pathfinderGallery = {
 };
 
 const projectDirectory = [
-  {id: 'beyond-boats', title: 'BOATS The Musical', role: 'Academic Event Project · Team Leader', year: '2026', image: cover},
-  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', year: '2025', image: volunteerGallery.images[0]},
-  {id: 'beyond-xdv', title: 'The Pathfinder', role: 'Event Receptionist', year: '2024', image: pathfinderGallery.images[0]},
+  {id: 'beyond-boats', title: 'BOATS The Musical', role: 'Academic Event Project · Team Leader', year: '2026', image: cover, thumbnail: 'boats'},
+  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', year: '2025', image: volunteerGallery.images[0], thumbnail: 'tsmt'},
+  {id: 'beyond-xdv', title: 'The Pathfinder', role: 'Event Receptionist', year: '2024', image: pathfinderGallery.images[0], thumbnail: 'pathfinder'},
 ];
 
 function MoreProjectDirectory() {
   return (
     <nav className="more-project-directory" aria-label={t('Experience chapters')}>
       <ol>
-        {projectDirectory.map(({id, title, role, year, image}, index) => {
+        {projectDirectory.map(({id, title, role, year, image, thumbnail}, index) => {
           const asset = moreMedia.assets[image.id];
           const href = `#/experience/more?project=${id}`;
           return (
@@ -54,7 +54,7 @@ function MoreProjectDirectory() {
                 section?.scrollIntoView({block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
               }}>
                 <span className="more-directory-image">
-                  <img src={asset.src} width={asset.width} height={asset.height} alt={t(image.caption)} decoding="async" />
+                  <img src={`/media/more-experiences/directory-${thumbnail}.webp`} width={asset.width} height={asset.height} alt={t(image.caption)} decoding="async" />
                   <span className="more-directory-number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                 </span>
                 <span className="more-directory-copy">
@@ -147,10 +147,7 @@ export function MoreExperiences() {
   return (
     <article className="portfolio-editorial more-journal more-journal-refresh">
       <div className="more-opening">
-        <ExperienceCollectionHeader current="more" title="More Experiences"
-          description="The experiences that shaped how I plan, coordinate, and work with people.">
-          <p className="more-collection-intro">{t("Beyond my main professional experiences, these projects helped me develop practical skills in team leadership, event planning, guest reception, and on-site coordination.")}</p>
-        </ExperienceCollectionHeader>
+        <ExperienceCollectionHeader current="more" title="More Experiences"/>
         <MoreProjectDirectory />
       </div>
 

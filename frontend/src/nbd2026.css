@@ -155,7 +155,7 @@
   position: relative;
   display: flex;
   align-items: end;
-  min-height: clamp(560px, 76svh, 740px);
+  min-height: clamp(500px, 65svh, 660px);
   padding: 64px max(7vw, calc((100vw - 1160px) / 2)) 48px;
   overflow: hidden;
   background: transparent;

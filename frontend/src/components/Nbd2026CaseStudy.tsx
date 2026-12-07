@@ -8,6 +8,7 @@ import {EditorialMedia} from './Editorial.tsx';
 import {NbdAtmosphere} from './NbdAtmosphere.tsx';
 import {NbdProductionJourney} from './NbdProductionJourney.tsx';
 import {ProfessionalSnapshot} from './ProfessionalSnapshot.tsx';
+import {CaseQuickLinks} from './CaseQuickLinks.tsx';
 import {NBD_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
 import {NbdProjectGallery} from './NbdProjectGallery.tsx';
 import {NBD_GUESTS, NBD_GUEST_ATTRIBUTION, nbdGuestPoster} from '../data/caseGuests2026.ts';
@@ -193,6 +194,7 @@ export function Nbd2026CaseStudy() {
               <div><dt>{t("Date")}</dt><dd><time dateTime="2026-01-25">{t("25 January 2026")}</time></dd></div>
               <div><dt>{t("My role")}</dt><dd>{t("Head of Event Department")}</dd></div>
             </dl>
+            <CaseQuickLinks items={[['case-overview','Professional Snapshot'],['nbd-planning','Project evidence']]}/>
           </div>
         </div>
         <div className="nbd-stage-summary nbd-inner">

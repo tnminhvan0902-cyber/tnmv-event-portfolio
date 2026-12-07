@@ -13,6 +13,7 @@
 .case-section-links a:focus-visible,.case-continue a:focus-visible { outline:2px solid #dec49c; outline-offset:5px; }
 .case-continue { position:relative; max-width:1116px; margin:0 auto; padding:42px 0 36px; border-top:1px solid #d4c2a732; color:#f0e9df; }
 .case-continue-project { display:flex; align-items:center; justify-content:space-between; gap:24px; text-decoration:none; color:inherit; }
+.case-continue-project>span { min-width:0; overflow-wrap:anywhere; }
 .case-continue-project small { display:block; color:#b7a68e; font:400 11px/1.6 'Be Vietnam Pro',sans-serif; }
 .case-continue-project strong { display:block; font:400 clamp(30px,4vw,48px)/1.2 'Newsreader',Georgia,serif; margin:10px 0; }
 .case-continue-project>span>span { font:400 13px/1.7 'Be Vietnam Pro',sans-serif; color:#b9b5ad; }
@@ -195,3 +196,5 @@
   .home-story-bottom .home-motion-toggle>span { display:none; }
 }
 @media(prefers-reduced-motion:reduce) { .case-continue-project>svg { transition:none; } }
+
+.tba-hero-back { display:inline-flex; min-height:44px; align-items:center; color:#efd3ac; text-underline-offset:4px; font-size:13px; }

@@ -17,6 +17,7 @@ export function SharedStage({ page }: { page: PageId }) {
   const [mounted, setMounted] = useState(home);
   const [heroVisible, setHeroVisible] = useState(home);
   const [paused, setPaused] = useState(false);
+  const [bypassed, setBypassed] = useState(() => document.documentElement.dataset.stageBypassed === 'true');
   const [staticStage, setStaticStage] = useState(
     () =>
       matchMedia("(prefers-reduced-motion: reduce)").matches ||
@@ -39,11 +40,14 @@ export function SharedStage({ page }: { page: PageId }) {
       );
       if (living.home && !living.reduced) living.burstAt = performance.now();
     };
+    const bypass = () => setBypassed(true);
     window.addEventListener("portfolio-motion-change", motion);
     window.addEventListener("portfolio-hero-chapter", chapter);
+    window.addEventListener("stage-effects-reduced", bypass);
     return () => {
       window.removeEventListener("portfolio-motion-change", motion);
       window.removeEventListener("portfolio-hero-chapter", chapter);
+      window.removeEventListener("stage-effects-reduced", bypass);
     };
   }, []);
 
@@ -118,7 +122,7 @@ export function SharedStage({ page }: { page: PageId }) {
       style={{ height, position: home ? "fixed" : undefined }}
       aria-hidden="true"
     >
-      {mounted && !staticStage ? (
+      {mounted && !staticStage && !bypassed ? (
         <StageErrorBoundary>
           <Suspense fallback={<StagePoster />}>
             <StageCanvas
@@ -129,9 +133,9 @@ export function SharedStage({ page }: { page: PageId }) {
             />
           </Suspense>
         </StageErrorBoundary>
-      ) : (
+      ) : home ? (
         <StagePoster />
-      )}
+      ) : null}
     </div>
   );
 }

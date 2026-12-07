@@ -68,6 +68,8 @@ export default {
   "Loading": "Đang tải",
   "(opens in a new tab)": "(mở trong thẻ mới)",
   "Email copied.": "Đã sao chép email.",
+  "Send an email": "Gửi email",
+  "Project evidence": "Tư liệu dự án",
   "Copy unavailable. Select the email address or open your email app.": "Không thể sao chép. Hãy chọn địa chỉ email hoặc mở ứng dụng email.",
   "Contact / The Final Bow": "Liên hệ / Lời chào cuối",
   "Let’s make it happen.": "Cùng biến ý tưởng thành hiện thực.",

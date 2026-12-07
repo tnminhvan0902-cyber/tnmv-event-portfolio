@@ -9,6 +9,7 @@ import "../landingMotion.css";
 import { EventPhotoRibbon } from "./EventPhotoRibbon.tsx";
 import { RevealWords } from "./RevealWords.tsx";
 import { useHeroScroll } from './useHeroScroll.ts';
+import { CV_DOCUMENTS } from './cvDocument.ts';
 import { translateText as t } from "../i18n/translate.ts";
 
 export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
@@ -16,6 +17,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   const stage = useRef<HTMLDivElement>(null);
   const content = useRef<HTMLDivElement>(null);
   const [chapter, setChapter] = useState(0);
+  const [ribbonRequested, setRibbonRequested] = useState(false);
   const [reduced, setReduced] = useState(
     () => matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
@@ -108,6 +110,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
       if (next !== previousChapter) {
         previousChapter = next;
         setChapter(next);
+        if (next >= 1) setRibbonRequested(true);
         window.dispatchEvent(
           new CustomEvent("portfolio-hero-chapter", {
             detail: { chapter: Math.min(next, 2) },
@@ -163,14 +166,6 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
     };
   }, [reduced]);
 
-  const skipTo = (id: string) => {
-    const section = document.getElementById(id);
-    section?.focus({ preventScroll: true });
-    section?.scrollIntoView({
-      behavior: reduced ? "instant" : "smooth",
-      block: "start",
-    });
-  };
 
   return (
     <div className="home-landing" data-static={staticLayout}>
@@ -202,17 +197,16 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
               )}
             </p>
             <div className="home-intro-actions">
-              <button
-                className="home-hero-link"
-                onClick={() => skipTo("home-projects")}
-              >
-                {t("Explore My Experience")} <ArrowUpRight size={17} />
-              </button>
+              <a className="home-hero-link home-hero-link--primary" href="#/experience/main">
+                {t("Explore My Experience")} <ArrowUpRight size={17} aria-hidden="true" />
+              </a>
               <a
                 className="home-hero-link home-hero-link--quiet"
-                href="#/about"
+                href={CV_DOCUMENTS[0].url}
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                {t("About Me")}
+                {t(CV_DOCUMENTS[0].label)}
               </a>
             </div>
           </div>
@@ -260,11 +254,11 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
                 )}
               </p>
             </div>
-            <EventPhotoRibbon
+            {(staticLayout || ribbonRequested) && <EventPhotoRibbon
               active={chapter === 2 || staticLayout}
               reduced={reduced || staticLayout}
               paused={paused}
-            />
+            />}
           </section>
           <div
             className="home-story-bottom"

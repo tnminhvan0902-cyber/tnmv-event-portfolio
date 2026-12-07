@@ -135,6 +135,7 @@ export function TbaCaseStudyPage() {
       <section className="tba-hero" id="top" tabIndex={-1}>
         <div className="tba-hero-image" aria-hidden="true" />
         <div className="tba-hero-copy">
+          <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
           <p className="tba-kicker">{t("TBA COMMUNICATION / SELECTED EXPERIENCE / 2026")}</p>
           <h1>{t("Project Administration")}</h1>
           <p>{t("Freelance Project Admin coordinating contracts, approvals, vendor communication and administrative follow-through.")}</p>

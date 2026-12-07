@@ -7,6 +7,7 @@ import {NbdAtmosphere} from '../components/NbdAtmosphere.tsx';
 import {CHOO_AFTERMOVIE, CHOO_CHAPTERS, CHOO_FACTS, CHOO_GIFTS, CHOO_MEDIA, CHOO_OPERATIONS, CHOO_PRESSURE_ACTIONS, CHOO_ESCALATION, CHOO_REFLECTION, CHOO_ROLE, CHOO_STAFF, chooPhoto} from '../data/choo2026.ts';
 import '../choo2026.css';
 import {ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
+import {CaseQuickLinks} from '../components/CaseQuickLinks.tsx';
 import {ChooBrand} from '../components/ChooBrand.tsx';
 import {ChooPhotoArchive} from '../components/ChooPhotoArchive.tsx';
 import {ChooCreditRecognition} from '../components/ChooCreditRecognition.tsx';
@@ -71,11 +72,11 @@ export function Choo2026Page() {
       <div className="choo-shell"><a className="choo-link" href={pageIdToHash('experience/main')}>{t("Back to Experience")}</a>
         <div className="choo-hero-grid"><header className="choo-hero-copy"><p className="choo-kicker choo-selected-label">{t("Selected Experience / Brand Activation / 2026")}</p><ChooBrand variant="hero"/>
           <h1 id="choo-title">PEPSI<br/><em>Tết 2026</em></h1><p className="choo-hero-role">{t("Event Coordinator · Gift Redemption Zone")}</p>
-          <button type="button" className="choo-pill" onClick={() => goToChapter('choo-campaign')}>{t("Explore the Experience")}</button>
+          <CaseQuickLinks items={[['choo-experience','My responsibilities'],['choo-booth','Gift redemption operations']]}/>
         </header><div className="choo-hero-context"><p className="choo-campaign-name">{t("PEPSI — Ngàn Khoảnh Khắc Vàng, Mang Tết Về Nhà")}</p>
           <p className="choo-hero-date">{t("16–18 January 2026 · Ho Chi Minh City")}</p><p className="choo-hero-categories">{t("Brand Activation / Customer Experience / On-site Operations")}</p>
         </div></div>
-        <dl className="choo-hero-facts"><div><dt>{t("3 days")}</dt><dd>{t("On-site activation operations")}</dd></div><div><dt>{t("4 staff")}</dt><dd>{t("2 PGs + 2 helpers under my supervision")}</dd></div><div><dt>{t("2,800")}</dt><dd>{t("Originally planned giveaway items distributed")}<span>{t("Collective outcome")}</span></dd></div></dl>
+        <dl className="choo-hero-facts"><div><dt>{t("4 staff")}</dt><dd>{t("2 PGs + 2 helpers under my supervision")}</dd></div><div><dt>{t("3 days")}</dt><dd>{t("On-site activation operations")}</dd></div><div><dt>{t("2,800")}</dt><dd>{t("Initial giveaway stock")}<span>{t("Additional gifts were distributed.")}</span></dd></div></dl>
       </div>
     </section>
 
@@ -110,7 +111,7 @@ export function Choo2026Page() {
 
     <section id="choo-reflection" tabIndex={-1} className="choo-section choo-reflection" aria-labelledby="choo-reflection-title"><div className="choo-shell">
       <header className="choo-section-heading"><p className="choo-kicker">05 / {t("Outcomes & Reflection")}</p><h2 id="choo-reflection-title">{t("Results & reflection")}</h2></header>
-      <div className="choo-closing-layout"><div><dl className="choo-outcomes"><div><dt>{t("2,800")}</dt><dd>{t("Originally planned giveaway items distributed")}<span>{t("Collective outcome")}</span></dd></div><div><dt>{t("4")}</dt><dd>{t("Assigned activation staff supervised")}</dd></div><div><dt>{t("3 days")}</dt><dd>{t("On-site activation operations")}</dd></div></dl><p className="choo-caption">{t("Additional giveaway stock was needed to respond to demand.")}</p></div>
+      <div className="choo-closing-layout"><div><dl className="choo-outcomes"><div><dt>{t("2,800")}</dt><dd>{t("Initial giveaway stock")}</dd></div><div><dt>{t("4")}</dt><dd>{t("Assigned activation staff supervised")}</dd></div><div><dt>{t("3 days")}</dt><dd>{t("On-site activation operations")}</dd></div></dl><p className="choo-caption">{t("The team distributed additional gifts to meet demand. The additional quantity and final total are unconfirmed.")}</p></div>
         <div className="choo-reflection-copy">{CHOO_REFLECTION.map(text => <p key={text}>{t(text)}</p>)}<p className="choo-takeaway">{t("Preparation · Adaptability · Communication · Continuous Improvement")}</p></div>
       </div><div className="choo-team-resolution"><ChooPhoto id="operations-team"/><div><p className="choo-kicker">{t("Team & Closing")}</p><p className="choo-caption">{t("The campaign team gathered at the stage.")}</p></div></div>
       <ChooCreditRecognition/>

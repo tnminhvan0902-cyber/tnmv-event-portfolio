@@ -7,6 +7,7 @@ import {KY_PREPARATION, RAP_GUEST_PHOTOS, RAP_GUEST_ATTRIBUTION} from '../data/c
 import '../caseEditorial.css';
 import {HttytKyVideo} from '../components/HttytKyVideo.tsx';
 import {ProfessionalSnapshot} from '../components/ProfessionalSnapshot.tsx';
+import {CaseQuickLinks} from '../components/CaseQuickLinks.tsx';
 import {HTTYT_SNAPSHOT} from '../data/uehgCaseSnapshots.ts';
 import {NextProjectPanel} from '../components/NextProjectPanel.tsx';
 import {HttytGallery, HttytPhoto} from '../components/HttytGallery.tsx';
@@ -136,8 +137,9 @@ export function Httyt2026Page() {
           <p className="httyt-deck">{t("A Theatre of Three Acts")}</p>
         </header>
         <div className="httyt-playbill"><HttytGallery photos={[playbill]} label={t("Official playbill")}><HttytPhoto {...playbill} priority/></HttytGallery></div>
-        <div className="httyt-hero-scope"><div><p className="httyt-role">{t("Head of Event Department")}</p><p className="httyt-hero-context">{t("April–June 2026 ")}<span>{t("Multi-stage charity initiative")}</span></p></div>
-
+        <div className="httyt-hero-scope">
+          <div><p className="httyt-role">{t("Head of Event Department")}</p><p className="httyt-hero-context">{t("April–June 2026 ")}<span>{t("Multi-stage charity initiative")}</span></p></div>
+          <CaseQuickLinks items={[['case-overview','Professional Snapshot'],['httyt-mong','Project evidence']]}/>
         </div>
 
       </div>

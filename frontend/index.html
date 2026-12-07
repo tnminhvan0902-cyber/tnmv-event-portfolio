@@ -26,7 +26,7 @@
       <section class="stage-static-fallback" aria-labelledby="static-stage-title">
         <div><h1 id="static-stage-title">Trần Như Minh Vân</h1>
           <p data-vi="Lập kế hoạch sự kiện & Điều phối dự án">Event Planning &amp; Project Coordination</p>
-          <p data-vi="Chưa thể tải portfolio tương tác. Bạn vẫn có thể xem CV hoặc liên hệ qua email.">The interactive portfolio could not load. You can still view my CV or contact me by email.</p>
+          <p data-stage-static-error data-vi="Chưa thể tải portfolio tương tác. Bạn vẫn có thể xem CV hoặc liên hệ qua email.">The interactive portfolio could not load. You can still view my CV or contact me by email.</p>
           <nav aria-label="CV and contact"><a href="/documents/minh-van-cv-en.pdf" target="_blank" rel="noopener noreferrer" data-vi="Xem CV (tiếng Anh)">View CV (English)</a><a href="/documents/minh-van-cv-vi.pdf" target="_blank" rel="noopener noreferrer" data-vi="CV tiếng Việt">Vietnamese CV</a><a href="mailto:tnminhvan.0902@gmail.com">tnminhvan.0902@gmail.com</a></nav>
           <button type="button" data-stage-static-retry data-vi="Thử tải lại">Retry loading</button>
         </div>
@@ -45,17 +45,21 @@
           window.addEventListener('error', event => { if(event.target instanceof HTMLScriptElement && !document.getElementById('root')?.hasChildNodes()) showError(); }, true);
           window.stageBootTimeout = setTimeout(showError,30000);
           overlay.querySelector('[data-stage-retry]').onclick=()=>location.reload();
-          overlay.querySelector('[data-stage-continue]').onclick=()=>{
+          const continueWithPoster = (skipped = false) => {
             clearTimeout(window.stageBootTimeout);
+            document.documentElement.dataset.stageBypassed = 'true';
             const root=document.getElementById('root');
             if(root&&!root.hasChildNodes()){
               const content=document.getElementById('stage-static-content').content.cloneNode(true);
+              if(skipped) content.querySelector('[data-stage-static-error]').hidden=true;
               if(document.documentElement.lang==='vi'){content.querySelectorAll('[data-vi]').forEach(node=>{node.textContent=node.dataset.vi;});content.querySelector('nav').setAttribute('aria-label','CV và liên hệ');}
               content.querySelector('[data-stage-static-retry]').onclick=()=>location.reload();
               root.appendChild(content);root.inert=false;
             }
             overlay.hidden=true;delete document.documentElement.dataset.stageLoading;
           };
+          overlay.querySelector('[data-stage-continue]').onclick=()=>continueWithPoster();
+          overlay.querySelector('[data-stage-skip]').onclick=()=>continueWithPoster(true);
         }
       })();
     </script>

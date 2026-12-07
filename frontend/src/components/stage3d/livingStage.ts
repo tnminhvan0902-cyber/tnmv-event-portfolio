@@ -1,4 +1,4 @@
-export const OPENING_MS=4800;
+export const OPENING_MS=2700;
 const ease = (value: number) => { const p=Math.min(1,Math.max(0,value)); return p*p*(3-2*p); };
 /** Curtains first, searching spots, name focus, then the house lights. */
 export function openingCue(progress: number) {

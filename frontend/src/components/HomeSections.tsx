@@ -18,9 +18,9 @@ export function HomeSections() {
         <figure className="home-portrait-lift">
           <div className="home-portrait-frame" data-reveal-item="clip">
           <img
-            src="/media/about/van-about.png"
-            width={1414}
-            height={2000}
+            src="/media/about/van-about-home.webp"
+            width={954}
+            height={1350}
             alt={t("Portrait of Trần Như Minh Vân with Event Planner lettering.")}
             loading="lazy"
             decoding="async"

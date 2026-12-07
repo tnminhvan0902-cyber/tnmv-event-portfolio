@@ -157,8 +157,14 @@
 }
 .contact-invitation-tools {
   display: flex;
+  flex-wrap: wrap;
   gap: 28px;
   justify-content: center;
+}
+.contact-invitation-tools .contact-email-address { font-size:11px; color:#e7d9c4; }
+@media (max-width:700px) {
+  .contact-invitation-tools { gap:4px 20px; }
+  .contact-invitation-tools a[href^="mailto:"] { justify-content:center; flex-basis:100%; flex-wrap:wrap; }
 }
 .contact-invitation-tools :is(a, button) {
   min-height: 44px;

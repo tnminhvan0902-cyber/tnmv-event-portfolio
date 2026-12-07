@@ -20,8 +20,8 @@ test('interrupted opening clears pending state and notifies HTML to reveal',()=>
  finally{if(previous)Object.defineProperty(globalThis,'window',previous);else Reflect.deleteProperty(globalThis,'window');}
 });
 
-test('opening clock clamps before start and completes in 4.8 seconds',()=>{
- assert.equal(OPENING_MS,4800);assert.equal(openingProgress(0,100),0);assert.equal(openingProgress(2500,100),.5);assert.equal(openingProgress(4900,100),1);assert.equal(openingProgress(9000,100),1);
+test('opening clock clamps before start and completes in 2.7 seconds',()=>{
+ assert.equal(OPENING_MS,2700);assert.equal(openingProgress(0,100),0);assert.equal(openingProgress(1450,100),.5);assert.equal(openingProgress(2800,100),1);assert.equal(openingProgress(9000,100),1);
 });
 test('follow spots search in darkness, reveal the name before the house lights, then settle',()=>{
  assert.equal(openingCue(0).light,0);assert.equal(openingCue(0).beam,0);

@@ -597,3 +597,17 @@
   .home-story-album .home-album-copy h2 { font-size:25px; }
 }
 .home-landing[data-static="true"] .home-story-album { inset:auto; gap:30px; }
+
+.home-hero-link--primary {
+  padding:10px 17px;
+  border:1px solid #ead3ae;
+  border-radius:999px;
+  background:#ead3ae;
+  color:#2b1d15;
+}
+.home-story-intro .home-intro-line { font-size:clamp(12px, 1.1vw, 15px); }
+.home-intro-actions .home-hero-link { font-size:clamp(11px, 1vw, 14px); }
+.home-intro-actions { gap:clamp(10px, 3vw, 26px); flex-wrap:wrap; }
+@media (min-width:701px) and (max-height:650px) {
+  .home-story-intro .home-intro-line { font-size:11px; }
+}

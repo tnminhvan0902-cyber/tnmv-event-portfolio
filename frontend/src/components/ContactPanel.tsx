@@ -63,6 +63,10 @@ export function ContactPanel({ page = false }: { page?: boolean }) {
           </span>
         </a>
         <div className="contact-invitation-tools">
+          <a href={`mailto:${CANDIDATE_PROFILE.email}`}>
+            {t("Send an email")} <ArrowUpRight size={14} aria-hidden="true" />
+            <span className="contact-email-address">{CANDIDATE_PROFILE.email}</span>
+          </a>
           <button onClick={copyEmail}>
             {status === "Email copied." ? (
               <Check size={14} />

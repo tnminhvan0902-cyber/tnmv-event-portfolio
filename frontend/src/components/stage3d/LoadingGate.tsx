@@ -19,6 +19,7 @@ export function LoadingGate({ home }: { home: boolean }) {
       delete document.documentElement.dataset.stageLoading;
       return;
     }
+    performance.mark('stage:app');
     overlay.hidden = false;
     if(root)root.inert=true;
     document.documentElement.dataset.stageLoading = 'true';
@@ -49,7 +50,17 @@ export function LoadingGate({ home }: { home: boolean }) {
       delete document.documentElement.dataset.stageLoading;
       delete document.documentElement.dataset.openingBeat;
     };
-    const fallback = () => { overlay.dataset.reduced = 'true'; window.dispatchEvent(new Event('stage-effects-reduced')); finish(); };
+    const fallback = () => {
+      document.documentElement.dataset.stageBypassed = 'true';
+      overlay.dataset.reduced = 'true';
+      window.dispatchEvent(new Event('stage-effects-reduced'));
+      finish();
+    };
+    const skip = () => {
+      const {phase} = readiness.read();
+      if (phase === 'opening' || phase === 'ready') finish();
+      else fallback();
+    };
     const preference = () => { if (reduced.matches || compact.matches) finish(); };
     reduced.addEventListener('change', preference);
     compact.addEventListener('change', preference);
@@ -61,11 +72,19 @@ export function LoadingGate({ home }: { home: boolean }) {
     }
     const retry = () => location.reload();
     retryButton.onclick=null; continueButton.onclick=null;
+    skipButton.onclick=null;
+    if (document.documentElement.dataset.stageBypassed === 'true') {
+      finish();
+      reduced.removeEventListener('change', preference);
+      compact.removeEventListener('change', preference);
+      return;
+    }
     retryButton.addEventListener('click', retry);
     continueButton.addEventListener('click', fallback);
-    skipButton.addEventListener('click', finish);
+    skipButton.addEventListener('click', skip);
     const update = () => {
       const { phase } = readiness.read();
+      if (overlay.dataset.phase !== phase) performance.mark(`stage:${phase}`);
       overlay.dataset.phase = phase;
       overlay.setAttribute('aria-label', translateText('Stage loading'));
       error.hidden = phase !== 'error';
@@ -94,12 +113,12 @@ export function LoadingGate({ home }: { home: boolean }) {
           living.pending = !reduced.matches; living.start = reduced.matches ? -1 : performance.now(); living.open = reduced.matches ? 1 : 0;
           window.dispatchEvent(new Event('stage-opening-start'));
           openingTimer = window.setTimeout(finish, reduced.matches ? 180 : OPENING_MS + 80);
-        }, 300);
+        }, 100);
       }
       frame = requestAnimationFrame(tick);
     };
     const unsubscribe = readiness.subscribe(update);
-    deadline = window.setTimeout(() => readiness.fail(), 30000);
+    deadline = window.setTimeout(fallback, 6500);
     readiness.mark('app');
     Promise.all([document.fonts.load('16px "Be Vietnam Pro"'), document.fonts.load('32px Newsreader')]).then(fonts => {
       if (fonts.every(family => family.length > 0)) readiness.mark('fonts'); else readiness.fail();
@@ -107,7 +126,7 @@ export function LoadingGate({ home }: { home: boolean }) {
     update(); frame = requestAnimationFrame(tick);
     return () => {
       unsubscribe(); cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); clearTimeout(deadline);
-      retryButton.removeEventListener('click', retry); continueButton.removeEventListener('click', fallback); skipButton.removeEventListener('click', finish);
+      retryButton.removeEventListener('click', retry); continueButton.removeEventListener('click', fallback); skipButton.removeEventListener('click', skip);
       reduced.removeEventListener('change', preference); compact.removeEventListener('change', preference);
       if (readiness.read().phase !== 'complete') { readiness.phase('error'); readiness.phase('complete'); finishOpening(); }
       if(root)root.inert=false;
