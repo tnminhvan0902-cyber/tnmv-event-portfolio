@@ -15,7 +15,7 @@
       <link rel="stylesheet" href="/stage-loading.css" />
   </head>
   <body class="bg-[#111317] text-[#F5F1EA] antialiased selection:bg-[#B69B78] selection:text-[#111317]">
-    <div id="stage-loader" data-phase="loading" role="region" aria-label="Stage loading">
+    <div id="stage-loader" data-phase="loading" role="region" aria-label="Stage loading" hidden>
       <div class="stage-load-curtain" aria-hidden="true"></div><div class="stage-load-curtain right" aria-hidden="true"></div><div class="stage-load-spot" aria-hidden="true"></div>
       <div class="stage-load-reading"><p data-stage-label id="stage-loading-label" data-vi="CHUẨN BỊ SÂN KHẤU">PREPARING THE STAGE</p><p class="stage-load-count" data-stage-percent aria-live="off" role="progressbar" aria-labelledby="stage-loading-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">0%</p>
         <div class="stage-load-error" data-stage-error hidden role="alert"><p data-stage-failure data-vi="Chưa thể hoàn tất tải sân khấu.">The stage could not finish loading.</p><button data-stage-retry data-vi="Thử tải lại" type="button">Retry loading</button><button data-stage-continue data-vi="Tiếp tục với hiệu ứng giản lược" type="button">Continue with reduced effects</button></div>
@@ -36,12 +36,16 @@
       (() => {
         const overlay = document.getElementById('stage-loader');
         const home = !location.hash || location.hash === '#/' || location.hash === '#';
-        overlay.hidden = !home;
+        // Match COMPACT_HERO_QUERY before the app can evaluate it.
+        const quickStart = matchMedia('(prefers-reduced-motion: reduce), (max-width: 700px) and (max-height: 450px), (max-width: 767px) and (pointer: coarse), (max-height: 500px) and (pointer: coarse)').matches;
         try { if(localStorage.getItem('portfolio-language')==='vi'){document.documentElement.lang='vi';overlay.setAttribute('aria-label','Đang tải sân khấu');overlay.querySelectorAll('[data-vi]').forEach(node=>{node.textContent=node.dataset.vi;});} } catch {}
 
         if (home) {
-          document.documentElement.dataset.stageLoading = 'true';
-          const showError = () => { overlay.dataset.phase='error'; overlay.querySelector('[data-stage-error]').hidden=false; };
+          if (!quickStart) {
+            overlay.hidden = false;
+            document.documentElement.dataset.stageLoading = 'true';
+          }
+          const showError = () => { overlay.hidden=false; overlay.dataset.phase='error'; overlay.querySelector('[data-stage-error]').hidden=false; };
           window.addEventListener('error', event => { if(event.target instanceof HTMLScriptElement && !document.getElementById('root')?.hasChildNodes()) showError(); }, true);
           window.stageBootTimeout = setTimeout(showError,30000);
           overlay.querySelector('[data-stage-retry]').onclick=()=>location.reload();

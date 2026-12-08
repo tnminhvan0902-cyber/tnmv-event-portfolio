@@ -54,6 +54,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
   }, [paused]);
 
   useEffect(() => {
+    if (staticLayout) return;
     const element = track.current;
     const viewport = stage.current;
     if (!element || !viewport) return;
@@ -71,13 +72,11 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
       // Batch geometry reads before changing any style, avoiding forced layout.
       const sectionTop = about?.getBoundingClientRect().top ?? innerHeight;
       const entry = smooth(range(innerHeight - sectionTop, 0, innerHeight * .85));
-      if (portrait && !staticLayout && entry !== previousPortrait) {
+      if (portrait && entry !== previousPortrait) {
         portrait.style.setProperty('--portrait-entry', String(entry));
         previousPortrait = entry;
       }
-      const progress = staticLayout
-        ? 0
-        : range(-rect.top, 0, rect.height - height);
+      const progress = range(-rect.top, 0, rect.height - height);
       if (progress === previousProgress) return;
       previousProgress = progress;
       const first = 1 - smooth(range(progress, 0.23, 0.32));
@@ -209,6 +208,20 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
                 {t(CV_DOCUMENTS[0].label)}
               </a>
             </div>
+            {staticLayout && (
+              <button
+                type="button"
+                className="home-scroll-hint home-scroll-hint--native"
+                onClick={() => {
+                  const heading = document.getElementById('home-skills-heading');
+                  heading?.focus({ preventScroll: true });
+                  heading?.scrollIntoView({ block: 'start', behavior: 'instant' });
+                }}
+              >
+                <ArrowDown size={15} aria-hidden="true" />
+                {t("Scroll for more")}
+              </button>
+            )}
           </div>
           <section
             className="home-story-panel home-story-skills"
@@ -217,7 +230,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             aria-labelledby="home-skills-heading"
           >
             <div className="home-skills-heading">
-              <h2 id="home-skills-heading">
+              <h2 id="home-skills-heading" tabIndex={-1}>
                 {t("Professional Capabilities")}
               </h2>
             </div>

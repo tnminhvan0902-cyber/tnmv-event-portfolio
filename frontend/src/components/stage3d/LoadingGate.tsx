@@ -19,15 +19,6 @@ export function LoadingGate({ home }: { home: boolean }) {
       delete document.documentElement.dataset.stageLoading;
       return;
     }
-    performance.mark('stage:app');
-    overlay.hidden = false;
-    if(root)root.inert=true;
-    document.documentElement.dataset.stageLoading = 'true';
-    living.open = 0;
-    living.light = 0;
-    living.opening = 0;
-    document.documentElement.style.setProperty('--opening-name','0');
-    document.documentElement.style.setProperty('--opening-support','0');
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const compact = matchMedia(COMPACT_HERO_QUERY);
     let displayed = 0, frame = 0, hold = 0, openingTimer = 0, deadline = 0;
@@ -79,6 +70,15 @@ export function LoadingGate({ home }: { home: boolean }) {
       compact.removeEventListener('change', preference);
       return;
     }
+    performance.mark('stage:app');
+    overlay.hidden = false;
+    if (root) root.inert = true;
+    document.documentElement.dataset.stageLoading = 'true';
+    living.open = 0;
+    living.light = 0;
+    living.opening = 0;
+    document.documentElement.style.setProperty('--opening-name', '0');
+    document.documentElement.style.setProperty('--opening-support', '0');
     retryButton.addEventListener('click', retry);
     continueButton.addEventListener('click', fallback);
     skipButton.addEventListener('click', skip);

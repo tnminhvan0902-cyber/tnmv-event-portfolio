@@ -542,6 +542,14 @@
 .home-landing[data-static="true"] .home-story-skills {
   background: #1d1710;
 }
+.home-scroll-hint--native {
+  min-height: 44px;
+  margin-top: 18px;
+  color: #efe1ca;
+}
+#home-skills-heading {
+  scroll-margin-top: 96px;
+}
 .home-landing[data-static="true"] .home-skill-list li {
   transform: none;
   opacity: 1;

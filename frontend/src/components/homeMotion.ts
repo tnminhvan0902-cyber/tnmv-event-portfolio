@@ -1,6 +1,8 @@
 ﻿/** Native scroll is the sole timeline. All values are reversible and clamped. */
 // A short desktop window, including browser zoom, keeps the dynamic stage.
-export const COMPACT_HERO_QUERY = '(max-width: 700px) and (max-height: 450px)';
+// Keep in sync with the first-paint loader in index.html.
+export const COMPACT_HERO_QUERY =
+  '(max-width: 700px) and (max-height: 450px), (max-width: 767px) and (pointer: coarse), (max-height: 500px) and (pointer: coarse)';
 
 export function range(value: number, from: number, to: number) {
   return to > from

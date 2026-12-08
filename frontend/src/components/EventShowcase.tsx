@@ -6,6 +6,7 @@ import { BurnImage, type BurnImageHandle } from "./BurnImage.tsx";
 import { useBurnSound } from "./useBurnSound.ts";
 import { useEventSlides } from "./useEventSlides.ts";
 import { RevealWords } from "./RevealWords.tsx";
+import { COMPACT_HERO_QUERY } from "./homeMotion.ts";
 import "../eventShowcase.css";
 
 const eventDetails = [
@@ -81,7 +82,7 @@ const eventDetails = [
 ] as const;
 
 const staticQuery =
-  "(prefers-reduced-motion: reduce), (max-height: 450px), (max-width: 359px) and (max-height: 600px)";
+  `(prefers-reduced-motion: reduce), (max-height: 450px), (max-width: 359px) and (max-height: 600px), ${COMPACT_HERO_QUERY}`;
 
 export function EventShowcase() {
   const { language } = useLanguage();
@@ -116,6 +117,7 @@ export function EventShowcase() {
   }, []);
 
   useEffect(() => {
+    if (staticLayout || nearby) return;
     const element = track.current;
     if (!element) return;
     const observer = new IntersectionObserver(
@@ -129,7 +131,7 @@ export function EventShowcase() {
     );
     observer.observe(element);
     return () => observer.disconnect();
-  }, []);
+  }, [staticLayout, nearby]);
 
   const sound = useBurnSound();
   const { active, transitioning, departing, navigate } = useEventSlides({
