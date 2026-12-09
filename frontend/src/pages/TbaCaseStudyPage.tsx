@@ -1,15 +1,87 @@
 import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
-import {useId, useLayoutEffect, useRef, useState} from 'react';
+import {useEffect, useId, useLayoutEffect, useRef, useState} from 'react';
 import {useInView} from 'motion/react';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import '../tba2026.css';
-import {ExperienceCaseNavigation, ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
+import {ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
 const flows=[['Prepare and submit.','Collect project and vendor information, complete the required paperwork and submit it for relevant review.','Project Admin → Project Lead / relevant teams'],['Project Lead confirmation.','The Project Lead confirms the assigned workstream scope and commercial details.','Project Lead / Account'],['Procurement review.','Procurement reviews the relevant costs and documentation; I follow up on missing information or requested corrections.','Procurement'],['Sign and record.','Coordinate contract signing and required hard-copy tracking after authorized review.','Authorized signatories · Project Admin coordinates records'],['Close and follow through.','Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.','Project Admin coordinates · Accounting / authorized parties review']];
 
 function jumpToTbaSection(id: string) {
   const section = document.getElementById(id);
   section?.focus({preventScroll: true});
   section?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+}
+
+const tbaChapters = [
+  ['productions', 'Corporate events'],
+  ['tba-archive', 'Project archive'],
+  ['tba-process', 'Document workflow'],
+] as const;
+
+function TbaChapterNavigation() {
+  const [active, setActive] = useState(-1);
+  const [open, setOpen] = useState(false);
+  const [onHero, setOnHero] = useState(true);
+  const nav = useRef<HTMLElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    const sections = tbaChapters.map(([id]) => document.getElementById(id));
+    let frame = 0;
+    const read = () => {
+      frame = 0;
+      const tops = sections.map(section => section?.getBoundingClientRect().top ?? Infinity);
+      let current = -1;
+      tops.forEach((top, index) => { if (top <= 120) current = index; });
+      setActive(current);
+      setOnHero(tops[0] > window.innerHeight / 2);
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(read); };
+    const resize = new ResizeObserver(schedule);
+    sections.forEach(section => { if (section) resize.observe(section); });
+    read();
+    window.addEventListener('scroll', schedule, {passive: true});
+    window.addEventListener('resize', schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      resize.disconnect();
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!open) return;
+    const closeOutside = (event: PointerEvent) => {
+      if (!nav.current?.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener('pointerdown', closeOutside);
+    return () => document.removeEventListener('pointerdown', closeOutside);
+  }, [open]);
+
+  return (
+    <nav ref={nav} className="tba-chapter-nav" data-open={open} data-on-hero={onHero}
+      aria-label={t('On this page')} onKeyDown={event => {
+        if (event.key !== 'Escape' || !open) return;
+        setOpen(false);
+        toggle.current?.focus();
+      }}>
+      <button ref={toggle} className="tba-chapter-toggle" type="button" aria-expanded={open}
+        aria-controls="tba-chapter-list" onClick={() => setOpen(!open)}>
+        {t(tbaChapters[active]?.[1] ?? 'On this page')} <span aria-hidden="true">{open ? '−' : '+'}</span>
+      </button>
+      <ol id="tba-chapter-list">
+        {tbaChapters.map(([id, label], index) => (
+          <li key={id}>
+            <button type="button" aria-controls={id} aria-current={active === index ? 'location' : undefined}
+              onClick={() => { setOpen(false); jumpToTbaSection(id); }}>
+              {String(index + 1).padStart(2, '0')} / {t(label)}
+            </button>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
 }
 
 const projects = [
@@ -193,7 +265,7 @@ export function TbaCaseStudyPage() {
           </div>
         </div>
       </section>
-      <ExperienceCaseNavigation sections={[['productions','Corporate events'],['tba-archive','Project archive'],['tba-process','Document workflow']]} />
+      <TbaChapterNavigation />
       <TbaProductions />
       <section className="tba-section" id="tba-archive" tabIndex={-1} aria-label={t("Project archive")}>
         <TbaProjectArchive />

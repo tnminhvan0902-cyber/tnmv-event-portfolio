@@ -138,7 +138,7 @@
 .tba-case .tba-production-copy h3 { font-size:clamp(24px,2.6vw,31px); line-height:1.16; }
 .tba-case .tba-production-copy p:not(.tba-kicker) { font-size:13px; color:#bfc2c7; }
 .tba-case .tba-note { font-size:11px; color:#929ba6; margin-top:22px; }
-.tba-case #tba-archive { padding-top:30px; padding-bottom:45px; scroll-margin-top:150px; }
+.tba-case #tba-archive { padding-top:30px; padding-bottom:45px; }
 .tba-case #tba-archive::before,.tba-case .tba-archive::before { display:none; }
 .tba-case .tba-archive { padding-top:24px; }
 .tba-case .tba-archive__trigger { border:0; background:transparent; backdrop-filter:none; color:#e2d6c3; padding:8px 12px; }
@@ -172,7 +172,7 @@
 .tba-case .tba-expectations { padding-top:12px; padding-bottom:20px; }
 .tba-case .tba-close { padding-top:32px; padding-bottom:42px; border:0; display:grid; grid-template-columns:1fr 1fr; gap:30px 60px; }
 .tba-case section[id]:focus { outline:none; }
-.tba-case section[id] { scroll-margin-top:150px; }
+.tba-case section[id] { scroll-margin-top:96px; }
 
 .uehg-overview .uehg-scene { scroll-margin-top:150px; padding-block:48px; }
 .uehg-overview section.uehg-scene[id] { scroll-margin-top:160px; }
