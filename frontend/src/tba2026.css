@@ -258,13 +258,19 @@
   height: 100%;
   border: clamp(6px, .8vw, 12px) solid #f9f5ed;
   border-radius: 9px;
-  object-fit: contain;
+  overflow: hidden;
   background: #f9f5ed;
   box-shadow: 0 12px 24px #30282028, 0 2px 8px #30282023;
   z-index: calc(5 - var(--stack-depth));
   transform: translate(calc(var(--stack-depth) * 3px), calc(var(--stack-depth) * 3px)) rotate(calc(var(--stack-depth) * .55deg));
   transition: transform 540ms cubic-bezier(.22,1,.36,1);
 }
+.tba-workflow-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.tba-workflow-photo[data-portrait="true"] img { scale: 1.12; }
 .tba-workflow-photo[data-front="true"] {
   animation: tba-raise-print 540ms cubic-bezier(.22,1,.36,1) both;
 }

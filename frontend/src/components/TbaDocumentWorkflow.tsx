@@ -14,7 +14,7 @@ const steps = [
     title: 'Prepare and submit.',
     description: 'Collect project and vendor information, complete the required paperwork and submit it for relevant review.',
     authority: 'Project Admin → Project Lead / relevant teams',
-    photo: {src: `${workflowMedia}prepare-submit.webp`, alt: 'The team working at a shared desk with laptops and paperwork.'},
+    photo: {src: `${workflowMedia}prepare-submit.webp`, alt: 'The team working at a shared desk with laptops and paperwork.', width: 1536, height: 2048},
   },
   {
     title: 'Project Lead confirmation.',
@@ -26,19 +26,19 @@ const steps = [
     title: 'Procurement review.',
     description: 'Procurement reviews the relevant costs and documentation; I follow up on missing information or requested corrections.',
     authority: 'Procurement',
-    photo: {src: `${workflowMedia}procurement-track.webp`, alt: 'A laptop at the office workstation.'},
+    photo: {src: `${workflowMedia}procurement-track.webp`, alt: 'A laptop at the office workstation.', width: 1020, height: 1020},
   },
   {
     title: 'Sign and record.',
     description: 'Coordinate contract signing and required hard-copy tracking after authorized review.',
     authority: 'Authorized signatories · Project Admin coordinates records',
-    photo: {src: `${workflowMedia}sign-record.webp`, alt: 'Close-up illustration of a document being signed.'},
+    photo: {src: `${workflowMedia}sign-record.webp`, alt: 'Close-up illustration of a document being signed.', width: 736, height: 414},
   },
   {
     title: 'Close and follow through.',
     description: 'Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.',
     authority: 'Project Admin coordinates · Accounting / authorized parties review',
-    photo: {src: `${workflowMedia}close-follow.webp`, alt: 'A blank dispatch form held in front of a courier.'},
+    photo: {src: `${workflowMedia}close-follow.webp`, alt: 'A blank dispatch form held in front of a courier.', width: 1536, height: 2048},
   },
 ];
 
@@ -101,9 +101,12 @@ export function TbaDocumentWorkflow() {
             {steps.map(({photo}, index) => {
               const depth = (index - step + steps.length) % steps.length;
               return (
-                <img key={photo.src} className="tba-workflow-photo" src={photo.src} alt={depth === 0 ? t(photo.alt) : ''}
-                  aria-hidden={depth !== 0} data-front={depth === 0} loading="lazy" decoding="async"
-                  style={{'--stack-depth': depth} as CSSProperties}/>
+                <div key={photo.src} className="tba-workflow-photo" aria-hidden={depth !== 0}
+                  data-front={depth === 0} data-portrait={photo.height > photo.width}
+                  style={{'--stack-depth': depth} as CSSProperties}>
+                  <img src={photo.src} alt={depth === 0 ? t(photo.alt) : ''} width={photo.width} height={photo.height}
+                    loading="lazy" decoding="async"/>
+                </div>
               );
             })}
           </div>
