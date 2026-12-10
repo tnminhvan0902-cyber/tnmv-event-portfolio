@@ -223,22 +223,25 @@ export function TbaCaseStudyPage() {
       <TbaDocumentWorkflow />
       <section className="tba-section tba-expectations">
         <div ref={contractFormats} className="tba-templates" data-in-view={formatsInView}>
-          <header>
-            <p className="tba-kicker">{t("04 / WHEN EXPECTATIONS DIFFER")}</p>
-            <h2>{highlightContractText('When **contract formats differ.**')}</h2>
-            <p>{t("Vendors sometimes preferred their own contract templates; TBA Communication generally preferred its company standard.")}</p>
-            <ul className="tba-template-pair" role="list">
-              <li>{t("Company Standard")}</li>
-              <li>{t("Vendor Template")}</li>
-            </ul>
-          </header>
-          <div className="tba-contribution">
-            <h3>{t("My contribution")}</h3>
-            <p>{highlightContractText('I clarified **documentation requirements**, communicated tactfully, coordinated information and revisions, and followed up.')}</p>
-            <img src={tbaConfirmationPhoto.src} alt={t(tbaConfirmationPhoto.alt)} width={tbaConfirmationPhoto.width} height={tbaConfirmationPhoto.height}
-              style={{objectPosition: tbaConfirmationPhoto.squareFocus}} loading="lazy" decoding="async"/>
-            <p>{highlightContractText('Formal review remained with **Procurement / Accounting**.')}</p>
+          <div>
+            <header>
+              <p className="tba-kicker">{t("04 / WHEN EXPECTATIONS DIFFER")}</p>
+              <h2>{t("When contract formats differ.")}</h2>
+              <p>{t("Vendors sometimes preferred their own contract templates; TBA Communication generally preferred its company standard.")}</p>
+              <ul className="tba-template-pair" role="list">
+                <li>{t("Company Standard")}</li>
+                <li>{t("Vendor Template")}</li>
+              </ul>
+            </header>
+            <div className="tba-contribution">
+              <h3>{t("My contribution")}</h3>
+              <p>{highlightContractText('I clarified **documentation requirements**, communicated tactfully, coordinated information and revisions, and followed up.')}</p>
+              <p>{highlightContractText('Formal review remained with **Procurement / Accounting**.')}</p>
+            </div>
           </div>
+          <img className="tba-contribution-photo" src={tbaConfirmationPhoto.src} alt={t(tbaConfirmationPhoto.alt)}
+            width={tbaConfirmationPhoto.width} height={tbaConfirmationPhoto.height} style={{objectPosition: tbaConfirmationPhoto.squareFocus}}
+            loading="lazy" decoding="async"/>
         </div>
       </section>
       <ExperienceCaseFooter current="experience/tba" />

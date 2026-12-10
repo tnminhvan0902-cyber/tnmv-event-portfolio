@@ -89,7 +89,7 @@ export default {
   "many moving parts.": "nhiều đầu việc cùng vận hành.",
   "A record of assigned service/vendor workstreams followed through administrative processes.": "Hồ sơ theo dõi các hạng mục dịch vụ/nhà cung cấp được giao xuyên suốt quy trình hành chính.",
   "04 / WHEN EXPECTATIONS DIFFER": "04 / KHI KỲ VỌNG KHÁC NHAU",
-  "When **contract formats differ.**": "Khi **các mẫu hợp đồng khác nhau.**",
+  "When contract formats differ.": "Khi các mẫu hợp đồng khác nhau.",
   "Vendors sometimes preferred their own contract templates; TBA Communication generally preferred its company standard.": "Đôi khi nhà cung cấp muốn dùng mẫu hợp đồng riêng, trong khi TBA Communication thường ưu tiên mẫu chuẩn của công ty.",
   "Company Standard": "Mẫu chuẩn công ty",
   "Vendor Template": "Mẫu nhà cung cấp",

@@ -301,10 +301,14 @@
 }
 .tba-templates {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
-  gap: clamp(24px, 5vw, 70px);
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  max-width: 960px;
+  margin-inline: auto;
 }
+.tba-contribution { margin-top: 24px; }
+.tba-contribution p + p { margin-top: 8px; }
 .tba-templates h3 {
   margin-bottom: 9px;
   color: #302820;
@@ -332,12 +336,12 @@
   font-size: .82rem;
 }
 .tba-template-pair li + li { padding-left: 16px; border-left: 1px solid #aa947266; }
-.tba-contribution img {
-  width: min(100%, 440px);
+.tba-contribution-photo {
+  width: min(100%, 360px);
   height: auto;
   aspect-ratio: 1;
   object-fit: cover;
-  margin: 16px auto;
+  justify-self: center;
   border-radius: 12px;
   box-shadow: 0 12px 24px #30282025;
 }
