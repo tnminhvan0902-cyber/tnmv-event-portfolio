@@ -132,7 +132,6 @@ export default {
   "Certifications earned": "Đã đạt chứng chỉ",
   "Visual Studio Code": "Visual Studio Code",
   "CapCut": "CapCut",
-  "Spreadsheets": "Bảng tính",
   "Vietnamese": "Tiếng Việt",
   "Native": "Bản ngữ",
   "English": "Tiếng Anh",

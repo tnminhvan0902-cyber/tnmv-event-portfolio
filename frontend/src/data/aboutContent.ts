@@ -20,7 +20,7 @@ export const ABOUT_CONTENT={
  ],
  certificationTitle:'Microsoft Office Specialist (MOS)',
  certifications:['MOS Excel','MOS Word','MOS PowerPoint'],
- tools:['Google Workspace','Canva','Spreadsheets','Visual Studio Code','CapCut'],
+ tools:['Google Workspace','Canva','Visual Studio Code','CapCut'],
  languages:[{name:'Vietnamese',level:'Native'},{name:'English',level:'Conversational'}],
  directionHeading:"Where I'm Heading",
  direction:[

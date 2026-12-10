@@ -12,7 +12,7 @@ test('About preserves the approved approach, education, tools, certifications an
     graduation: '2028',
     gpa: '3.40 / 4.00',
   });
-  assert.deepEqual(ABOUT_CONTENT.tools, ['Google Workspace', 'Canva', 'Spreadsheets', 'Visual Studio Code', 'CapCut']);
+  assert.deepEqual(ABOUT_CONTENT.tools, ['Google Workspace', 'Canva', 'Visual Studio Code', 'CapCut']);
   assert.deepEqual(ABOUT_CONTENT.certifications, ['MOS Excel', 'MOS Word', 'MOS PowerPoint']);
   assert.deepEqual(ABOUT_CONTENT.languages, [
     { name: 'Vietnamese', level: 'Native' },
