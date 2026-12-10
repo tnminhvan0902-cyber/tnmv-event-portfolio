@@ -4,13 +4,16 @@ import {Pause, Play} from 'lucide-react';
 import {translateText as t} from '../i18n/translate.ts';
 
 const reducedMotionQuery = '(prefers-reduced-motion: reduce)';
+const compactVideoQuery = '(max-width: 760px)';
 // Silent stage and audience highlights from the supplied reel: https://www.facebook.com/reel/1622318215487632
 const heroClip = '/media/tba2026/hero-stage.mp4';
+const compactHeroClip = '/media/tba2026/hero-stage-mobile.mp4';
 
 export function TbaHeroBackground() {
   const backdrop = useRef<HTMLDivElement>(null);
   const video = useRef<HTMLVideoElement>(null);
   const visible = useInView(backdrop, {amount: .15});
+  const [source] = useState(() => matchMedia(compactVideoQuery).matches ? compactHeroClip : heroClip);
   const [reducedMotion, setReducedMotion] = useState(() => matchMedia(reducedMotionQuery).matches);
   const [paused, setPaused] = useState(false);
   const [ready, setReady] = useState(false);
@@ -50,8 +53,8 @@ export function TbaHeroBackground() {
     <>
       <div ref={backdrop} className="tba-hero-image" aria-hidden="true" data-video-ready={showVideo}>
         {!reducedMotion && (
-          <video ref={video} muted loop playsInline preload="none" tabIndex={-1}
-            src={heroClip} onPlaying={() => setReady(true)} onError={() => setReady(false)}/>
+          <video ref={video} muted loop playsInline preload="auto" tabIndex={-1}
+            src={source} onPlaying={() => setReady(true)} onError={() => setReady(false)}/>
         )}
       </div>
       {showVideo && (
