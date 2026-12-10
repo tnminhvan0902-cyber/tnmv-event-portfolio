@@ -8,10 +8,14 @@ import {CardBody, CardContainer, CardItem} from '../components/ui/3d-card.tsx';
 import '../tba2026.css';
 import {ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
 
+function tbaScrollTarget(id: string) {
+  return document.getElementById(id === 'productions' ? 'tba-productions-start' : id);
+}
+
 function jumpToTbaSection(id: string) {
   const section = document.getElementById(id);
   section?.focus({preventScroll: true});
-  section?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+  tbaScrollTarget(id)?.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
 }
 
 const tbaChapters = [
@@ -28,7 +32,7 @@ function TbaChapterNavigation() {
   const toggle = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    const sections = tbaChapters.map(([id]) => document.getElementById(id));
+    const sections = tbaChapters.map(([id]) => tbaScrollTarget(id));
     let frame = 0;
     const read = () => {
       frame = 0;
@@ -40,6 +44,8 @@ function TbaChapterNavigation() {
     };
     const schedule = () => { if (!frame) frame = requestAnimationFrame(read); };
     const resize = new ResizeObserver(schedule);
+    const hero = document.getElementById('top');
+    if (hero) resize.observe(hero);
     sections.forEach(section => { if (section) resize.observe(section); });
     read();
     window.addEventListener('scroll', schedule, {passive: true});
@@ -120,11 +126,7 @@ function TbaProductions() {
   const advance = (direction: number) => setPhoto(index => (index + direction + photos.length) % photos.length);
 
   return (
-    <section className="tba-section" id="productions" tabIndex={-1}>
-      <header>
-        <p className="tba-kicker">{t("01 / TWO PRODUCTIONS")}</p>
-        <h2>{t("Corporate events")}</h2>
-      </header>
+    <section className="tba-section" id="productions" tabIndex={-1} aria-labelledby="tba-productions-title">
       <div className="tba-projects">
         {projects.map(({company, title, event, venue, count, photos}, index) => (
           <article key={company} className="tba-production-scene">
@@ -186,20 +188,29 @@ export function TbaCaseStudyPage() {
 
   return (
     <article className="tba-case" aria-labelledby="tba-title">
-      <section className="tba-hero" id="top" tabIndex={-1}>
-        <TbaHeroBackground />
-        <div className="tba-hero-copy">
-          <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
-          <p className="tba-kicker">{t('Project Administration')} · {t('March–June 2026')}</p>
-          <h1 id="tba-title">TBA Communication</h1>
-          <p className="tba-role">{t('Freelance Project Admin')}</p>
-          <p className="tba-hero-focus">{t('I coordinated contracts, approvals, vendor communication and document follow-up.')}</p>
-          <div className="tba-stats"><span>{t('22 assigned workstreams')}</span><span>{t('2 corporate events')}</span></div>
-          <div className="tba-hero-actions">
-            <button type="button" className="tba-pill" onClick={() => jumpToTbaSection('tba-archive')}>{t('Explore the Project Archive')} <span aria-hidden="true">↓</span></button>
+      <div className="tba-opening">
+        <section className="tba-hero" id="top" tabIndex={-1}>
+          <TbaHeroBackground />
+          <div className="tba-hero-copy">
+            <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
+            <p className="tba-kicker">{t('Project Administration')} · {t('March–June 2026')}</p>
+            <h1 id="tba-title">TBA Communication</h1>
+            <p className="tba-role">{t('Freelance Project Admin')}</p>
+            <p className="tba-hero-focus">{t('I coordinated contracts, approvals, vendor communication and document follow-up.')}</p>
+            <div className="tba-stats"><span>{t('22 assigned workstreams')}</span><span>{t('2 corporate events')}</span></div>
+            <div className="tba-hero-actions">
+              <button type="button" className="tba-pill" onClick={() => jumpToTbaSection('tba-archive')}>{t('Explore the Project Archive')} <span aria-hidden="true">↓</span></button>
+            </div>
           </div>
+        </section>
+        <div id="tba-productions-start" />
+        <div className="tba-opening-caption">
+          <header className="tba-section">
+            <p className="tba-kicker">{t("01 / TWO PRODUCTIONS")}</p>
+            <h2 id="tba-productions-title">{t("Corporate events")}</h2>
+          </header>
         </div>
-      </section>
+      </div>
       <TbaChapterNavigation />
       <TbaProductions />
       <section className="tba-section" id="tba-archive" tabIndex={-1} aria-labelledby="tba-workstreams-title">
