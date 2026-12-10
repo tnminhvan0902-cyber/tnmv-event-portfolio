@@ -73,6 +73,7 @@
   align-self:center;
   min-width:0;
   padding:clamp(22px, 3.3vw, 48px);
+  padding-inline:clamp(18px, calc(3.3vw - 9px), 39px) 10px;
 }
 .experience-work-category {
   margin:0 0 12px;
@@ -84,13 +85,9 @@
 }
 .experience-work-copy h2 {
   margin:0;
-  font:400 clamp(32px, 4vw, 55px)/1.07 'Newsreader',Georgia,serif;
+  font:400 clamp(30px, 3.9vw, 50px)/1.07 'Newsreader',Georgia,serif;
   letter-spacing:-.03em;
   text-wrap:balance;
-}
-.experience-work[data-work="tba"] .experience-work-copy { container-type:inline-size; }
-.experience-work[data-work="tba"] h2 {
-  font-size:clamp(1.25rem, 13.5cqi, clamp(32px, 4vw, 55px));
   overflow-wrap:anywhere;
 }
 .experience-work-role { margin:13px 0 0; color:var(--work-accent); font-size:14px; line-height:1.5; }
