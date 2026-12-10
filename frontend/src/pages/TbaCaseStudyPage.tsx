@@ -235,7 +235,8 @@ export function TbaCaseStudyPage() {
           <div className="tba-contribution">
             <h3>{t("My contribution")}</h3>
             <p>{highlightContractText('I clarified **documentation requirements**, communicated tactfully, coordinated information and revisions, and followed up.')}</p>
-            <img src={tbaConfirmationPhoto.src} alt={t(tbaConfirmationPhoto.alt)} width={tbaConfirmationPhoto.width} height={tbaConfirmationPhoto.height} loading="lazy" decoding="async"/>
+            <img src={tbaConfirmationPhoto.src} alt={t(tbaConfirmationPhoto.alt)} width={tbaConfirmationPhoto.width} height={tbaConfirmationPhoto.height}
+              style={{objectPosition: tbaConfirmationPhoto.squareFocus}} loading="lazy" decoding="async"/>
             <p>{highlightContractText('Formal review remained with **Procurement / Accounting**.')}</p>
           </div>
         </div>

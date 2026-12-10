@@ -7,6 +7,7 @@ export const tbaConfirmationPhoto = {
   alt: 'Two colleagues reviewing a spreadsheet together.',
   width: 1536,
   height: 2048,
+  squareFocus: 'center 35%',
 };
 
 const steps = [
@@ -14,7 +15,7 @@ const steps = [
     title: 'Prepare and submit.',
     description: 'Collect project and vendor information, complete the required paperwork and submit it for relevant review.',
     authority: 'Project Admin → Project Lead / relevant teams',
-    photo: {src: `${workflowMedia}prepare-submit.webp`, alt: 'The team working at a shared desk with laptops and paperwork.', width: 1536, height: 2048},
+    photo: {src: `${workflowMedia}prepare-submit.webp`, alt: 'The team working at a shared desk with laptops and paperwork.', width: 1536, height: 2048, squareFocus: 'center 36%'},
   },
   {
     title: 'Project Lead confirmation.',
@@ -38,7 +39,7 @@ const steps = [
     title: 'Close and follow through.',
     description: 'Follow acceptance and liquidation documents, invoices and payment-related records as applicable. Sequence and timing can differ by workstream.',
     authority: 'Project Admin coordinates · Accounting / authorized parties review',
-    photo: {src: `${workflowMedia}close-follow.webp`, alt: 'A blank dispatch form held in front of a courier.', width: 1536, height: 2048},
+    photo: {src: `${workflowMedia}close-follow.webp`, alt: 'A blank dispatch form held in front of a courier.', width: 1536, height: 2048, squareFocus: 'center 76%'},
   },
 ];
 
@@ -102,9 +103,10 @@ export function TbaDocumentWorkflow() {
               const depth = (index - step + steps.length) % steps.length;
               return (
                 <div key={photo.src} className="tba-workflow-photo" aria-hidden={depth !== 0}
-                  data-front={depth === 0} data-portrait={photo.height > photo.width}
+                  data-front={depth === 0} data-square={photo.height >= photo.width}
                   style={{'--stack-depth': depth} as CSSProperties}>
                   <img src={photo.src} alt={depth === 0 ? t(photo.alt) : ''} width={photo.width} height={photo.height}
+                    style={'squareFocus' in photo ? {objectPosition: photo.squareFocus} : undefined}
                     loading="lazy" decoding="async"/>
                 </div>
               );
