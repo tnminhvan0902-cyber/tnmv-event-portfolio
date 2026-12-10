@@ -1,20 +1,21 @@
-import { ABOUT_CONTENT } from "./aboutContent.ts";
+export const HOME_ABOUT_INTRO =
+  "I'm Trần Như Minh Vân, an Event and Leisure Service Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.";
 
 export const HOME_CAPABILITIES = [
   {
-    title: ABOUT_CONTENT.capabilities[0].title,
+    title: "Event Planning & Preparation",
     detail: "Master timelines, event rundowns and practical plans.",
   },
   {
-    title: ABOUT_CONTENT.capabilities[1].title,
+    title: "Team & On-site Coordination",
     detail: "Clear communication, rehearsal readiness and on-site support.",
   },
   {
-    title: ABOUT_CONTENT.capabilities[2].title,
+    title: "Project Administration",
     detail: "Documentation tracking and stakeholder follow-up.",
   },
   {
-    title: ABOUT_CONTENT.capabilities[3].title,
+    title: "Communication & Event Hosting",
     detail: "Public speaking, event hosting and guest interaction.",
   },
 ] as const;

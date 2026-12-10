@@ -9,8 +9,6 @@ import { useLanguage } from '../i18n/LanguageProvider.tsx';
 import { ABOUT_CONTENT as copy } from '../data/aboutContent.ts';
 import '../about.css';
 
-const approachLabels = ['Prepare', 'Coordinate', 'Support'];
-
 function highlightText(source: string) {
   return t(source).split('**').map((part, index) =>
     index % 2 ? <mark key={index}>{part}</mark> : part,
@@ -29,7 +27,7 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
             <h1 id="about-title">{t("Trần Như ")}<em>{t("Minh Vân")}</em></h1>
             <p className="editorial-role">{t("Event Planning & Project Coordination")}</p>
             <h2>{t(copy.heading)}</h2>
-            <p>{t(copy.introduction[0])}</p>
+            {copy.introduction.map(text => <p key={text}>{t(text)}</p>)}
             <AboutCvAccess preview />
           </header>
 
@@ -50,7 +48,7 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
             <ol className="about-approach-steps" role="list">
               {copy.approach.map((item, index) => (
                 <li key={item.title}>
-                  <h3>{t(approachLabels[index])}</h3>
+                  <h3>{String(index + 1).padStart(2, '0')}. {t(item.title)}</h3>
                   <p>{highlightText(item.body)}</p>
                 </li>
               ))}
@@ -145,7 +143,7 @@ export function AboutPage(_props: { onNavigate?: (page: PageId) => void }) {
         <div className="about-chapter-inner about-direction-layout">
           <header>
             <h2 id="about-direction-title">{t(copy.directionHeading)}</h2>
-            <p className="about-direction-focus">{t("Event & Wedding Planning")}<br />{t("Project Coordination · Client-facing roles")}</p>
+            <p className="about-direction-focus"><strong>{t(copy.directionFocus)}</strong><br /><em>{t(copy.directionSubtitle)}</em></p>
           </header>
           <div className="about-direction-reading" ref={directionRef} data-in-view={directionInView}>
             {copy.direction.map(text => <p key={text}>{highlightText(text)}</p>)}

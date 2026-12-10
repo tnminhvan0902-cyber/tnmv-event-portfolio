@@ -1,5 +1,5 @@
 ﻿import { ArrowUpRight } from "lucide-react";
-import { ABOUT_CONTENT } from "../data/aboutContent.ts";
+import { HOME_ABOUT_INTRO } from "../data/homeContent.ts";
 import { translateText as t } from "../i18n/translate.ts";
 import { EventShowcase } from "./EventShowcase.tsx";
 import { ContactPanel } from "./ContactPanel.tsx";
@@ -32,7 +32,7 @@ export function HomeSections() {
         </figure>
         <div className="home-about-copy">
           <h2 id="home-about-title"><RevealWords text={t("A Little About Me.")} /></h2>
-          <p data-reveal-item="up">{t(ABOUT_CONTENT.introduction[0])}</p>
+          <p data-reveal-item="up">{t(HOME_ABOUT_INTRO)}</p>
           <a className="home-link" href="#/about" data-reveal-item="up">
             {t("A little more about me")}
             <ArrowUpRight size={19} aria-hidden="true" />

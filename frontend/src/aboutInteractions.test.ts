@@ -4,7 +4,7 @@ import { ABOUT_CONTENT } from './data/aboutContent.ts';
 
 test('About preserves the approved approach, education, tools, certifications and languages', () => {
   assert.deepEqual(ABOUT_CONTENT.approach.map(item => item.title), [
-    'Thoughtful Preparation', 'Coordinated Execution', 'People-Centered Experience',
+    'Understand', 'Plan & Align', 'Deliver',
   ]);
   assert.deepEqual(ABOUT_CONTENT.education, {
     university: 'University of Economics Ho Chi Minh City (UEH)',
@@ -23,22 +23,15 @@ test('About preserves the approved approach, education, tools, certifications an
 test('About groups the approved capabilities under the four editorial themes', () => {
   assert.deepEqual(ABOUT_CONTENT.capabilities.map(group => group.title), [
     'Event Planning & Preparation',
-    'Team & On-site Coordination',
-    'Project Administration',
-    'Communication & Event Hosting',
+    'Project & Team Coordination',
+    'On-site Execution & Problem-solving',
+    'Communication & Presentation',
   ]);
 
-  const descriptions = ABOUT_CONTENT.capabilities.map(group => group.items.join(' | ').toLowerCase());
-  const expectedByTheme = [
-    ['Master Timelines', 'Event Rundowns', 'Checklists', 'Budget Estimation', 'Concept Development'],
-    ['Task Delegation', 'Cross-functional Communication', 'Team & Rehearsal Coordination', 'Vendor Coordination',
-      'On-site Operations', 'Team Leadership', 'Execution Support', 'Operational Problem-solving'],
-    ['Documentation Tracking', 'Administrative Coordination', 'Stakeholder Follow-up', 'Approval Processes'],
-    ['Public Speaking', 'Presentations', 'Event Hosting / MC', 'Guest and Audience Interaction'],
-  ];
-  expectedByTheme.forEach((expected, index) => {
-    for (const skill of expected) {
-      assert.ok(descriptions[index].includes(skill.toLowerCase()), `Missing About capability: ${skill}`);
-    }
-  });
+  assert.deepEqual(ABOUT_CONTENT.capabilities.map(group => group.items), [
+    ['Event Timelines & Rundowns', 'Concept Development', 'Budget Estimation & Resource Planning', 'Event Checklists & Preparation'],
+    ['Task Delegation & Progress Tracking', 'Cross-functional Communication', 'Vendor Coordination', 'Team Leadership', 'Project Documentation & Follow-up'],
+    ['Rehearsal & Show Flow Coordination', 'On-site Operations', 'Operational Problem-solving', 'Guest & Participant Support'],
+    ['Public Speaking & Presentations', 'Event Hosting / MC', 'Team Briefing & Communication', 'Guest & Audience Interaction'],
+  ]);
 });
