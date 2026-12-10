@@ -7,8 +7,6 @@ export const tbaConfirmationPhoto = {
   alt: 'Two colleagues reviewing a spreadsheet together.',
 };
 
-const workflowPhotoPositions = ['52% center', '85% center', '46% center', '42% center', '44% center'];
-
 const steps = [
   {
     title: 'Prepare and submit.',
@@ -103,7 +101,7 @@ export function TbaDocumentWorkflow() {
               return (
                 <img key={photo.src} className="tba-workflow-photo" src={photo.src} alt={depth === 0 ? t(photo.alt) : ''}
                   aria-hidden={depth !== 0} data-front={depth === 0} loading="lazy" decoding="async"
-                  style={{'--stack-depth': depth, objectPosition: workflowPhotoPositions[index]} as CSSProperties}/>
+                  style={{'--stack-depth': depth} as CSSProperties}/>
               );
             })}
           </div>
