@@ -5,6 +5,8 @@ const workflowMedia = '/media/tba2026/workflow/';
 export const tbaConfirmationPhoto = {
   src: `${workflowMedia}confirmation.webp`,
   alt: 'Two colleagues reviewing a spreadsheet together.',
+  width: 1536,
+  height: 2048,
 };
 
 const steps = [

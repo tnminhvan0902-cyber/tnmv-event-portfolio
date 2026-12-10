@@ -332,8 +332,7 @@
   aspect-ratio: 1;
   object-fit: contain;
   margin: 16px auto;
-  border: clamp(6px, .8vw, 12px) solid #f9f5ed;
-  border-radius: 9px;
+  border-radius: 6px;
   box-shadow: 0 12px 24px #30282025;
 }
 
