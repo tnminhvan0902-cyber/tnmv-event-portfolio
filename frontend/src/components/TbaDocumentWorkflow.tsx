@@ -100,7 +100,7 @@ export function TbaDocumentWorkflow() {
               const depth = (index - step + steps.length) % steps.length;
               return (
                 <img key={photo.src} className="tba-workflow-photo" src={photo.src} alt={depth === 0 ? t(photo.alt) : ''}
-                  aria-hidden={depth !== 0} data-front={depth === 0} width={1120} height={630} loading="lazy" decoding="async"
+                  aria-hidden={depth !== 0} data-front={depth === 0} loading="lazy" decoding="async"
                   style={{'--stack-depth': depth} as CSSProperties}/>
               );
             })}
