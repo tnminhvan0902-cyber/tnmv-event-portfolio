@@ -1,5 +1,6 @@
 import { translateText as t, translateFormat as tf } from "../i18n/translate.ts";
 import {useEffect, useRef, useState} from 'react';
+import {useInView} from 'motion/react';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import {TbaDocumentWorkflow, tbaConfirmationPhoto} from '../components/TbaDocumentWorkflow.tsx';
 import {TbaHeroBackground} from '../components/TbaHeroBackground.tsx';
@@ -180,6 +181,9 @@ function highlightContractText(source: string) {
 }
 
 export function TbaCaseStudyPage() {
+  const contractFormats = useRef<HTMLDivElement>(null);
+  const formatsInView = useInView(contractFormats, {once: true, amount: .25});
+
   return (
     <article className="tba-case" aria-labelledby="tba-title">
       <section className="tba-hero" id="top" tabIndex={-1}>
@@ -207,7 +211,7 @@ export function TbaCaseStudyPage() {
       </section>
       <TbaDocumentWorkflow />
       <section className="tba-section tba-expectations">
-        <div className="tba-templates">
+        <div ref={contractFormats} className="tba-templates" data-in-view={formatsInView}>
           <header>
             <p className="tba-kicker">{t("04 / WHEN EXPECTATIONS DIFFER")}</p>
             <h2>{highlightContractText('When **contract formats differ.**')}</h2>

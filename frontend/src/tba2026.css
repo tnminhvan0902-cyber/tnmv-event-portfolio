@@ -303,6 +303,14 @@
   line-height: 1.1;
 }
 .tba-templates mark { color: inherit; background: #eac7a386; border-radius: 3px; box-decoration-break: clone; }
+@media (prefers-reduced-motion: no-preference) {
+  .tba-templates mark {
+    background: linear-gradient(#eac7a3, #eac7a3) left center / 0% 100% no-repeat;
+    transition: background-size 460ms ease-out;
+  }
+  .tba-templates[data-in-view="true"] mark { background-size: 100% 100%; }
+  .tba-templates p mark { transition-delay: 120ms; }
+}
 .tba-template-pair {
   display: flex;
   flex-wrap: wrap;
@@ -521,6 +529,9 @@
 .tba-case.tba-case .tba-production-copy p:not(.tba-kicker) { color:#62584e; }
 .tba-case.tba-case .tba-archive[data-open='true'] .tba-archive__trigger { color:#684d2d; }
 .about-page .about-ending a:hover { color:#302820; }
+
+/* Keep the fixed chapter controls above the shared footer. */
+main[data-page="experience/tba"] { z-index: 2; }
 
 .tba-chapter-nav {
   --chapter-text: #625346;
