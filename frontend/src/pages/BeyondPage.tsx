@@ -14,7 +14,7 @@ const chapters = [
 
 const cover: MoreImage = {id: 'BOATS-01', caption: 'Original BOATS The Musical proposal cover'};
 const volunteerGallery = {
-  label: 'Tiếp Sức Mùa Thi 2025 photographs',
+  label: '2025 Exam Support Campaign photographs',
   images: [
     {id: 'TSMT-02', caption: 'The volunteer team cheers to encourage candidates.'},
     {id: 'TSMT-03', caption: 'Volunteers assist candidates in heavy rain.'},
@@ -32,7 +32,7 @@ const pathfinderGallery = {
 
 const projectDirectory = [
   {id: 'beyond-boats', title: 'BOATS The Musical', role: 'Academic Event Project · Team Leader', year: '2026', image: cover, thumbnail: 'boats'},
-  {id: 'beyond-tsmt', title: 'Tiếp Sức Mùa Thi 2025', role: 'Volunteer Deputy Site Leader', image: volunteerGallery.images[0], thumbnail: 'tsmt'},
+  {id: 'beyond-tsmt', title: '2025 Exam Support Campaign', role: 'Volunteer Deputy Site Leader', image: volunteerGallery.images[0], thumbnail: 'tsmt'},
   {id: 'beyond-xdv', title: 'The Pathfinder', role: 'Event Receptionist', year: '2024', image: pathfinderGallery.images[0], thumbnail: 'pathfinder'},
 ];
 
@@ -188,7 +188,7 @@ export function MoreExperiences() {
       <section className="more-story more-volunteer" id="beyond-tsmt" tabIndex={-1} aria-labelledby="tsmt-title">
         <header className="more-story-heading">
           <p className="more-kicker">{t("02 / Volunteer Experience")}</p>
-          <h2 lang="vi" id="tsmt-title">{t("Tiếp Sức Mùa Thi 2025")}</h2>
+          <h2 id="tsmt-title">{t("2025 Exam Support Campaign")}</h2>
           <p className="more-meta"><strong>{t("Volunteer Deputy Site Leader")}</strong>{t(" · June 2025 · Examination support campaign")}</p>
         </header>
         <div className="more-feature more-field-feature">

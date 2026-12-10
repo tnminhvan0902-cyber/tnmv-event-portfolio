@@ -36,7 +36,11 @@ test('switching language preserves route identity, official assets and professio
     setTranslationLanguage('en');
     assert.equal(translateKey('Main Experience'), 'Main Experience');
   }
-  assert.match(translateText('Academic proposal · Not a live production', 'vi'), /Đề xuất học thuật/);
+  assert.match(translateText('Academic proposal · Not a live production', 'vi'), /Proposal học thuật/);
+  assert.equal(translateText('2025 Exam Support Campaign', 'en'), '2025 Exam Support Campaign');
+  assert.equal(translateText('2025 Exam Support Campaign', 'vi'), 'Tiếp Sức Mùa Thi 2025');
+  assert.equal(translateText('Big Idea', 'vi'), 'Big Idea');
+  assert.equal(translateText('Merchandise', 'vi'), 'Merchandise');
   assert.match(translateText('22 workstreams', 'vi'), /22 hạng mục/);
   assert.match(translateText('Originally planned gift allocation', 'vi'), /dự kiến/);
   assert.match(translateText("Guest selection and invitations were handled by the club's Executive Board. My responsibilities focused on Event Department preparation, coordination and show-day staff operations.", 'vi'), /Ban Chủ nhiệm/);

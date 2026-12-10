@@ -7,7 +7,7 @@ export default {
   "Production planning": "Lập kế hoạch sản xuất",
   "Jump to a project": "Đi đến dự án",
   "TBA": "TBA",
-  "Browse the proposal": "Xem proposal theo chủ đề",
+  "Browse the proposal": "Xem Proposal theo chủ đề",
   "I led an eight-member team. Our proposal covered creative direction, audience experience, operations, market research and financial feasibility.": "Tôi dẫn dắt nhóm 8 thành viên. Proposal của nhóm gồm định hướng sáng tạo, trải nghiệm khán giả, vận hành, nghiên cứu thị trường và tính khả thi tài chính.",
   "When the queue grew": "Khi hàng chờ dài hơn",
   "I requested extra staff from the activation lead and arranged portable chargers so the team could keep processing redemptions.": "Tôi đề nghị activation lead bổ sung nhân sự và sắp xếp pin dự phòng để nhóm tiếp tục xử lý đổi quà.",
