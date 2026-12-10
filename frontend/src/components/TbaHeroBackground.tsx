@@ -4,7 +4,7 @@ import {Pause, Play} from 'lucide-react';
 import {translateText as t} from '../i18n/translate.ts';
 
 const reducedMotionQuery = '(prefers-reduced-motion: reduce)';
-// Silent wide shots from the supplied reel: https://www.facebook.com/reel/1622318215487632
+// Silent stage and audience highlights from the supplied reel: https://www.facebook.com/reel/1622318215487632
 const heroClip = '/media/tba2026/hero-stage.mp4';
 
 export function TbaHeroBackground() {
