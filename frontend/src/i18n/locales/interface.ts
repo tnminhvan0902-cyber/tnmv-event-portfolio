@@ -2,7 +2,7 @@
 export default {
   "English CV": "CV tiếng Anh",
   "English CV preview": "Ảnh xem trước CV tiếng Anh",
-  "I study Event & Leisure Management at UEH. My experience includes planning live events, coordinating project paperwork and running operations on site.": "Tôi học Quản trị sự kiện và dịch vụ giải trí tại UEH. Tôi từng lên kế hoạch chương trình, điều phối hồ sơ dự án và vận hành tại hiện trường.",
+  "I study Event and Leisure Service Management at UEH. My experience includes planning live events, coordinating project paperwork and running operations on site.": "Tôi học Quản trị sự kiện và dịch vụ giải trí tại UEH. Tôi từng lên kế hoạch chương trình, điều phối hồ sơ dự án và vận hành tại hiện trường.",
   "Project examples": "Ví dụ từ dự án",
   "Production planning": "Lập kế hoạch sản xuất",
   "Jump to a project": "Đi đến dự án",

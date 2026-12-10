@@ -27,7 +27,7 @@ export default {
   "Explore Experience": "Khám phá kinh nghiệm",
   "Selected experience": "Kinh nghiệm tiêu biểu",
   "Explore TBA Communication, UEH Guitar Club or CHOO Communications.": "Khám phá TBA Communication, UEH Guitar Club hoặc CHOO Communications.",
-  "Third-year Event & Leisure Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.": "Sinh viên năm ba ngành Quản trị sự kiện và dịch vụ giải trí tại UEH. Sẵn sàng cho cơ hội thực tập về lập kế hoạch sự kiện, điều phối dự án và vận hành sự kiện.",
+  "Third-year Event and Leisure Service Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.": "Sinh viên năm ba ngành Quản trị sự kiện và dịch vụ giải trí tại UEH. Sẵn sàng cho cơ hội thực tập về lập kế hoạch sự kiện, điều phối dự án và vận hành sự kiện.",
   "Designed for Event Planning & Project Coordination Internships · Phase 1 Foundation": "Dành cho cơ hội thực tập Lập kế hoạch sự kiện & Điều phối dự án · Nền tảng giai đoạn 1",
   "Explore the Community Archive": "Khám phá kho ảnh cộng đồng",
   "Ký community photographs": "Ảnh hoạt động cộng đồng Ký",

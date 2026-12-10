@@ -8,7 +8,7 @@ test('About preserves the approved approach, education, tools, certifications an
   ]);
   assert.deepEqual(ABOUT_CONTENT.education, {
     university: 'University of Economics Ho Chi Minh City (UEH)',
-    major: 'Event & Leisure Management',
+    major: 'Event and Leisure Service Management',
     graduation: '2028',
     gpa: '3.40 / 4.00',
   });

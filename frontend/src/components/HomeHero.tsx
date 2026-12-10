@@ -192,7 +192,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             </h1>
             <p className="home-intro-line">
               {t(
-                "UEH Event & Leisure Management student with hands-on experience in event planning, project administration, and on-site coordination.",
+                "UEH Event and Leisure Service Management student with hands-on experience in event planning, project administration, and on-site coordination.",
               )}
             </p>
             <div className="home-intro-actions">

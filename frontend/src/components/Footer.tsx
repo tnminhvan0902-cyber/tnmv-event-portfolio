@@ -24,7 +24,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <span className="mt-1 block text-xs tracking-wider text-[#B69B78] uppercase">
               {t(CANDIDATE_PROFILE.roleTitle)}
             </span>
-            <p className="mt-2 text-xs text-[#8E8A82] max-w-md leading-relaxed">{t("Third-year Event & Leisure Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.")}</p>
+            <p className="mt-2 text-xs text-[#8E8A82] max-w-md leading-relaxed">{t("Third-year Event and Leisure Service Management student at UEH. Open for internship opportunities in Event Planning, Project Coordination, and Event Operations.")}</p>
           </div>
 
           <div className="flex flex-wrap gap-6 text-xs uppercase tracking-widest text-[#F5F1EA]/80">

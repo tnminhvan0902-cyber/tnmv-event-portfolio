@@ -9,7 +9,7 @@ export const CANDIDATE_PROFILE: CandidateProfile = {
   name: 'Trần Như Minh Vân',
   roleTitle: 'Event Planning & Project Coordination',
   university: 'University of Economics Ho Chi Minh City (UEH)',
-  major: 'Event & Leisure Management',
+  major: 'Event and Leisure Service Management',
   standing: 'Third-year Student',
   expectedGraduation: '2028',
   gpa: '3.40 / 4.00',

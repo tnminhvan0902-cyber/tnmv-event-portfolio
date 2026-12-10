@@ -2,7 +2,7 @@
 export const ABOUT_CONTENT={
  heading:'A Little About Me.',
  introduction:[
-  "I'm Trần Như Minh Vân, an Event & Leisure Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.",
+  "I'm Trần Như Minh Vân, an Event and Leisure Service Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.",
  ],
  approachHeading:'How I Approach an Event',
  approach:[
@@ -11,7 +11,7 @@ export const ABOUT_CONTENT={
   {title:'People-Centered Experience',body:'Check **what performers, clients and guests need** as the event unfolds.'},
  ],
  foundationHeading:'My Professional Foundation',
- education:{university:'University of Economics Ho Chi Minh City (UEH)',major:'Event & Leisure Management',graduation:'2028',gpa:'3.40 / 4.00'},
+ education:{university:'University of Economics Ho Chi Minh City (UEH)',major:'Event and Leisure Service Management',graduation:'2028',gpa:'3.40 / 4.00'},
  capabilities:[
   {title:'Event Planning & Preparation',items:['Master Timelines & Event Rundowns','Checklists & Budget Estimation','Concept Development']},
   {title:'Team & On-site Coordination',items:['Task Delegation','Cross-functional Communication','Team & Rehearsal Coordination','Vendor Coordination','On-site Operations & Coordination','Team Leadership','Execution Support','Operational Problem-solving']},
