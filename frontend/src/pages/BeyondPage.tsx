@@ -147,7 +147,7 @@ export function MoreExperiences() {
   return (
     <article className="portfolio-editorial more-journal more-journal-refresh">
       <div className="more-opening">
-        <ExperienceCollectionHeader current="more" title="More Experiences"/>
+        <ExperienceCollectionHeader current="more" title="Other Projects"/>
         <MoreProjectDirectory />
       </div>
 

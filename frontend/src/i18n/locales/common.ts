@@ -5,7 +5,7 @@ export default {
   "About": "Giới thiệu",
   "Contact": "Liên hệ",
   "Main Experience": "Kinh nghiệm chính",
-  "More Experiences": "Kinh nghiệm khác",
+  "Other Projects": "Dự án khác",
   "Main Navigation": "Điều hướng chính",
   "Mobile navigation": "Điều hướng trên thiết bị di động",
   "Open menu": "Mở menu",

@@ -77,7 +77,7 @@ export default {
   "Personally developed the WBS, defined the website structure and briefed the assigned team member, and helped the team finalize the proposed stage concept.": "Trực tiếp xây dựng WBS, xác định cấu trúc website và giao brief cho thành viên được phân công, đồng thời hỗ trợ nhóm hoàn thiện ý tưởng sân khấu đề xuất.",
   "Experience chapters": "Các chương kinh nghiệm",
   "Chapters ·": "Các chương ·",
-  "More Experiences / 2024–2026": "Kinh nghiệm khác / 2024–2026",
+  "Other Projects / 2024–2026": "Dự án khác / 2024–2026",
   "Beyond the": "Ngoài",
   "Main Stage.": "sân khấu chính.",
   "The experiences that shaped how I plan, coordinate, and work with people.": "Những trải nghiệm định hình cách tôi lập kế hoạch, điều phối và làm việc với mọi người.",

@@ -34,7 +34,7 @@ function MainExperience() {
     <section className="experience-proof-strip" aria-label={t('Experience at a glance')}>
       <dl>{HOME_PROOF_POINTS.map(point => <div key={point.label}><dt>{t(point.label)}</dt><dd><a href={point.href}>{point.value}</a></dd><dd>{t(point.context)}</dd></div>)}</dl>
     </section>
-    <a className="experience-next-collection" href="#/experience/more"><span><small>{t('Next collection')}</small><strong>{t('More Experiences')}</strong></span><span className="experience-next-arrow" aria-hidden="true"><ArrowUpRight size={30}/></span></a>
+    <a className="experience-next-collection" href="#/experience/more"><span><small>{t('Next collection')}</small><strong>{t('Other Projects')}</strong></span><span className="experience-next-arrow" aria-hidden="true"><ArrowUpRight size={30}/></span></a>
   </div></div>;
 }
 
