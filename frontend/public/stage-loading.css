@@ -102,6 +102,35 @@
   transform:translateY(-90%);
   opacity:0
 }
+#stage-loader[data-poster-opening="true"] { overflow:clip; }
+#stage-loader[data-poster-opening="true"]::after {
+  content:'';
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 24% 31% at 50% 50%, #ffe1a766, #af6a2c22 64%, transparent 100%),
+    radial-gradient(ellipse 48% 65% at 50% 50%, transparent 42%, #080505bd 100%);
+  animation:posterSpotlight 1500ms ease both
+}
+@keyframes posterSpotlight {
+  0% { opacity:1; transform:translateX(-32%) scaleX(1.75); }
+  42% { opacity:1; transform:translateX(22%) scaleX(1.45); }
+  70% { opacity:.9; transform:translateX(0) scaleX(1); }
+  100% { opacity:0; transform:translateX(0) scaleX(1); }
+}
+#stage-loader[data-poster-opening="true"] ~ #root .home-story-intro h1 {
+  filter:none;
+  scale:none;
+  animation:posterIntroReveal 950ms 420ms ease both
+}
+#stage-loader[data-poster-opening="true"] ~ #root :is(.home-story-intro > :not(h1), .home-story-bottom, .theatre-header) {
+  animation:posterIntroReveal 650ms 790ms ease both
+}
+@keyframes posterIntroReveal {
+  from { opacity:0; }
+  to { opacity:1; }
+}
 .stage-opening-skip {
   display:block;
   position:absolute;

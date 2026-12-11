@@ -22,6 +22,7 @@ export function LoadingGate({ home }: { home: boolean }) {
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
     const compact = matchMedia(COMPACT_HERO_QUERY);
     let displayed = 0, frame = 0, hold = 0, openingTimer = 0, deadline = 0;
+    let lastPercent = -1, finished = false, posterOpening = false;
     let last = performance.now();
     const counter = overlay.querySelector<HTMLElement>('[data-stage-percent]')!;
     const label = overlay.querySelector<HTMLElement>('[data-stage-label]')!;
@@ -30,6 +31,7 @@ export function LoadingGate({ home }: { home: boolean }) {
     const retryButton = overlay.querySelector<HTMLButtonElement>('[data-stage-retry]')!;
     const skipButton = overlay.querySelector<HTMLButtonElement>('[data-stage-skip]')!;
     const finish = () => {
+      finished = true;
       clearTimeout(deadline); clearTimeout(hold); clearTimeout(openingTimer); cancelAnimationFrame(frame);
       if(readiness.read().phase==='opening' && !reduced.matches && living.revealAt<0) living.revealAt=performance.now();
       // Static continuation completes the presentation without inventing GPU milestones.
@@ -38,6 +40,7 @@ export function LoadingGate({ home }: { home: boolean }) {
       finishOpening();
       if (root) root.inert = false;
       overlay.hidden = true;
+      delete overlay.dataset.posterOpening;
       delete document.documentElement.dataset.stageLoading;
       delete document.documentElement.dataset.openingBeat;
     };
@@ -46,6 +49,19 @@ export function LoadingGate({ home }: { home: boolean }) {
       overlay.dataset.reduced = 'true';
       window.dispatchEvent(new Event('stage-effects-reduced'));
       finish();
+    };
+    const openWithPoster = () => {
+      if (finished || posterOpening) return;
+      clearTimeout(deadline); clearTimeout(hold); clearTimeout(openingTimer); cancelAnimationFrame(frame);
+      if (reduced.matches || compact.matches || document.hidden) { fallback(); return; }
+
+      posterOpening = true;
+      document.documentElement.dataset.stageBypassed = 'true';
+      window.dispatchEvent(new Event('stage-effects-reduced'));
+      overlay.dataset.posterOpening = 'true';
+      overlay.dataset.phase = 'opening';
+      performance.mark('stage:poster-opening');
+      openingTimer = window.setTimeout(finish, 1550);
     };
     const skip = () => {
       const {phase} = readiness.read();
@@ -83,16 +99,21 @@ export function LoadingGate({ home }: { home: boolean }) {
     continueButton.addEventListener('click', fallback);
     skipButton.addEventListener('click', skip);
     const update = () => {
-      const { phase } = readiness.read();
+      if (finished || posterOpening) return;
+      const { phase, reached } = readiness.read();
       if (overlay.dataset.phase !== phase) performance.mark(`stage:${phase}`);
       overlay.dataset.phase = phase;
       overlay.setAttribute('aria-label', translateText('Stage loading'));
       error.hidden = phase !== 'error';
-      label.textContent = translateText(phase === 'ready' ? 'Stage ready' : 'PREPARING THE STAGE');
+      label.textContent = translateText(phase === 'ready' ? 'Stage ready' :
+        reached.includes('fonts') ? 'Preparing curtains and lighting' : 'PREPARING THE STAGE');
       for (const [selector, source] of [['[data-stage-failure]', 'The stage could not finish loading.'], ['[data-stage-retry]', 'Retry loading'], ['[data-stage-continue]', 'Continue with reduced effects']]) {
         overlay.querySelector(selector)!.textContent = translateText(source);
       }
-      if (phase === 'error') { cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); }
+      if (phase === 'error') {
+        cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); clearTimeout(deadline);
+        deadline = window.setTimeout(openWithPoster, 0);
+      }
     };
     const tick = (now: number) => {
       const state = readiness.read();
@@ -100,10 +121,13 @@ export function LoadingGate({ home }: { home: boolean }) {
       const delta = now - last; last = now;
       const target = milestoneProgress(state);
       displayed = interpolateProgress(displayed, target, delta);
-      const percent = target === 100 && displayed > 99.7 ? 100 : Math.min(99, Math.floor(displayed));
-      counter.textContent = percent + '%';
-      counter.setAttribute('aria-valuenow',String(percent));
-      overlay.dataset.progress = String(percent);
+      const percent = target === 100 || target - displayed < 2 ? target : Math.round(displayed);
+      if (percent !== lastPercent) {
+        lastPercent = percent;
+        counter.textContent = percent + '%';
+        counter.setAttribute('aria-valuenow', String(percent));
+        overlay.dataset.progress = String(percent);
+      }
       if (percent === 100 && !hold) {
         hold = window.setTimeout(() => {
           if (readiness.read().phase !== 'ready') return;
@@ -118,11 +142,14 @@ export function LoadingGate({ home }: { home: boolean }) {
       frame = requestAnimationFrame(tick);
     };
     const unsubscribe = readiness.subscribe(update);
-    deadline = window.setTimeout(fallback, 6500);
+    deadline = window.setTimeout(() => {
+      if (readiness.read().phase !== 'ready') openWithPoster();
+    }, 5000);
     readiness.mark('app');
     Promise.all([document.fonts.load('16px "Be Vietnam Pro"'), document.fonts.load('32px Newsreader')]).then(fonts => {
+      if (finished) return;
       if (fonts.every(family => family.length > 0)) readiness.mark('fonts'); else readiness.fail();
-    }).catch(() => readiness.fail());
+    }).catch(() => { if (!finished) readiness.fail(); });
     update(); frame = requestAnimationFrame(tick);
     return () => {
       unsubscribe(); cancelAnimationFrame(frame); clearTimeout(hold); clearTimeout(openingTimer); clearTimeout(deadline);
@@ -131,6 +158,7 @@ export function LoadingGate({ home }: { home: boolean }) {
       if (readiness.read().phase !== 'complete') { readiness.phase('error'); readiness.phase('complete'); finishOpening(); }
       if(root)root.inert=false;
       overlay.hidden = true; delete document.documentElement.dataset.stageLoading;
+      delete overlay.dataset.posterOpening;
       delete document.documentElement.dataset.openingBeat;
     };
   }, [home]);

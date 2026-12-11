@@ -8,7 +8,7 @@ export function milestoneProgress(state: Readiness) {
 }
 export function interpolateProgress(displayed: number, target: number, elapsedMs: number) {
   // The first rAF timestamp can precede effect initialization in the same frame.
-  const delta = Math.max(0, Math.min(elapsedMs, 80));
+  const delta = Math.max(0, Math.min(elapsedMs, 250));
   const verifiedTarget = Math.max(0, Math.min(target, 100));
   return Math.max(0, Math.min(100, displayed + (verifiedTarget - displayed) * (1 - Math.exp(-delta / 120))));
 }

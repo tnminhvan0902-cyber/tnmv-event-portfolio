@@ -169,6 +169,7 @@ export default {
   "Signal Seeker · UEH Academic Talkshow": "Signal Seeker · Talkshow học thuật UEH",
   "UEHG Band 2025 · Event Hosting": "UEHG Band 2025 · Dẫn chương trình",
   "PREPARING THE STAGE": "CHUẨN BỊ SÂN KHẤU",
+  "Preparing curtains and lighting": "Đang chuẩn bị rèm và ánh sáng",
   "Stage ready": "Sân khấu đã sẵn sàng",
   "The stage could not finish loading.": "Chưa thể hoàn tất tải sân khấu.",
   "Continue with reduced effects": "Tiếp tục với hiệu ứng giản lược",

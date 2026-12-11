@@ -19,7 +19,7 @@ interface StageSceneProps {
   cue?:string;
 }
 
-function StudioEnvironment({ onReady }: { onReady: (texture: THREE.Texture) => void }) {
+function StudioEnvironment({ onReady, lowPower }: { onReady: (texture: THREE.Texture) => void; lowPower: boolean }) {
   const { gl, scene, invalidate } = useThree();
   useEffect(() => {
     let current: THREE.WebGLRenderTarget | null = null;
@@ -39,7 +39,7 @@ function StudioEnvironment({ onReady }: { onReady: (texture: THREE.Texture) => v
     card(0.7, 5, [-6, 3, 4], [1.4, 0.78, 0.3]);
     card(0.6, 4, [7, 4, -2], [1.2, 0.7, 0.28]);
     card(5, 0.4, [0, 0.5, 7], [1.2, 0.83, 0.46]);
-    const environment = generator.fromScene(room, 0.05);
+    const environment = generator.fromScene(room, 0.05, 0.1, 100, { size: lowPower ? 64 : 256 });
     current?.dispose();
     current = environment;
     scene.environment = environment.texture;
@@ -62,7 +62,7 @@ function StudioEnvironment({ onReady }: { onReady: (texture: THREE.Texture) => v
       scene.environment = null;
       current?.dispose();
     };
-  }, [gl, scene, invalidate, onReady]);
+  }, [gl, scene, invalidate, onReady, lowPower]);
   return null;
 }
 
@@ -85,7 +85,7 @@ export function StageScene({ isSoftwareGl = false,cue="home" }: StageSceneProps)
   return <>
     <color attach="background" args={[THEATRE.black]} />
     <fog attach="fog" args={[THEATRE.black, 29, 66]} />
-    <StudioEnvironment onReady={setEnvironment} />
+    <StudioEnvironment onReady={setEnvironment} lowPower={isSoftwareGl} />
     <CameraController />
     <StageRenderer animateAtmosphere={!isSoftwareGl} />
     <RouteCueController cue={cue} />
