@@ -1,4 +1,11 @@
 export default {
+  "Teams & event brands": "Đội ngũ và thương hiệu sự kiện",
+  "Event agency": "Agency sự kiện",
+  "Campaign via CHOO": "Chiến dịch qua CHOO",
+  "Event via TBA": "Sự kiện qua TBA",
+  "University club": "Câu lạc bộ sinh viên",
+  "Play logo ribbon": "Tiếp tục dải logo",
+  "Pause logo ribbon": "Tạm dừng dải logo",
   "Scroll for more": "Cuộn để xem thêm",
   "Portrait of Trần Như Minh Vân with Event Planner lettering.": "Chân dung Trần Như Minh Vân với chữ Event Planner.",
   "Meet Minh Vân": "Gặp gỡ Minh Vân",

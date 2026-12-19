@@ -5,15 +5,17 @@ import {translateText as t} from '../i18n/translate.ts';
 
 const reducedMotionQuery = '(prefers-reduced-motion: reduce)';
 const compactVideoQuery = '(max-width: 760px)';
-// Silent stage and audience highlights from the supplied reel: https://www.facebook.com/reel/1622318215487632
-const heroClip = '/media/tba2026/hero-stage.mp4';
-const compactHeroClip = '/media/tba2026/hero-stage-mobile.mp4';
 
-export function TbaHeroBackground() {
+export function CaseHeroVideo({src, mobileSrc, className, toggleClassName}: {
+  src: string;
+  mobileSrc: string;
+  className: string;
+  toggleClassName: string;
+}) {
   const backdrop = useRef<HTMLDivElement>(null);
   const video = useRef<HTMLVideoElement>(null);
   const visible = useInView(backdrop, {amount: .15});
-  const [source] = useState(() => matchMedia(compactVideoQuery).matches ? compactHeroClip : heroClip);
+  const [compact] = useState(() => matchMedia(compactVideoQuery).matches);
   const [reducedMotion, setReducedMotion] = useState(() => matchMedia(reducedMotionQuery).matches);
   const [paused, setPaused] = useState(false);
   const [ready, setReady] = useState(false);
@@ -51,14 +53,14 @@ export function TbaHeroBackground() {
   const showVideo = ready && !reducedMotion;
   return (
     <>
-      <div ref={backdrop} className="tba-hero-image" aria-hidden="true" data-video-ready={showVideo}>
+      <div ref={backdrop} className={className} aria-hidden="true" data-video-ready={showVideo}>
         {!reducedMotion && (
           <video ref={video} muted loop playsInline preload="auto" tabIndex={-1}
-            src={source} onPlaying={() => setReady(true)} onError={() => setReady(false)}/>
+            src={compact ? mobileSrc : src} onPlaying={() => setReady(true)} onError={() => setReady(false)}/>
         )}
       </div>
       {showVideo && (
-        <button className="tba-hero-video-toggle" type="button" onClick={() => setPaused(value => !value)}
+        <button className={toggleClassName} type="button" onClick={() => setPaused(value => !value)}
           aria-label={t(paused ? 'Play background video' : 'Pause background video')}>
           {paused ? <Play size={17} aria-hidden="true"/> : <Pause size={17} aria-hidden="true"/>}
         </button>

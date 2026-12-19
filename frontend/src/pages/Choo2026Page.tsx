@@ -11,6 +11,7 @@ import {CaseQuickLinks} from '../components/CaseQuickLinks.tsx';
 import {ChooBrand} from '../components/ChooBrand.tsx';
 import {ChooPhotoArchive} from '../components/ChooPhotoArchive.tsx';
 import {ChooCreditRecognition} from '../components/ChooCreditRecognition.tsx';
+import {CaseHeroVideo} from '../components/CaseHeroVideo.tsx';
 
 function goToChapter(id: string) {
   const target = document.getElementById(id);
@@ -69,6 +70,9 @@ export function Choo2026Page() {
     <ChapterNavigation active={active}/>
     <section id="choo-opening" tabIndex={-1} className="choo-opening" data-has-photo={!!hero} aria-labelledby="choo-title">
       {hero && <img className="choo-hero-image" src={hero.publicPath} alt={t("")} width={hero.resolution.width} height={hero.resolution.height} fetchPriority="high" loading="eager" decoding="async" style={{'--choo-focal': hero.focalPoint.desktop, '--choo-focal-mobile': hero.focalPoint.mobile} as React.CSSProperties}/>}
+      {/* Muted 0:07–0:37 excerpt from CHOO_AFTERMOVIE. */}
+      <CaseHeroVideo className="choo-hero-film" toggleClassName="choo-hero-video-toggle"
+        src="/media/choo2026/campaign/hero-aftermovie.mp4" mobileSrc="/media/choo2026/campaign/hero-aftermovie-mobile.mp4"/>
       <div className="choo-shell"><a className="choo-link" href={pageIdToHash('experience/main')}>{t("Back to Experience")}</a>
         <div className="choo-hero-grid">
           <header className="choo-hero-copy">

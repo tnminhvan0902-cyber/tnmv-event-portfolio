@@ -33,7 +33,7 @@ const steps = [
     title: 'Sign and record.',
     description: 'Coordinate contract signing and required hard-copy tracking after authorized review.',
     authority: 'Authorized signatories · Project Admin coordinates records',
-    photo: {src: `${workflowMedia}sign-record.webp`, alt: 'Close-up illustration of a document being signed.', width: 736, height: 414},
+    photo: {src: `${workflowMedia}sign-record.webp`, alt: 'Close-up illustration of a document being signed.', width: 678, height: 452, squareFocus: 'right center'},
   },
   {
     title: 'Close and follow through.',
