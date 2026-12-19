@@ -3,7 +3,7 @@ import {useEffect, useRef, useState} from 'react';
 import {useInView} from 'motion/react';
 import {TbaProjectArchive} from '../components/TbaProjectArchive.tsx';
 import {TbaDocumentWorkflow, tbaConfirmationPhoto} from '../components/TbaDocumentWorkflow.tsx';
-import {TbaHeroBackground} from '../components/TbaHeroBackground.tsx';
+import {CaseHeroVideo} from '../components/CaseHeroVideo.tsx';
 import {CardBody, CardContainer, CardItem} from '../components/ui/3d-card.tsx';
 import '../tba2026.css';
 import {ExperienceCaseFooter} from '../components/ExperienceCaseNavigation.tsx';
@@ -190,7 +190,8 @@ export function TbaCaseStudyPage() {
     <article className="tba-case" aria-labelledby="tba-title">
       <div className="tba-opening">
         <section className="tba-hero" id="top" tabIndex={-1}>
-          <TbaHeroBackground />
+          <CaseHeroVideo className="tba-hero-image" toggleClassName="tba-hero-video-toggle"
+            src="/media/tba2026/hero-stage.mp4" mobileSrc="/media/tba2026/hero-stage-mobile.mp4"/>
           <div className="tba-hero-copy">
             <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
             <p className="tba-kicker">{t('Project Administration')} · {t('March–June 2026')}</p>

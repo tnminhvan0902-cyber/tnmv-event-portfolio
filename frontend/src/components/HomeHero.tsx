@@ -269,7 +269,7 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
             </div>
             {(staticLayout || ribbonRequested) && <EventPhotoRibbon
               active={chapter === 2 || staticLayout}
-              reduced={reduced || staticLayout}
+              reduced={reduced}
               paused={paused}
             />}
           </section>

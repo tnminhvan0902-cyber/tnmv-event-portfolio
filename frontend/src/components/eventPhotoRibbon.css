@@ -1,25 +1,55 @@
 .event-photo-ribbon { width:100%; min-width:0; }
 .event-ribbon-viewport { position:relative; width:100%; overflow:clip; cursor:grab; touch-action:pan-y; user-select:none; }
-.event-ribbon-viewport svg { display:block; width:100%; height:auto; overflow:visible; }
+.event-ribbon-track { position:relative; width:100%; aspect-ratio:1116 / 420; isolation:isolate; }
+.event-ribbon-curve { position:absolute; width:0; height:0; overflow:hidden; }
 .event-photo-ribbon[data-dragging] .event-ribbon-viewport { cursor:grabbing; }
-.event-ribbon-tile { cursor:grab; outline:none; }
-.event-ribbon-photo { transform-box:fill-box; transform-origin:center; transition:transform 220ms ease; }
-.event-ribbon-photo image { pointer-events:none; }
-.event-ribbon-tile:focus-visible .event-ribbon-photo { transform:scale(1.45); outline:2px solid #d5b98b; outline-offset:4px; }
-@media (hover:hover) { .event-ribbon-tile:hover .event-ribbon-photo { transform:scale(1.45); } }
+.event-ribbon-tile {
+  position:absolute; top:0; left:0; width:5.5556%; aspect-ratio:62 / 70; padding:0;
+  border:2px solid #e8ddc9; background:#15100c; box-shadow:0 3px 11px #0009;
+  cursor:zoom-in; transform-origin:center;
+}
+.event-ribbon-tile img { display:block; width:100%; height:100%; object-fit:cover; pointer-events:none; }
+.event-photo-ribbon[data-dragging] .event-ribbon-tile { cursor:grabbing; }
+.event-photo-ribbon button:focus-visible { outline:2px solid #d5b98b; outline-offset:4px; }
 .event-ribbon-controls { display:flex; justify-content:center; align-items:center; gap:14px; color:#d5c3a6; font-size:11px; }
 .event-ribbon-controls span { display:inline-flex; align-items:center; gap:8px; }
 .event-ribbon-controls button { display:grid; place-items:center; width:44px; height:44px; border:1px solid #d5b98b40; border-radius:50%; cursor:pointer; }
 .event-ribbon-controls button:hover { background:#d5b98b20; }
 .event-ribbon-controls button:disabled { opacity:.5; cursor:default; }
 .event-ribbon-static { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:12px; width:100%; }
+.event-ribbon-static button { cursor:zoom-in; min-width:0; }
 .event-ribbon-static img { width:100%; aspect-ratio:1; height:auto; object-fit:cover; border:2px solid #e8ddc9; }
 @media(max-width:700px) {
-  .event-ribbon-viewport svg { width:660px; max-width:none; margin-left:calc((100% - 660px)/2); }
+  .event-ribbon-track { width:660px; margin-left:calc((100% - 660px)/2); }
   .event-ribbon-static { grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; }
 }
-@media(prefers-reduced-motion:reduce) { .event-ribbon-photo { transition:none; } }
 
 /* The curve continues beyond both clipped edges; the seam stays offscreen. */
 .event-ribbon-viewport { mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent); }
 .event-ribbon-viewport::after { content:''; position:absolute; inset:0; pointer-events:none; background:linear-gradient(90deg,#080604ed,transparent 16%,transparent 84%,#080604ed); }
+
+.event-inspector {
+  position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; margin:0;
+  padding:24px; border:0; color:#f3ead9; background:transparent; overscroll-behavior:contain;
+}
+.event-inspector[open] { display:grid; place-items:center; }
+.event-inspector::backdrop { background:#090706db; animation:event-inspector-dim 240ms ease both; }
+.event-inspector-content { position:relative; max-width:min(1024px, 100%); }
+.event-inspector-frame { margin:0; animation:event-inspector-grow 320ms cubic-bezier(.22,1,.36,1) both; }
+.event-inspector-frame img {
+  display:block; width:auto; max-width:100%; height:min(66dvh, 720px); object-fit:contain; margin:auto;
+  border-radius:5px; box-shadow:0 18px 60px #0008;
+}
+.event-inspector-frame figcaption { margin-top:14px; font-size:.8rem; line-height:1.6; text-align:center; }
+.event-inspector-close, .event-inspector-controls button {
+  display:grid; place-items:center; width:44px; height:44px; border:1px solid #e8ddc978;
+  border-radius:50%; color:#f3ead9; background:#1d1713; cursor:pointer;
+}
+.event-inspector-close { position:absolute; z-index:1; top:10px; right:10px; }
+.event-inspector-controls { display:flex; justify-content:center; gap:12px; margin-top:12px; }
+.event-inspector :is(.event-inspector-close, .event-inspector-controls button):hover { background:#453329; }
+@keyframes event-inspector-dim { from { opacity:0; } to { opacity:1; } }
+@keyframes event-inspector-grow { from { opacity:0; transform:scale(.84); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce) {
+  .event-inspector::backdrop, .event-inspector-frame { animation:none; }
+}
