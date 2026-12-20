@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Pause, Play } from "lucide-react";
 import { PageId } from "../types.ts";
 import { ABOUT_CONTENT } from "../data/aboutContent.ts";
+import { HOME_CAPABILITY_SUMMARIES } from "../data/homeContent.ts";
 import { HomeSections } from "./HomeSections.tsx";
 import { chapterAt, circleRadius, range, smooth, COMPACT_HERO_QUERY } from "./homeMotion.ts";
 import "../home.css";
@@ -234,16 +235,14 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
                 {t("Professional Capabilities")}
               </h2>
             </div>
-            <div className="home-skill-list">
-              {ABOUT_CONTENT.capabilities.map(group => (
-                <div className="home-skill-group" key={group.title}>
-                  <h3>{t(group.title)}</h3>
-                  <ul>
-                    {group.items.map(item => <li key={item}>{t(item)}</li>)}
-                  </ul>
-                </div>
+            <ul className="home-skill-list" role="list">
+              {ABOUT_CONTENT.capabilities.map(({ title }) => (
+                <li key={title}>
+                  <h3>{t(title)}</h3>
+                  <p>{t(HOME_CAPABILITY_SUMMARIES[title])}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
           <section
             className="home-story-panel home-story-album"

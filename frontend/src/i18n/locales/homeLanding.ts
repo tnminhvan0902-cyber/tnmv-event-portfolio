@@ -1,4 +1,8 @@
 export default {
+  "Event timelines, rundowns and preparation.": "Lập tiến độ, soạn kịch bản điều hành và chuẩn bị sự kiện.",
+  "Task delegation, vendor coordination and project follow-up.": "Phân công, phối hợp với nhà cung cấp và theo dõi đầu việc.",
+  "Rehearsals, show flow and resolving issues on-site.": "Điều phối tổng duyệt, vận hành chương trình và xử lý tình huống tại chỗ.",
+  "Public speaking, event hosting and guest interaction.": "Thuyết trình, dẫn chương trình và tương tác với khách tham dự.",
   "UEH University": "Đại học Kinh tế Thành phố Hồ Chí Minh (UEH)",
   "Scroll for more": "Cuộn để xem thêm",
   "Portrait of Trần Như Minh Vân with Event Planner lettering.": "Chân dung Trần Như Minh Vân với chữ Event Planner.",

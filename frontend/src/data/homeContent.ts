@@ -1,3 +1,12 @@
+import type { ABOUT_CONTENT } from "./aboutContent.ts";
+
+export const HOME_CAPABILITY_SUMMARIES = {
+  "Event Planning & Preparation": "Event timelines, rundowns and preparation.",
+  "Project & Team Coordination": "Task delegation, vendor coordination and project follow-up.",
+  "On-site Execution & Problem-solving": "Rehearsals, show flow and resolving issues on-site.",
+  "Communication & Presentation": "Public speaking, event hosting and guest interaction.",
+} satisfies Record<(typeof ABOUT_CONTENT.capabilities)[number]["title"], string>;
+
 export const HOME_ABOUT_INTRO =
   "I'm Trần Như Minh Vân, an Event and Leisure Service Management student at the University of Economics Ho Chi Minh City (UEH), with hands-on experience in event planning, project coordination, and on-site operations.";
 
