@@ -1,4 +1,4 @@
-﻿/** M4 copy supplied and approved by the portfolio owner. About only. */
+﻿/** M4 copy supplied and approved by the portfolio owner. Home also uses the capability groups. */
 export const ABOUT_CONTENT={
  heading:'A Little About Me.',
  introduction:[

@@ -1,11 +1,5 @@
 export default {
-  "Teams & event brands": "Đội ngũ và thương hiệu sự kiện",
-  "Event agency": "Agency sự kiện",
-  "Campaign via CHOO": "Chiến dịch qua CHOO",
-  "Event via TBA": "Sự kiện qua TBA",
-  "University club": "Câu lạc bộ sinh viên",
-  "Play logo ribbon": "Tiếp tục dải logo",
-  "Pause logo ribbon": "Tạm dừng dải logo",
+  "UEH University": "Đại học Kinh tế Thành phố Hồ Chí Minh (UEH)",
   "Scroll for more": "Cuộn để xem thêm",
   "Portrait of Trần Như Minh Vân with Event Planner lettering.": "Chân dung Trần Như Minh Vân với chữ Event Planner.",
   "Meet Minh Vân": "Gặp gỡ Minh Vân",
@@ -14,14 +8,6 @@ export default {
   "A human touch.": "Kết nối con người.",
   "From the first idea to the final cue, I care about the details that bring people together.":
     "Từ ý tưởng đầu tiên đến hiệu lệnh cuối cùng, tôi chăm chút những chi tiết giúp mọi người kết nối.",
-  "Master timelines, event rundowns and practical plans.":
-    "Tiến độ tổng thể, kịch bản vận hành và kế hoạch triển khai.",
-  "Clear communication, rehearsal readiness and on-site support.":
-    "Giao tiếp rõ ràng, chuẩn bị tổng duyệt và hỗ trợ tại sự kiện.",
-  "Documentation tracking and stakeholder follow-up.":
-    "Theo dõi hồ sơ và phối hợp với các bên liên quan.",
-  "Public speaking, event hosting and guest interaction.":
-    "Thuyết trình, dẫn chương trình và tương tác với khách tham dự.",
   "In the field": "Dấu ấn thực tế",
   "Part of": "Góp phần tạo nên",
   "the moment.": "khoảnh khắc.",

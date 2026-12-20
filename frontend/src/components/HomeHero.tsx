@@ -1,7 +1,7 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUpRight, Pause, Play } from "lucide-react";
 import { PageId } from "../types.ts";
-import { HOME_CAPABILITIES } from "../data/homeContent.ts";
+import { ABOUT_CONTENT } from "../data/aboutContent.ts";
 import { HomeSections } from "./HomeSections.tsx";
 import { chapterAt, circleRadius, range, smooth, COMPACT_HERO_QUERY } from "./homeMotion.ts";
 import "../home.css";
@@ -234,20 +234,16 @@ export function HomeHero(_props: { onNavigate: (page: PageId) => void }) {
                 {t("Professional Capabilities")}
               </h2>
             </div>
-            <ul className="home-skill-list">
-              {HOME_CAPABILITIES.map((skill, index) => (
-                <li
-                  key={skill.title}
-                  style={{ "--skill-index": index } as CSSProperties}
-                >
-                  <span className="home-skill-dot" aria-hidden="true" />
-                  <div>
-                    <h3>{t(skill.title)}</h3>
-                    <p>{t(skill.detail)}</p>
-                  </div>
-                </li>
+            <div className="home-skill-list">
+              {ABOUT_CONTENT.capabilities.map(group => (
+                <div className="home-skill-group" key={group.title}>
+                  <h3>{t(group.title)}</h3>
+                  <ul>
+                    {group.items.map(item => <li key={item}>{t(item)}</li>)}
+                  </ul>
+                </div>
               ))}
-            </ul>
+            </div>
           </section>
           <section
             className="home-story-panel home-story-album"

@@ -65,7 +65,7 @@
   to { clip-path:inset(0 -24px -24px -24px); translate:0 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .reveal-word > span,[data-reveal-item],.home-skill-list li,.event-story-panel li {
+  .reveal-word > span,[data-reveal-item],.event-story-panel li {
     opacity:1 !important;
     transform:none !important;
     clip-path:none !important;
@@ -73,6 +73,6 @@
     animation:none !important;
   }
 }
-.home-landing[data-static="true"] .home-story-panel :is(.reveal-word > span,li,li::after,.home-skill-dot,p) {
+.home-landing[data-static="true"] .home-story-panel :is(.reveal-word > span,li,li::after,p) {
   animation:none;
 }
