@@ -194,10 +194,10 @@ export function TbaCaseStudyPage() {
             src="/media/tba2026/hero-stage.mp4" mobileSrc="/media/tba2026/hero-stage-mobile.mp4"/>
           <div className="tba-hero-copy">
             <a className="tba-hero-back" href="#/experience/main">{t("Back to Experience")}</a>
-            <p className="tba-kicker">{t('Project Administration')} · {t('March–June 2026')}</p>
+            <p className="tba-kicker">{t('Project Administration · March–June 2026')}</p>
             <h1 id="tba-title">TBA Communication</h1>
             <p className="tba-role">{t('Freelance Project Admin')}</p>
-            <p className="tba-hero-focus">{t('I coordinated contracts, approvals, vendor communication and document follow-up.')}</p>
+            <p className="tba-hero-focus">{t('I coordinated contract and payment documentation, followed up on approvals, and communicated with clients and vendors.')}</p>
             <div className="tba-stats"><span>{t('22 assigned workstreams')}</span><span>{t('2 corporate events')}</span></div>
             <div className="tba-hero-actions">
               <button type="button" className="tba-pill" onClick={() => jumpToTbaSection('tba-archive')}>{t('Explore the Project Archive')} <span aria-hidden="true">↓</span></button>
